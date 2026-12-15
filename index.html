@@ -1,0 +1,26 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>漢字名探偵 v0.1</title><style>
+*{box-sizing:border-box}body{margin:0;background:#142230;color:white;font-family:system-ui,sans-serif}main{max-width:1200px;margin:auto;padding:12px}h1{font-size:22px;color:#e4c17a;margin:0 0 8px}button{font:inherit;cursor:pointer;border:1px solid #a5b5c4;border-radius:6px;background:#f8fafc;color:#142230;min-height:36px}button:disabled{opacity:.45}#sentence{background:white;color:#111;padding:12px;border-radius:8px;display:flex;flex-wrap:wrap;align-items:center;gap:3px;min-height:66px}#sentence button{border:0;background:transparent;font-size:clamp(20px,3vw,32px);padding:3px;min-width:24px}#sentence .selected{color:#c21d30;background:#ffe0e0}#sentence .converted{color:#175dcc}#sentence .converted.selected{color:#c21d30}#keys{display:grid;grid-template-columns:repeat(16,1fr);gap:4px}#keys button{font-size:clamp(18px,2.8vw,30px);min-height:38px}.actions{display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin:8px 0}.actions button{padding:5px 12px}#input{min-width:70px;background:#fff;color:#142230;padding:5px 10px;border-radius:4px;font-size:24px}#message{min-height:25px;color:#ffe2a0}#answer{background:#e4c17a;font-weight:bold} @media(orientation:portrait){#keys{grid-template-columns:repeat(10,1fr)}}
+</style><main><h1>漢字名探偵 <small>v0.1</small></h1><div id="progress"></div><p>漢字に できる ひらがなを えらぼう。</p><div id="sentence"></div><div class="actions"><span>えらんだ かん字：</span><span id="input"></span><button id="del">１字けす</button><button id="convert">へんしん！</button><button id="cancel">えらびなおす</button><button id="reset">ぜんぶ もどす</button></div><div id="keys"></div><div class="actions"><button id="answer">こたえる</button><button id="next" hidden>つぎへ</button></div><div id="message" role="status"></div></main><script>
+"use strict";
+const kanji=Array.from("一右雨円王音下火花貝学気九休玉金空月犬見五口校左三山子四糸字耳七車手十出女小上森人水正生青夕石赤千川先早草足村大男竹中虫町天田土二日入年白八百文木本名目立力林六");
+const questions=[
+{source:"やまに のぼる。",targets:[[0,2,"山"]]},
+{source:"あおい そらを みる。",targets:[[0,2,"青"],[4,6,"空"],[8,9,"見"]]},
+{source:"がっこうで ほんを よむ。",targets:[[0,4,"学校"],[6,8,"本"]]},
+{source:"おおきな いぬが いる。",targets:[[0,2,"大"],[5,7,"犬"]]},
+{source:"しろい はなが さく。",targets:[[0,2,"白"],[4,6,"花"]]}
+];
+const $=id=>document.getElementById(id);
+let qi=0,edits=[],selected=new Set(),input="",solved=false;
+const q=()=>questions[qi];const chars=()=>Array.from(q().source);
+function range(){const a=[...selected].sort((a,b)=>a-b);return a.length&&a.every((v,i)=>v===a[0]+i)?[a[0],a[a.length-1]+1]:null}
+function clear(){selected.clear();input=""}
+function render(){ $("progress").textContent="そうさ "+(qi+1)+" / "+questions.length; $("sentence").replaceChildren();const c=chars();for(let i=0;i<c.length;){const e=edits.find(x=>x[0]===i);if(!e&&/[\s。、！？]/u.test(c[i])){const s=document.createElement("span");s.textContent=c[i];s.style.whiteSpace="pre";$("sentence").append(s);i++;continue}const b=document.createElement("button");const start=i,end=e?e[1]:i+1;b.textContent=e?e[2]:c[i];b.className=(e?"converted ":"")+([...Array(end-start)].every((_,j)=>selected.has(start+j))?"selected":"");b.disabled=solved;b.onclick=()=>{if(e){clear();edits=edits.filter(x=>x!==e);for(let j=start;j<end;j++)selected.add(j);input=e[2]}else{selected.has(start)?selected.delete(start):selected.add(start)}render()};$("sentence").append(b);i=end}
+$("input").textContent=input||"―";$("convert").disabled=solved||!range()||!input;$("answer").disabled=solved;$("next").hidden=!solved;$("next").textContent=qi===questions.length-1?"はじめから":"つぎへ";$("keys").querySelectorAll("button").forEach(b=>b.disabled=solved);["del","cancel","reset"].forEach(id=>$(id).disabled=solved)}
+for(const k of kanji){const b=document.createElement("button");b.textContent=k;b.onclick=()=>{if(input.length<10)input+=k;render()};$("keys").append(b)}
+$("del").onclick=()=>{input=input.slice(0,-1);render()};$("cancel").onclick=()=>{clear();render()};$("reset").onclick=()=>{edits=[];clear();render()};
+$("convert").onclick=()=>{const r=range();if(!r||!input)return;if(chars().slice(...r).some(c=>/[\s。、！？]/u.test(c))){$("message").textContent="つながった ひらがなを えらぼう。";return}if(edits.some(e=>e[0]<r[1]&&e[1]>r[0]))return;edits.push([...r,input]);clear();$("message").textContent="";render()};
+$("answer").onclick=()=>{const a=[...edits].sort((a,b)=>a[0]-b[0]);solved=JSON.stringify(a)===JSON.stringify(q().targets);$("message").textContent=solved?"じけん かいけつ！":"もういちど かくにんしよう。";render()};
+$("next").onclick=()=>{qi=(qi+1)%questions.length;edits=[];clear();solved=false;$("message").textContent="";render()};
+render();
+</script></html>
