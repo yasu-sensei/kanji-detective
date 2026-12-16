@@ -19,7 +19,7 @@ export function simulate(bank,type='C',seed=1){
  }
  if(ok)correct++;
  }
- for(const [k,results] of Object.entries(outcomes)){const h=history[k]??={days:[],materialIds:[],stars:0};h.days.push(day);h.lastDay=day;if(results.some(x=>!x))h.lastWrongDay=day;h.stars=Math.max(0,Math.min(3,h.stars+(results.every(Boolean)?1:results.every(x=>!x)?-1:0)));for(const id of seen){const p=bank.find(x=>x.id===id);if(p.attributes.kanji.includes(k)&&!h.materialIds.includes(id))h.materialIds.push(id);}}
+ for(const [k,results] of Object.entries(outcomes)){const h=history[k]??={days:[],materialIds:[],stars:0};h.days.push(day);h.lastDay=day;if(results.some(x=>!x))h.lastWrongDay=day;h.stars=Math.max(0,Math.min(3,h.stars+(results.every(Boolean)?1:results.every(x=>!x)?-1:0)));for(const id of seen){const p=bank.find(x=>x.id===id);if(p.attributes.kanji.includes(k)&&!h.materialIds.includes(id))h.materialIds.push(id);if(p.attributes.kanji.includes(k))(h.materialLast??={})[id]=day;}}
  const rank=['D','C','C','B','A','S'][correct];if(rank===streak)run++;else{streak=rank;run=1;}level=Math.max(1,Math.min(20,level+(rank==='S'||rank==='A'&&run%2===0?1:rank==='D'||rank==='C'&&run%2===0?-1:0)));
  daily.push({day,level,correct,covered:chars.filter(k=>(history[k]?.days.length||0)>=Math.min(3,day<=20?1:day<=30?2:3)&&(history[k]?.materialIds.length||0)>=Math.min(3,day<=20?1:day<=30?2:3)).length});
  }
