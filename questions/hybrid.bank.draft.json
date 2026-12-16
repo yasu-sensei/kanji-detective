@@ -26376,5 +26376,5023 @@
         "linguisticScore": 18.333333333333332
       }
     }
+  },
+  {
+    "id": "H-701",
+    "source": "はやく おきて まどを あける。あおぞらに しろい くもが うかぶ。",
+    "targets": [
+      [
+        0,
+        2,
+        "早"
+      ],
+      [
+        16,
+        20,
+        "青空"
+      ],
+      [
+        22,
+        24,
+        "白"
+      ]
+    ],
+    "okurigana": [
+      0,
+      22
+    ],
+    "attributes": {
+      "kanji": [
+        "早",
+        "青",
+        "空",
+        "白"
+      ],
+      "readings": [
+        {
+          "text": "はや",
+          "kanji": "早",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "あおぞら",
+          "kanji": "青空",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "しろ",
+          "kanji": "白",
+          "type": "訓",
+          "difficulty": 1
+        }
+      ],
+      "spanCount": 3,
+      "compound": true,
+      "length": 26,
+      "sentenceCount": 2,
+      "theme": "自然",
+      "scene": "自然",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": [
+        "青空"
+      ],
+      "difficulty": {
+        "score": 34.285714285714285,
+        "level": 8,
+        "factors": {
+          "spans": 12,
+          "reading": 3,
+          "compound": 5,
+          "okurigana": 10,
+          "context": 0,
+          "length": 4.285714285714286
+        },
+        "provisional": true,
+        "rawLevel": 7,
+        "structuralLevels": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "linguisticScore": 30
+      }
+    }
+  },
+  {
+    "id": "H-702",
+    "source": "ゆうひが やまに しずむと、そらに みかづきが うかぶ。",
+    "targets": [
+      [
+        0,
+        3,
+        "夕日"
+      ],
+      [
+        5,
+        7,
+        "山"
+      ],
+      [
+        14,
+        16,
+        "空"
+      ],
+      [
+        18,
+        22,
+        "三日月"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "夕",
+        "日",
+        "山",
+        "空",
+        "三",
+        "月"
+      ],
+      "readings": [
+        {
+          "text": "ゆうひ",
+          "kanji": "夕日",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "やま",
+          "kanji": "山",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "そら",
+          "kanji": "空",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "みかづき",
+          "kanji": "三日月",
+          "type": "特殊",
+          "difficulty": 5
+        }
+      ],
+      "spanCount": 4,
+      "compound": true,
+      "length": 22,
+      "sentenceCount": 1,
+      "theme": "自然",
+      "scene": "自然",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": [
+        "夕日",
+        "三日月"
+      ],
+      "difficulty": {
+        "score": 44.333333333333336,
+        "level": 11,
+        "factors": {
+          "spans": 18,
+          "reading": 8,
+          "compound": 15,
+          "okurigana": 0,
+          "context": 0,
+          "length": 3.3333333333333335
+        },
+        "provisional": true,
+        "rawLevel": 9,
+        "structuralLevels": [
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "linguisticScore": 38.333333333333336
+      }
+    }
+  },
+  {
+    "id": "H-703",
+    "source": "おおあめが やんだ。かわの みずが ふえて、いしが みえない。",
+    "targets": [
+      [
+        0,
+        4,
+        "大雨"
+      ],
+      [
+        10,
+        12,
+        "川"
+      ],
+      [
+        14,
+        16,
+        "水"
+      ],
+      [
+        22,
+        24,
+        "石"
+      ],
+      [
+        26,
+        27,
+        "見"
+      ]
+    ],
+    "okurigana": [
+      26
+    ],
+    "attributes": {
+      "kanji": [
+        "大",
+        "雨",
+        "川",
+        "水",
+        "石",
+        "見"
+      ],
+      "readings": [
+        {
+          "text": "おおあめ",
+          "kanji": "大雨",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "かわ",
+          "kanji": "川",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "みず",
+          "kanji": "水",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "いし",
+          "kanji": "石",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "み",
+          "kanji": "見",
+          "type": "訓",
+          "difficulty": 1
+        }
+      ],
+      "spanCount": 5,
+      "compound": true,
+      "length": 24,
+      "sentenceCount": 2,
+      "theme": "自然",
+      "scene": "自然",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": [
+        "大雨"
+      ],
+      "difficulty": {
+        "score": 42.80952380952381,
+        "level": 14,
+        "factors": {
+          "spans": 24,
+          "reading": 5,
+          "compound": 5,
+          "okurigana": 5,
+          "context": 0,
+          "length": 3.8095238095238093
+        },
+        "provisional": true,
+        "rawLevel": 9,
+        "structuralLevels": [
+          13,
+          14,
+          15,
+          16
+        ],
+        "linguisticScore": 25
+      }
+    }
+  },
+  {
+    "id": "H-704",
+    "source": "もりの なかを あるく。きの うえから とりの こえが きこえる。",
+    "targets": [
+      [
+        0,
+        2,
+        "森"
+      ],
+      [
+        4,
+        6,
+        "中"
+      ],
+      [
+        12,
+        13,
+        "木"
+      ],
+      [
+        15,
+        17,
+        "上"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "森",
+        "中",
+        "木",
+        "上"
+      ],
+      "readings": [
+        {
+          "text": "もり",
+          "kanji": "森",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "なか",
+          "kanji": "中",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "き",
+          "kanji": "木",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "うえ",
+          "kanji": "上",
+          "type": "訓",
+          "difficulty": 1
+        }
+      ],
+      "spanCount": 4,
+      "compound": false,
+      "length": 25,
+      "sentenceCount": 2,
+      "theme": "自然",
+      "scene": "自然",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": [],
+      "difficulty": {
+        "score": 26.047619047619047,
+        "level": 9,
+        "factors": {
+          "spans": 18,
+          "reading": 4,
+          "compound": 0,
+          "okurigana": 0,
+          "context": 0,
+          "length": 4.0476190476190474
+        },
+        "provisional": true,
+        "rawLevel": 6,
+        "structuralLevels": [
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "linguisticScore": 6.666666666666667
+      }
+    }
+  },
+  {
+    "id": "H-705",
+    "source": "ちくりんを ぬけると、ちいさな いけが ある。しろい はとが みずを のむ。",
+    "targets": [
+      [
+        0,
+        4,
+        "竹林"
+      ],
+      [
+        11,
+        13,
+        "小"
+      ],
+      [
+        23,
+        25,
+        "白"
+      ],
+      [
+        31,
+        33,
+        "水"
+      ]
+    ],
+    "okurigana": [
+      11,
+      23
+    ],
+    "attributes": {
+      "kanji": [
+        "竹",
+        "林",
+        "小",
+        "白",
+        "水"
+      ],
+      "readings": [
+        {
+          "text": "ちくりん",
+          "kanji": "竹林",
+          "type": "音",
+          "difficulty": 3
+        },
+        {
+          "text": "ちい",
+          "kanji": "小",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "しろ",
+          "kanji": "白",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "みず",
+          "kanji": "水",
+          "type": "訓",
+          "difficulty": 1
+        }
+      ],
+      "spanCount": 4,
+      "compound": true,
+      "length": 29,
+      "sentenceCount": 2,
+      "theme": "自然",
+      "scene": "自然",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": [
+        "竹林"
+      ],
+      "difficulty": {
+        "score": 44,
+        "level": 12,
+        "factors": {
+          "spans": 18,
+          "reading": 6,
+          "compound": 5,
+          "okurigana": 10,
+          "context": 0,
+          "length": 5
+        },
+        "provisional": true,
+        "rawLevel": 9,
+        "structuralLevels": [
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "linguisticScore": 35
+      }
+    }
+  },
+  {
+    "id": "H-706",
+    "source": "はなの そばに あおむしが いる。くさの うえを ゆっくり すすむ。",
+    "targets": [
+      [
+        0,
+        2,
+        "花"
+      ],
+      [
+        8,
+        12,
+        "青虫"
+      ],
+      [
+        17,
+        19,
+        "草"
+      ],
+      [
+        21,
+        23,
+        "上"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "花",
+        "青",
+        "虫",
+        "草",
+        "上"
+      ],
+      "readings": [
+        {
+          "text": "はな",
+          "kanji": "花",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "あおむし",
+          "kanji": "青虫",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "くさ",
+          "kanji": "草",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "うえ",
+          "kanji": "上",
+          "type": "訓",
+          "difficulty": 1
+        }
+      ],
+      "spanCount": 4,
+      "compound": true,
+      "length": 26,
+      "sentenceCount": 2,
+      "theme": "自然",
+      "scene": "自然",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": [
+        "青虫"
+      ],
+      "difficulty": {
+        "score": 31.285714285714285,
+        "level": 10,
+        "factors": {
+          "spans": 18,
+          "reading": 4,
+          "compound": 5,
+          "okurigana": 0,
+          "context": 0,
+          "length": 4.285714285714286
+        },
+        "provisional": true,
+        "rawLevel": 7,
+        "structuralLevels": [
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "linguisticScore": 15
+      }
+    }
+  },
+  {
+    "id": "H-707",
+    "source": "たうえを てつだう。てあしに ついた つちを みずで あらう。",
+    "targets": [
+      [
+        0,
+        1,
+        "田"
+      ],
+      [
+        5,
+        6,
+        "手"
+      ],
+      [
+        10,
+        13,
+        "手足"
+      ],
+      [
+        19,
+        21,
+        "土"
+      ],
+      [
+        23,
+        25,
+        "水"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "田",
+        "手",
+        "足",
+        "土",
+        "水"
+      ],
+      "readings": [
+        {
+          "text": "た",
+          "kanji": "田",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "て",
+          "kanji": "手",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "てあし",
+          "kanji": "手足",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "つち",
+          "kanji": "土",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "みず",
+          "kanji": "水",
+          "type": "訓",
+          "difficulty": 1
+        }
+      ],
+      "spanCount": 5,
+      "compound": true,
+      "length": 24,
+      "sentenceCount": 2,
+      "theme": "自然",
+      "scene": "自然",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": [
+        "手足"
+      ],
+      "difficulty": {
+        "score": 37.80952380952381,
+        "level": 13,
+        "factors": {
+          "spans": 24,
+          "reading": 5,
+          "compound": 5,
+          "okurigana": 0,
+          "context": 0,
+          "length": 3.8095238095238093
+        },
+        "provisional": true,
+        "rawLevel": 8,
+        "structuralLevels": [
+          13,
+          14,
+          15,
+          16
+        ],
+        "linguisticScore": 16.666666666666664
+      }
+    }
+  },
+  {
+    "id": "H-708",
+    "source": "やまみちを あるく。おおきな いしの したに むしが いた。",
+    "targets": [
+      [
+        0,
+        2,
+        "山"
+      ],
+      [
+        10,
+        12,
+        "大"
+      ],
+      [
+        15,
+        17,
+        "石"
+      ],
+      [
+        19,
+        21,
+        "下"
+      ],
+      [
+        23,
+        25,
+        "虫"
+      ]
+    ],
+    "okurigana": [
+      10
+    ],
+    "attributes": {
+      "kanji": [
+        "山",
+        "大",
+        "石",
+        "下",
+        "虫"
+      ],
+      "readings": [
+        {
+          "text": "やま",
+          "kanji": "山",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "おお",
+          "kanji": "大",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "いし",
+          "kanji": "石",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "した",
+          "kanji": "下",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "むし",
+          "kanji": "虫",
+          "type": "訓",
+          "difficulty": 1
+        }
+      ],
+      "spanCount": 5,
+      "compound": false,
+      "length": 23,
+      "sentenceCount": 2,
+      "theme": "自然",
+      "scene": "自然",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": [],
+      "difficulty": {
+        "score": 37.57142857142857,
+        "level": 13,
+        "factors": {
+          "spans": 24,
+          "reading": 5,
+          "compound": 0,
+          "okurigana": 5,
+          "context": 0,
+          "length": 3.5714285714285716
+        },
+        "provisional": true,
+        "rawLevel": 8,
+        "structuralLevels": [
+          13,
+          14,
+          15
+        ],
+        "linguisticScore": 16.666666666666664
+      }
+    }
+  },
+  {
+    "id": "H-709",
+    "source": "あまおとが しなくなった。そらを みあげると、ひが さしてきた。",
+    "targets": [
+      [
+        0,
+        4,
+        "雨音"
+      ],
+      [
+        13,
+        15,
+        "空"
+      ],
+      [
+        17,
+        19,
+        "見上"
+      ],
+      [
+        23,
+        24,
+        "日"
+      ]
+    ],
+    "okurigana": [
+      17
+    ],
+    "attributes": {
+      "kanji": [
+        "雨",
+        "音",
+        "空",
+        "見",
+        "上",
+        "日"
+      ],
+      "readings": [
+        {
+          "text": "あまおと",
+          "kanji": "雨音",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "そら",
+          "kanji": "空",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "みあ",
+          "kanji": "見上",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "ひ",
+          "kanji": "日",
+          "type": "訓",
+          "difficulty": 1
+        }
+      ],
+      "spanCount": 4,
+      "compound": true,
+      "length": 26,
+      "sentenceCount": 2,
+      "theme": "自然",
+      "scene": "自然",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": [
+        "雨音",
+        "見上"
+      ],
+      "difficulty": {
+        "score": 41.285714285714285,
+        "level": 11,
+        "factors": {
+          "spans": 18,
+          "reading": 4,
+          "compound": 10,
+          "okurigana": 5,
+          "context": 0,
+          "length": 4.285714285714286
+        },
+        "provisional": true,
+        "rawLevel": 9,
+        "structuralLevels": [
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "linguisticScore": 31.666666666666664
+      }
+    }
+  },
+  {
+    "id": "H-710",
+    "source": "はやしの なかで リスを みた。きの みを くわえている。",
+    "targets": [
+      [
+        0,
+        3,
+        "林"
+      ],
+      [
+        5,
+        7,
+        "中"
+      ],
+      [
+        13,
+        14,
+        "見"
+      ],
+      [
+        16,
+        17,
+        "木"
+      ]
+    ],
+    "okurigana": [
+      13
+    ],
+    "attributes": {
+      "kanji": [
+        "林",
+        "中",
+        "見",
+        "木"
+      ],
+      "readings": [
+        {
+          "text": "はやし",
+          "kanji": "林",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "なか",
+          "kanji": "中",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "み",
+          "kanji": "見",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "き",
+          "kanji": "木",
+          "type": "訓",
+          "difficulty": 1
+        }
+      ],
+      "spanCount": 4,
+      "compound": false,
+      "length": 22,
+      "sentenceCount": 2,
+      "theme": "自然",
+      "scene": "自然",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": [],
+      "difficulty": {
+        "score": 30.333333333333332,
+        "level": 10,
+        "factors": {
+          "spans": 18,
+          "reading": 4,
+          "compound": 0,
+          "okurigana": 5,
+          "context": 0,
+          "length": 3.3333333333333335
+        },
+        "provisional": true,
+        "rawLevel": 7,
+        "structuralLevels": [
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "linguisticScore": 15
+      }
+    }
+  },
+  {
+    "id": "H-711",
+    "source": "あさは はやく がっこうに ついた。せんせいに あいさつを する。",
+    "targets": [
+      [
+        4,
+        6,
+        "早"
+      ],
+      [
+        8,
+        12,
+        "学校"
+      ],
+      [
+        18,
+        22,
+        "先生"
+      ]
+    ],
+    "okurigana": [
+      4
+    ],
+    "attributes": {
+      "kanji": [
+        "早",
+        "学",
+        "校",
+        "先",
+        "生"
+      ],
+      "readings": [
+        {
+          "text": "はや",
+          "kanji": "早",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "がっこう",
+          "kanji": "学校",
+          "type": "音",
+          "difficulty": 3
+        },
+        {
+          "text": "せんせい",
+          "kanji": "先生",
+          "type": "音",
+          "difficulty": 3
+        }
+      ],
+      "spanCount": 3,
+      "compound": true,
+      "length": 26,
+      "sentenceCount": 2,
+      "theme": "学校生活",
+      "scene": "学校生活",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": [
+        "学校",
+        "先生"
+      ],
+      "difficulty": {
+        "score": 38.285714285714285,
+        "level": 9,
+        "factors": {
+          "spans": 12,
+          "reading": 7,
+          "compound": 10,
+          "okurigana": 5,
+          "context": 0,
+          "length": 4.285714285714286
+        },
+        "provisional": true,
+        "rawLevel": 8,
+        "structuralLevels": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "linguisticScore": 36.666666666666664
+      }
+    }
+  },
+  {
+    "id": "H-712",
+    "source": "せんせいが ほんを ひらく。ただしい しせいで ぶんを よむ。",
+    "targets": [
+      [
+        0,
+        4,
+        "先生"
+      ],
+      [
+        6,
+        8,
+        "本"
+      ],
+      [
+        14,
+        16,
+        "正"
+      ],
+      [
+        24,
+        26,
+        "文"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "先",
+        "生",
+        "本",
+        "正",
+        "文"
+      ],
+      "readings": [
+        {
+          "text": "せんせい",
+          "kanji": "先生",
+          "type": "音",
+          "difficulty": 3
+        },
+        {
+          "text": "ほん",
+          "kanji": "本",
+          "type": "音",
+          "difficulty": 3
+        },
+        {
+          "text": "ただ",
+          "kanji": "正",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "ぶん",
+          "kanji": "文",
+          "type": "音",
+          "difficulty": 3
+        }
+      ],
+      "spanCount": 4,
+      "compound": true,
+      "length": 24,
+      "sentenceCount": 2,
+      "theme": "学校生活",
+      "scene": "学校生活",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": [
+        "先生"
+      ],
+      "difficulty": {
+        "score": 36.80952380952381,
+        "level": 11,
+        "factors": {
+          "spans": 18,
+          "reading": 10,
+          "compound": 5,
+          "okurigana": 0,
+          "context": 0,
+          "length": 3.8095238095238093
+        },
+        "provisional": true,
+        "rawLevel": 8,
+        "structuralLevels": [
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "linguisticScore": 25
+      }
+    }
+  },
+  {
+    "id": "H-713",
+    "source": "おんどくの れんしゅうを する。おおきな こえで ほんぶんを よむ。",
+    "targets": [
+      [
+        0,
+        2,
+        "音"
+      ],
+      [
+        16,
+        18,
+        "大"
+      ],
+      [
+        25,
+        29,
+        "本文"
+      ]
+    ],
+    "okurigana": [
+      16
+    ],
+    "attributes": {
+      "kanji": [
+        "音",
+        "大",
+        "本",
+        "文"
+      ],
+      "readings": [
+        {
+          "text": "おん",
+          "kanji": "音",
+          "type": "音",
+          "difficulty": 3
+        },
+        {
+          "text": "おお",
+          "kanji": "大",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "ほんぶん",
+          "kanji": "本文",
+          "type": "音",
+          "difficulty": 3
+        }
+      ],
+      "spanCount": 3,
+      "compound": true,
+      "length": 27,
+      "sentenceCount": 2,
+      "theme": "学校生活",
+      "scene": "学校生活",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": [
+        "本文"
+      ],
+      "difficulty": {
+        "score": 33.523809523809526,
+        "level": 8,
+        "factors": {
+          "spans": 12,
+          "reading": 7,
+          "compound": 5,
+          "okurigana": 5,
+          "context": 0,
+          "length": 4.523809523809524
+        },
+        "provisional": true,
+        "rawLevel": 7,
+        "structuralLevels": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "linguisticScore": 28.333333333333332
+      }
+    }
+  },
+  {
+    "id": "H-714",
+    "source": "さんすうの テストで ひゃくてんを とった。せいかいした もんだいに あかい まるが ついている。",
+    "targets": [
+      [
+        11,
+        14,
+        "百"
+      ],
+      [
+        22,
+        24,
+        "正"
+      ],
+      [
+        35,
+        37,
+        "赤"
+      ]
+    ],
+    "okurigana": [
+      35
+    ],
+    "attributes": {
+      "kanji": [
+        "百",
+        "正",
+        "赤"
+      ],
+      "readings": [
+        {
+          "text": "ひゃく",
+          "kanji": "百",
+          "type": "音",
+          "difficulty": 3
+        },
+        {
+          "text": "せい",
+          "kanji": "正",
+          "type": "音",
+          "difficulty": 3
+        },
+        {
+          "text": "あか",
+          "kanji": "赤",
+          "type": "訓",
+          "difficulty": 1
+        }
+      ],
+      "spanCount": 3,
+      "compound": false,
+      "length": 40,
+      "sentenceCount": 2,
+      "theme": "学校生活",
+      "scene": "学校生活",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": [],
+      "difficulty": {
+        "score": 31.61904761904762,
+        "level": 12,
+        "factors": {
+          "spans": 12,
+          "reading": 7,
+          "compound": 0,
+          "okurigana": 5,
+          "context": 0,
+          "length": 7.619047619047619
+        },
+        "provisional": true,
+        "rawLevel": 7,
+        "structuralLevels": [
+          12,
+          13,
+          14
+        ],
+        "linguisticScore": 20
+      }
+    }
+  },
+  {
+    "id": "H-715",
+    "source": "さくぶんに きもちを かく。なまえを かいて せんせいに わたす。",
+    "targets": [
+      [
+        2,
+        4,
+        "文"
+      ],
+      [
+        6,
+        7,
+        "気"
+      ],
+      [
+        14,
+        15,
+        "名"
+      ],
+      [
+        23,
+        27,
+        "先生"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "文",
+        "気",
+        "名",
+        "先",
+        "生"
+      ],
+      "readings": [
+        {
+          "text": "ぶん",
+          "kanji": "文",
+          "type": "音",
+          "difficulty": 3
+        },
+        {
+          "text": "き",
+          "kanji": "気",
+          "type": "音",
+          "difficulty": 3
+        },
+        {
+          "text": "な",
+          "kanji": "名",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "せんせい",
+          "kanji": "先生",
+          "type": "音",
+          "difficulty": 3
+        }
+      ],
+      "spanCount": 4,
+      "compound": true,
+      "length": 26,
+      "sentenceCount": 2,
+      "theme": "学校生活",
+      "scene": "学校生活",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": [
+        "先生"
+      ],
+      "difficulty": {
+        "score": 37.285714285714285,
+        "level": 11,
+        "factors": {
+          "spans": 18,
+          "reading": 10,
+          "compound": 5,
+          "okurigana": 0,
+          "context": 0,
+          "length": 4.285714285714286
+        },
+        "provisional": true,
+        "rawLevel": 8,
+        "structuralLevels": [
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "linguisticScore": 25
+      }
+    }
+  },
+  {
+    "id": "H-716",
+    "source": "えほんの もくじを みて、よみたい おはなしを えらぶ。",
+    "targets": [
+      [
+        1,
+        3,
+        "本"
+      ],
+      [
+        5,
+        7,
+        "目"
+      ],
+      [
+        10,
+        11,
+        "見"
+      ]
+    ],
+    "okurigana": [
+      10
+    ],
+    "attributes": {
+      "kanji": [
+        "本",
+        "目",
+        "見"
+      ],
+      "readings": [
+        {
+          "text": "ほん",
+          "kanji": "本",
+          "type": "音",
+          "difficulty": 3
+        },
+        {
+          "text": "もく",
+          "kanji": "目",
+          "type": "音",
+          "difficulty": 3
+        },
+        {
+          "text": "み",
+          "kanji": "見",
+          "type": "訓",
+          "difficulty": 1
+        }
+      ],
+      "spanCount": 3,
+      "compound": false,
+      "length": 22,
+      "sentenceCount": 1,
+      "theme": "学校生活",
+      "scene": "学校生活",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": [],
+      "difficulty": {
+        "score": 27.333333333333332,
+        "level": 7,
+        "factors": {
+          "spans": 12,
+          "reading": 7,
+          "compound": 0,
+          "okurigana": 5,
+          "context": 0,
+          "length": 3.3333333333333335
+        },
+        "provisional": true,
+        "rawLevel": 6,
+        "structuralLevels": [
+          4,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "linguisticScore": 20
+      }
+    }
+  },
+  {
+    "id": "H-717",
+    "source": "ひるやすみに こうていへ でる。さんにんで ボールを ける。",
+    "targets": [
+      [
+        2,
+        4,
+        "休"
+      ],
+      [
+        7,
+        9,
+        "校"
+      ],
+      [
+        13,
+        14,
+        "出"
+      ],
+      [
+        16,
+        20,
+        "三人"
+      ]
+    ],
+    "okurigana": [
+      13
+    ],
+    "attributes": {
+      "kanji": [
+        "休",
+        "校",
+        "出",
+        "三",
+        "人"
+      ],
+      "readings": [
+        {
+          "text": "やす",
+          "kanji": "休",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "こう",
+          "kanji": "校",
+          "type": "音",
+          "difficulty": 3
+        },
+        {
+          "text": "で",
+          "kanji": "出",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "さんにん",
+          "kanji": "三人",
+          "type": "音",
+          "difficulty": 3
+        }
+      ],
+      "spanCount": 4,
+      "compound": true,
+      "length": 24,
+      "sentenceCount": 2,
+      "theme": "学校生活",
+      "scene": "学校生活",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": [
+        "三人"
+      ],
+      "difficulty": {
+        "score": 39.80952380952381,
+        "level": 11,
+        "factors": {
+          "spans": 18,
+          "reading": 8,
+          "compound": 5,
+          "okurigana": 5,
+          "context": 0,
+          "length": 3.8095238095238093
+        },
+        "provisional": true,
+        "rawLevel": 8,
+        "structuralLevels": [
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "linguisticScore": 30
+      }
+    }
+  },
+  {
+    "id": "H-718",
+    "source": "おんがくの がくしゅうで こうかを うたう。せんせいが ピアノを ひく。",
+    "targets": [
+      [
+        0,
+        2,
+        "音"
+      ],
+      [
+        6,
+        8,
+        "学"
+      ],
+      [
+        13,
+        15,
+        "校"
+      ],
+      [
+        22,
+        26,
+        "先生"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "音",
+        "学",
+        "校",
+        "先",
+        "生"
+      ],
+      "readings": [
+        {
+          "text": "おん",
+          "kanji": "音",
+          "type": "音",
+          "difficulty": 3
+        },
+        {
+          "text": "がく",
+          "kanji": "学",
+          "type": "音",
+          "difficulty": 3
+        },
+        {
+          "text": "こう",
+          "kanji": "校",
+          "type": "音",
+          "difficulty": 3
+        },
+        {
+          "text": "せんせい",
+          "kanji": "先生",
+          "type": "音",
+          "difficulty": 3
+        }
+      ],
+      "spanCount": 4,
+      "compound": true,
+      "length": 29,
+      "sentenceCount": 2,
+      "theme": "学校生活",
+      "scene": "学校生活",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": [
+        "先生"
+      ],
+      "difficulty": {
+        "score": 40,
+        "level": 11,
+        "factors": {
+          "spans": 18,
+          "reading": 12,
+          "compound": 5,
+          "okurigana": 0,
+          "context": 0,
+          "length": 5
+        },
+        "provisional": true,
+        "rawLevel": 9,
+        "structuralLevels": [
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "linguisticScore": 28.333333333333332
+      }
+    }
+  },
+  {
+    "id": "H-719",
+    "source": "にゅうがくした いちねんせいが、がっこうの なかを たんけんする。",
+    "targets": [
+      [
+        0,
+        5,
+        "入学"
+      ],
+      [
+        8,
+        14,
+        "一年生"
+      ],
+      [
+        16,
+        20,
+        "学校"
+      ],
+      [
+        22,
+        24,
+        "中"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "入",
+        "学",
+        "一",
+        "年",
+        "生",
+        "校",
+        "中"
+      ],
+      "readings": [
+        {
+          "text": "にゅうがく",
+          "kanji": "入学",
+          "type": "音",
+          "difficulty": 3
+        },
+        {
+          "text": "いちねんせい",
+          "kanji": "一年生",
+          "type": "音",
+          "difficulty": 3
+        },
+        {
+          "text": "がっこう",
+          "kanji": "学校",
+          "type": "音",
+          "difficulty": 3
+        },
+        {
+          "text": "なか",
+          "kanji": "中",
+          "type": "訓",
+          "difficulty": 1
+        }
+      ],
+      "spanCount": 4,
+      "compound": true,
+      "length": 28,
+      "sentenceCount": 1,
+      "theme": "学校生活",
+      "scene": "学校生活",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": [
+        "入学",
+        "一年生",
+        "学校"
+      ],
+      "difficulty": {
+        "score": 47.76190476190476,
+        "level": 12,
+        "factors": {
+          "spans": 18,
+          "reading": 10,
+          "compound": 15,
+          "okurigana": 0,
+          "context": 0,
+          "length": 4.761904761904762
+        },
+        "provisional": true,
+        "rawLevel": 10,
+        "structuralLevels": [
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "linguisticScore": 41.66666666666667
+      }
+    }
+  },
+  {
+    "id": "H-720",
+    "source": "しゅっせきの かくにんを する。なまえを よばれたら てを あげる。",
+    "targets": [
+      [
+        0,
+        3,
+        "出"
+      ],
+      [
+        16,
+        17,
+        "名"
+      ],
+      [
+        27,
+        28,
+        "手"
+      ],
+      [
+        30,
+        31,
+        "上"
+      ]
+    ],
+    "okurigana": [
+      30
+    ],
+    "attributes": {
+      "kanji": [
+        "出",
+        "名",
+        "手",
+        "上"
+      ],
+      "readings": [
+        {
+          "text": "しゅっ",
+          "kanji": "出",
+          "type": "音",
+          "difficulty": 3
+        },
+        {
+          "text": "な",
+          "kanji": "名",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "て",
+          "kanji": "手",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "あ",
+          "kanji": "上",
+          "type": "訓",
+          "difficulty": 1
+        }
+      ],
+      "spanCount": 4,
+      "compound": false,
+      "length": 27,
+      "sentenceCount": 2,
+      "theme": "学校生活",
+      "scene": "学校生活",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": [],
+      "difficulty": {
+        "score": 33.523809523809526,
+        "level": 10,
+        "factors": {
+          "spans": 18,
+          "reading": 6,
+          "compound": 0,
+          "okurigana": 5,
+          "context": 0,
+          "length": 4.523809523809524
+        },
+        "provisional": true,
+        "rawLevel": 7,
+        "structuralLevels": [
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "linguisticScore": 18.333333333333332
+      }
+    }
+  },
+  {
+    "id": "H-721",
+    "source": "みぎと ひだりを よく みて、くるまが こないことを たしかめる。",
+    "targets": [
+      [
+        0,
+        2,
+        "右"
+      ],
+      [
+        4,
+        7,
+        "左"
+      ],
+      [
+        12,
+        13,
+        "見"
+      ],
+      [
+        15,
+        18,
+        "車"
+      ]
+    ],
+    "okurigana": [
+      12
+    ],
+    "attributes": {
+      "kanji": [
+        "右",
+        "左",
+        "見",
+        "車"
+      ],
+      "readings": [
+        {
+          "text": "みぎ",
+          "kanji": "右",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "ひだり",
+          "kanji": "左",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "み",
+          "kanji": "見",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "くるま",
+          "kanji": "車",
+          "type": "訓",
+          "difficulty": 1
+        }
+      ],
+      "spanCount": 4,
+      "compound": false,
+      "length": 26,
+      "sentenceCount": 1,
+      "theme": "乗り物",
+      "scene": "乗り物",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": [],
+      "difficulty": {
+        "score": 31.285714285714285,
+        "level": 10,
+        "factors": {
+          "spans": 18,
+          "reading": 4,
+          "compound": 0,
+          "okurigana": 5,
+          "context": 0,
+          "length": 4.285714285714286
+        },
+        "provisional": true,
+        "rawLevel": 7,
+        "structuralLevels": [
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "linguisticScore": 15
+      }
+    }
+  },
+  {
+    "id": "H-722",
+    "source": "でんしゃが えきに ついた。でぐちから ひとが たくさん でてくる。",
+    "targets": [
+      [
+        2,
+        4,
+        "車"
+      ],
+      [
+        14,
+        17,
+        "出口"
+      ],
+      [
+        20,
+        22,
+        "人"
+      ],
+      [
+        29,
+        30,
+        "出"
+      ]
+    ],
+    "okurigana": [
+      29
+    ],
+    "attributes": {
+      "kanji": [
+        "車",
+        "出",
+        "口",
+        "人"
+      ],
+      "readings": [
+        {
+          "text": "しゃ",
+          "kanji": "車",
+          "type": "音",
+          "difficulty": 3
+        },
+        {
+          "text": "でぐち",
+          "kanji": "出口",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "ひと",
+          "kanji": "人",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "で",
+          "kanji": "出",
+          "type": "訓",
+          "difficulty": 1
+        }
+      ],
+      "spanCount": 4,
+      "compound": true,
+      "length": 27,
+      "sentenceCount": 2,
+      "theme": "乗り物",
+      "scene": "乗り物",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": [
+        "出口"
+      ],
+      "difficulty": {
+        "score": 38.523809523809526,
+        "level": 11,
+        "factors": {
+          "spans": 18,
+          "reading": 6,
+          "compound": 5,
+          "okurigana": 5,
+          "context": 0,
+          "length": 4.523809523809524
+        },
+        "provisional": true,
+        "rawLevel": 8,
+        "structuralLevels": [
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "linguisticScore": 26.666666666666668
+      }
+    }
+  },
+  {
+    "id": "H-723",
+    "source": "ちかてつの でぐちで まつ。おとうさんの すがたが みえた。",
+    "targets": [
+      [
+        1,
+        2,
+        "下"
+      ],
+      [
+        6,
+        9,
+        "出口"
+      ],
+      [
+        26,
+        27,
+        "見"
+      ]
+    ],
+    "okurigana": [
+      26
+    ],
+    "attributes": {
+      "kanji": [
+        "下",
+        "出",
+        "口",
+        "見"
+      ],
+      "readings": [
+        {
+          "text": "か",
+          "kanji": "下",
+          "type": "音",
+          "difficulty": 3
+        },
+        {
+          "text": "でぐち",
+          "kanji": "出口",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "み",
+          "kanji": "見",
+          "type": "訓",
+          "difficulty": 1
+        }
+      ],
+      "spanCount": 3,
+      "compound": true,
+      "length": 24,
+      "sentenceCount": 2,
+      "theme": "乗り物",
+      "scene": "乗り物",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": [
+        "出口"
+      ],
+      "difficulty": {
+        "score": 30.80952380952381,
+        "level": 7,
+        "factors": {
+          "spans": 12,
+          "reading": 5,
+          "compound": 5,
+          "okurigana": 5,
+          "context": 0,
+          "length": 3.8095238095238093
+        },
+        "provisional": true,
+        "rawLevel": 7,
+        "structuralLevels": [
+          4,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "linguisticScore": 25
+      }
+    }
+  },
+  {
+    "id": "H-724",
+    "source": "まちの なかを バスが はしる。みぎてに おおきな ビルが みえる。",
+    "targets": [
+      [
+        0,
+        2,
+        "町"
+      ],
+      [
+        4,
+        6,
+        "中"
+      ],
+      [
+        16,
+        19,
+        "右手"
+      ],
+      [
+        21,
+        23,
+        "大"
+      ],
+      [
+        30,
+        31,
+        "見"
+      ]
+    ],
+    "okurigana": [
+      21,
+      30
+    ],
+    "attributes": {
+      "kanji": [
+        "町",
+        "中",
+        "右",
+        "手",
+        "大",
+        "見"
+      ],
+      "readings": [
+        {
+          "text": "まち",
+          "kanji": "町",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "なか",
+          "kanji": "中",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "みぎて",
+          "kanji": "右手",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "おお",
+          "kanji": "大",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "み",
+          "kanji": "見",
+          "type": "訓",
+          "difficulty": 1
+        }
+      ],
+      "spanCount": 5,
+      "compound": true,
+      "length": 26,
+      "sentenceCount": 2,
+      "theme": "乗り物",
+      "scene": "乗り物",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": [
+        "右手"
+      ],
+      "difficulty": {
+        "score": 48.285714285714285,
+        "level": 14,
+        "factors": {
+          "spans": 24,
+          "reading": 5,
+          "compound": 5,
+          "okurigana": 10,
+          "context": 0,
+          "length": 4.285714285714286
+        },
+        "provisional": true,
+        "rawLevel": 10,
+        "structuralLevels": [
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "linguisticScore": 33.33333333333333
+      }
+    }
+  },
+  {
+    "id": "H-725",
+    "source": "むらの いりぐちに バスが とまる。おとなと こどもが のりこむ。",
+    "targets": [
+      [
+        0,
+        2,
+        "村"
+      ],
+      [
+        4,
+        8,
+        "入口"
+      ],
+      [
+        18,
+        21,
+        "大人"
+      ],
+      [
+        23,
+        24,
+        "子"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "村",
+        "入",
+        "口",
+        "大",
+        "人",
+        "子"
+      ],
+      "readings": [
+        {
+          "text": "むら",
+          "kanji": "村",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "いりぐち",
+          "kanji": "入口",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "おとな",
+          "kanji": "大人",
+          "type": "特殊",
+          "difficulty": 5
+        },
+        {
+          "text": "こ",
+          "kanji": "子",
+          "type": "訓",
+          "difficulty": 1
+        }
+      ],
+      "spanCount": 4,
+      "compound": true,
+      "length": 26,
+      "sentenceCount": 2,
+      "theme": "乗り物",
+      "scene": "乗り物",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": [
+        "入口",
+        "大人"
+      ],
+      "difficulty": {
+        "score": 40.285714285714285,
+        "level": 11,
+        "factors": {
+          "spans": 18,
+          "reading": 8,
+          "compound": 10,
+          "okurigana": 0,
+          "context": 0,
+          "length": 4.285714285714286
+        },
+        "provisional": true,
+        "rawLevel": 9,
+        "structuralLevels": [
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "linguisticScore": 30
+      }
+    }
+  },
+  {
+    "id": "H-726",
+    "source": "てぶくろを はこから だす。あかい うわぎを きて さんぽに いく。",
+    "targets": [
+      [
+        0,
+        1,
+        "手"
+      ],
+      [
+        11,
+        12,
+        "出"
+      ],
+      [
+        14,
+        16,
+        "赤"
+      ],
+      [
+        18,
+        20,
+        "上"
+      ]
+    ],
+    "okurigana": [
+      11,
+      14
+    ],
+    "attributes": {
+      "kanji": [
+        "手",
+        "出",
+        "赤",
+        "上"
+      ],
+      "readings": [
+        {
+          "text": "て",
+          "kanji": "手",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "だ",
+          "kanji": "出",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "あか",
+          "kanji": "赤",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "うわ",
+          "kanji": "上",
+          "type": "訓",
+          "difficulty": 1
+        }
+      ],
+      "spanCount": 4,
+      "compound": false,
+      "length": 26,
+      "sentenceCount": 2,
+      "theme": "家庭生活",
+      "scene": "家庭生活",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": [],
+      "difficulty": {
+        "score": 36.285714285714285,
+        "level": 11,
+        "factors": {
+          "spans": 18,
+          "reading": 4,
+          "compound": 0,
+          "okurigana": 10,
+          "context": 0,
+          "length": 4.285714285714286
+        },
+        "provisional": true,
+        "rawLevel": 8,
+        "structuralLevels": [
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "linguisticScore": 23.333333333333332
+      }
+    }
+  },
+  {
+    "id": "H-727",
+    "source": "かなづちで もくざいに くぎを うつ。ちいさな いすを つくる。",
+    "targets": [
+      [
+        0,
+        2,
+        "金"
+      ],
+      [
+        6,
+        8,
+        "木"
+      ],
+      [
+        19,
+        21,
+        "小"
+      ]
+    ],
+    "okurigana": [
+      19
+    ],
+    "attributes": {
+      "kanji": [
+        "金",
+        "木",
+        "小"
+      ],
+      "readings": [
+        {
+          "text": "かな",
+          "kanji": "金",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "もく",
+          "kanji": "木",
+          "type": "音",
+          "difficulty": 3
+        },
+        {
+          "text": "ちい",
+          "kanji": "小",
+          "type": "訓",
+          "difficulty": 1
+        }
+      ],
+      "spanCount": 3,
+      "compound": false,
+      "length": 25,
+      "sentenceCount": 2,
+      "theme": "家庭生活",
+      "scene": "家庭生活",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": [],
+      "difficulty": {
+        "score": 26.047619047619047,
+        "level": 6,
+        "factors": {
+          "spans": 12,
+          "reading": 5,
+          "compound": 0,
+          "okurigana": 5,
+          "context": 0,
+          "length": 4.0476190476190474
+        },
+        "provisional": true,
+        "rawLevel": 6,
+        "structuralLevels": [
+          4,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "linguisticScore": 16.666666666666664
+      }
+    }
+  },
+  {
+    "id": "H-728",
+    "source": "けいとを みっつに わける。あおと しろの マフラーを あむ。",
+    "targets": [
+      [
+        1,
+        3,
+        "糸"
+      ],
+      [
+        5,
+        7,
+        "三"
+      ],
+      [
+        14,
+        16,
+        "青"
+      ],
+      [
+        18,
+        20,
+        "白"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "糸",
+        "三",
+        "青",
+        "白"
+      ],
+      "readings": [
+        {
+          "text": "いと",
+          "kanji": "糸",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "みっ",
+          "kanji": "三",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "あお",
+          "kanji": "青",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "しろ",
+          "kanji": "白",
+          "type": "訓",
+          "difficulty": 1
+        }
+      ],
+      "spanCount": 4,
+      "compound": false,
+      "length": 24,
+      "sentenceCount": 2,
+      "theme": "家庭生活",
+      "scene": "家庭生活",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": [],
+      "difficulty": {
+        "score": 25.80952380952381,
+        "level": 9,
+        "factors": {
+          "spans": 18,
+          "reading": 4,
+          "compound": 0,
+          "okurigana": 0,
+          "context": 0,
+          "length": 3.8095238095238093
+        },
+        "provisional": true,
+        "rawLevel": 6,
+        "structuralLevels": [
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "linguisticScore": 6.666666666666667
+      }
+    }
+  },
+  {
+    "id": "H-729",
+    "source": "おかねを もって みせに いく。ひゃくえんの パンを ふたつ かう。",
+    "targets": [
+      [
+        1,
+        3,
+        "金"
+      ],
+      [
+        16,
+        21,
+        "百円"
+      ],
+      [
+        27,
+        29,
+        "二"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "金",
+        "百",
+        "円",
+        "二"
+      ],
+      "readings": [
+        {
+          "text": "かね",
+          "kanji": "金",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "ひゃくえん",
+          "kanji": "百円",
+          "type": "音",
+          "difficulty": 3
+        },
+        {
+          "text": "ふた",
+          "kanji": "二",
+          "type": "訓",
+          "difficulty": 1
+        }
+      ],
+      "spanCount": 3,
+      "compound": true,
+      "length": 26,
+      "sentenceCount": 2,
+      "theme": "家庭生活",
+      "scene": "家庭生活",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": [
+        "百円"
+      ],
+      "difficulty": {
+        "score": 26.285714285714285,
+        "level": 7,
+        "factors": {
+          "spans": 12,
+          "reading": 5,
+          "compound": 5,
+          "okurigana": 0,
+          "context": 0,
+          "length": 4.285714285714286
+        },
+        "provisional": true,
+        "rawLevel": 6,
+        "structuralLevels": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "linguisticScore": 16.666666666666664
+      }
+    }
+  },
+  {
+    "id": "H-730",
+    "source": "さんびゃくえんの ほんと ひゃくえんの ノートを かう。ぜんぶで よんひゃくえんだ。",
+    "targets": [
+      [
+        0,
+        7,
+        "三百円"
+      ],
+      [
+        9,
+        11,
+        "本"
+      ],
+      [
+        13,
+        18,
+        "百円"
+      ],
+      [
+        33,
+        40,
+        "四百円"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "三",
+        "百",
+        "円",
+        "本",
+        "四"
+      ],
+      "readings": [
+        {
+          "text": "さんびゃくえん",
+          "kanji": "三百円",
+          "type": "音",
+          "difficulty": 3
+        },
+        {
+          "text": "ほん",
+          "kanji": "本",
+          "type": "音",
+          "difficulty": 3
+        },
+        {
+          "text": "ひゃくえん",
+          "kanji": "百円",
+          "type": "音",
+          "difficulty": 3
+        },
+        {
+          "text": "よんひゃくえん",
+          "kanji": "四百円",
+          "type": "音",
+          "difficulty": 3
+        }
+      ],
+      "spanCount": 4,
+      "compound": true,
+      "length": 35,
+      "sentenceCount": 2,
+      "theme": "家庭生活",
+      "scene": "家庭生活",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": [
+        "三百円",
+        "百円",
+        "四百円"
+      ],
+      "difficulty": {
+        "score": 51.42857142857143,
+        "level": 13,
+        "factors": {
+          "spans": 18,
+          "reading": 12,
+          "compound": 15,
+          "okurigana": 0,
+          "context": 0,
+          "length": 6.428571428571429
+        },
+        "provisional": true,
+        "rawLevel": 11,
+        "structuralLevels": [
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "linguisticScore": 45
+      }
+    }
+  },
+  {
+    "id": "H-731",
+    "source": "たまねぎを みっつ かう。おおきな ふくろに いれて かえる。",
+    "targets": [
+      [
+        0,
+        2,
+        "玉"
+      ],
+      [
+        6,
+        8,
+        "三"
+      ],
+      [
+        13,
+        15,
+        "大"
+      ],
+      [
+        23,
+        24,
+        "入"
+      ]
+    ],
+    "okurigana": [
+      13,
+      23
+    ],
+    "attributes": {
+      "kanji": [
+        "玉",
+        "三",
+        "大",
+        "入"
+      ],
+      "readings": [
+        {
+          "text": "たま",
+          "kanji": "玉",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "みっ",
+          "kanji": "三",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "おお",
+          "kanji": "大",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "い",
+          "kanji": "入",
+          "type": "訓",
+          "difficulty": 1
+        }
+      ],
+      "spanCount": 4,
+      "compound": false,
+      "length": 24,
+      "sentenceCount": 2,
+      "theme": "家庭生活",
+      "scene": "家庭生活",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": [],
+      "difficulty": {
+        "score": 35.80952380952381,
+        "level": 10,
+        "factors": {
+          "spans": 18,
+          "reading": 4,
+          "compound": 0,
+          "okurigana": 10,
+          "context": 0,
+          "length": 3.8095238095238093
+        },
+        "provisional": true,
+        "rawLevel": 8,
+        "structuralLevels": [
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "linguisticScore": 23.333333333333332
+      }
+    }
+  },
+  {
+    "id": "H-732",
+    "source": "しらたまを むっつ つくる。ふたりで みっつずつ たべる。",
+    "targets": [
+      [
+        0,
+        4,
+        "白玉"
+      ],
+      [
+        6,
+        8,
+        "六"
+      ],
+      [
+        14,
+        17,
+        "二人"
+      ],
+      [
+        19,
+        21,
+        "三"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "白",
+        "玉",
+        "六",
+        "二",
+        "人",
+        "三"
+      ],
+      "readings": [
+        {
+          "text": "しらたま",
+          "kanji": "白玉",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "むっ",
+          "kanji": "六",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "ふたり",
+          "kanji": "二人",
+          "type": "特殊",
+          "difficulty": 5
+        },
+        {
+          "text": "みっ",
+          "kanji": "三",
+          "type": "訓",
+          "difficulty": 1
+        }
+      ],
+      "spanCount": 4,
+      "compound": true,
+      "length": 23,
+      "sentenceCount": 2,
+      "theme": "家庭生活",
+      "scene": "家庭生活",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": [
+        "白玉",
+        "二人"
+      ],
+      "difficulty": {
+        "score": 39.57142857142857,
+        "level": 11,
+        "factors": {
+          "spans": 18,
+          "reading": 8,
+          "compound": 10,
+          "okurigana": 0,
+          "context": 0,
+          "length": 3.5714285714285716
+        },
+        "provisional": true,
+        "rawLevel": 8,
+        "structuralLevels": [
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "linguisticScore": 30
+      }
+    }
+  },
+  {
+    "id": "H-733",
+    "source": "はっぽんの クレヨンを ならべる。あかと あおで おおきな えを かく。",
+    "targets": [
+      [
+        0,
+        4,
+        "八本"
+      ],
+      [
+        17,
+        19,
+        "赤"
+      ],
+      [
+        21,
+        23,
+        "青"
+      ],
+      [
+        25,
+        27,
+        "大"
+      ]
+    ],
+    "okurigana": [
+      25
+    ],
+    "attributes": {
+      "kanji": [
+        "八",
+        "本",
+        "赤",
+        "青",
+        "大"
+      ],
+      "readings": [
+        {
+          "text": "はっぽん",
+          "kanji": "八本",
+          "type": "音",
+          "difficulty": 3
+        },
+        {
+          "text": "あか",
+          "kanji": "赤",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "あお",
+          "kanji": "青",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "おお",
+          "kanji": "大",
+          "type": "訓",
+          "difficulty": 1
+        }
+      ],
+      "spanCount": 4,
+      "compound": true,
+      "length": 28,
+      "sentenceCount": 2,
+      "theme": "家庭生活",
+      "scene": "家庭生活",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": [
+        "八本"
+      ],
+      "difficulty": {
+        "score": 38.76190476190476,
+        "level": 11,
+        "factors": {
+          "spans": 18,
+          "reading": 6,
+          "compound": 5,
+          "okurigana": 5,
+          "context": 0,
+          "length": 4.761904761904762
+        },
+        "provisional": true,
+        "rawLevel": 8,
+        "structuralLevels": [
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "linguisticScore": 26.666666666666668
+      }
+    }
+  },
+  {
+    "id": "H-734",
+    "source": "こいぬが みぎあしを あげる。みみを ぴんと たてて こちらを みる。",
+    "targets": [
+      [
+        0,
+        3,
+        "子犬"
+      ],
+      [
+        5,
+        9,
+        "右足"
+      ],
+      [
+        11,
+        12,
+        "上"
+      ],
+      [
+        15,
+        17,
+        "耳"
+      ],
+      [
+        23,
+        24,
+        "立"
+      ],
+      [
+        32,
+        33,
+        "見"
+      ]
+    ],
+    "okurigana": [
+      11,
+      23,
+      32
+    ],
+    "attributes": {
+      "kanji": [
+        "子",
+        "犬",
+        "右",
+        "足",
+        "上",
+        "耳",
+        "立",
+        "見"
+      ],
+      "readings": [
+        {
+          "text": "こいぬ",
+          "kanji": "子犬",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "みぎあし",
+          "kanji": "右足",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "あ",
+          "kanji": "上",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "みみ",
+          "kanji": "耳",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "た",
+          "kanji": "立",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "み",
+          "kanji": "見",
+          "type": "訓",
+          "difficulty": 1
+        }
+      ],
+      "spanCount": 6,
+      "compound": true,
+      "length": 27,
+      "sentenceCount": 2,
+      "theme": "遊び・運動",
+      "scene": "遊び・運動",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": [
+        "子犬",
+        "右足"
+      ],
+      "difficulty": {
+        "score": 65.52380952380952,
+        "level": 17,
+        "factors": {
+          "spans": 30,
+          "reading": 6,
+          "compound": 10,
+          "okurigana": 15,
+          "context": 0,
+          "length": 4.523809523809524
+        },
+        "provisional": true,
+        "rawLevel": 14,
+        "structuralLevels": [
+          17
+        ],
+        "linguisticScore": 51.66666666666667
+      }
+    }
+  },
+  {
+    "id": "H-735",
+    "source": "ねこが はこの なかに はいる。ちいさな かおを だす。",
+    "targets": [
+      [
+        8,
+        10,
+        "中"
+      ],
+      [
+        12,
+        14,
+        "入"
+      ],
+      [
+        16,
+        18,
+        "小"
+      ],
+      [
+        25,
+        26,
+        "出"
+      ]
+    ],
+    "okurigana": [
+      12,
+      16,
+      25
+    ],
+    "attributes": {
+      "kanji": [
+        "中",
+        "入",
+        "小",
+        "出"
+      ],
+      "readings": [
+        {
+          "text": "なか",
+          "kanji": "中",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "はい",
+          "kanji": "入",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "ちい",
+          "kanji": "小",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "だ",
+          "kanji": "出",
+          "type": "訓",
+          "difficulty": 1
+        }
+      ],
+      "spanCount": 4,
+      "compound": false,
+      "length": 21,
+      "sentenceCount": 2,
+      "theme": "遊び・運動",
+      "scene": "遊び・運動",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": [],
+      "difficulty": {
+        "score": 40.095238095238095,
+        "level": 10,
+        "factors": {
+          "spans": 18,
+          "reading": 4,
+          "compound": 0,
+          "okurigana": 15,
+          "context": 0,
+          "length": 3.0952380952380953
+        },
+        "provisional": true,
+        "rawLevel": 9,
+        "structuralLevels": [
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "linguisticScore": 31.666666666666664
+      }
+    }
+  },
+  {
+    "id": "H-736",
+    "source": "きんぎょが みずの なかを およぐ。ちいさな くちで えさを たべる。",
+    "targets": [
+      [
+        0,
+        2,
+        "金"
+      ],
+      [
+        6,
+        8,
+        "水"
+      ],
+      [
+        10,
+        12,
+        "中"
+      ],
+      [
+        18,
+        20,
+        "小"
+      ],
+      [
+        23,
+        25,
+        "口"
+      ]
+    ],
+    "okurigana": [
+      18
+    ],
+    "attributes": {
+      "kanji": [
+        "金",
+        "水",
+        "中",
+        "小",
+        "口"
+      ],
+      "readings": [
+        {
+          "text": "きん",
+          "kanji": "金",
+          "type": "音",
+          "difficulty": 3
+        },
+        {
+          "text": "みず",
+          "kanji": "水",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "なか",
+          "kanji": "中",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "ちい",
+          "kanji": "小",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "くち",
+          "kanji": "口",
+          "type": "訓",
+          "difficulty": 1
+        }
+      ],
+      "spanCount": 5,
+      "compound": false,
+      "length": 27,
+      "sentenceCount": 2,
+      "theme": "遊び・運動",
+      "scene": "遊び・運動",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": [],
+      "difficulty": {
+        "score": 40.523809523809526,
+        "level": 14,
+        "factors": {
+          "spans": 24,
+          "reading": 7,
+          "compound": 0,
+          "okurigana": 5,
+          "context": 0,
+          "length": 4.523809523809524
+        },
+        "provisional": true,
+        "rawLevel": 9,
+        "structuralLevels": [
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "linguisticScore": 20
+      }
+    }
+  },
+  {
+    "id": "H-737",
+    "source": "おとこの こが ひだりあしで ボールを ける。おんなの こが うけとる。",
+    "targets": [
+      [
+        0,
+        3,
+        "男"
+      ],
+      [
+        5,
+        6,
+        "子"
+      ],
+      [
+        8,
+        13,
+        "左足"
+      ],
+      [
+        23,
+        26,
+        "女"
+      ],
+      [
+        28,
+        29,
+        "子"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "男",
+        "子",
+        "左",
+        "足",
+        "女"
+      ],
+      "readings": [
+        {
+          "text": "おとこ",
+          "kanji": "男",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "こ",
+          "kanji": "子",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "ひだりあし",
+          "kanji": "左足",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "おんな",
+          "kanji": "女",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "こ",
+          "kanji": "子",
+          "type": "訓",
+          "difficulty": 1
+        }
+      ],
+      "spanCount": 5,
+      "compound": true,
+      "length": 28,
+      "sentenceCount": 2,
+      "theme": "遊び・運動",
+      "scene": "遊び・運動",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": [
+        "左足"
+      ],
+      "difficulty": {
+        "score": 38.76190476190476,
+        "level": 14,
+        "factors": {
+          "spans": 24,
+          "reading": 5,
+          "compound": 5,
+          "okurigana": 0,
+          "context": 0,
+          "length": 4.761904761904762
+        },
+        "provisional": true,
+        "rawLevel": 8,
+        "structuralLevels": [
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "linguisticScore": 16.666666666666664
+      }
+    }
+  },
+  {
+    "id": "H-738",
+    "source": "よにんで なわとびを する。じょうずに とべたら てを たたく。",
+    "targets": [
+      [
+        0,
+        3,
+        "四人"
+      ],
+      [
+        14,
+        18,
+        "上手"
+      ],
+      [
+        25,
+        26,
+        "手"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "四",
+        "人",
+        "上",
+        "手"
+      ],
+      "readings": [
+        {
+          "text": "よにん",
+          "kanji": "四人",
+          "type": "混合",
+          "difficulty": 4
+        },
+        {
+          "text": "じょうず",
+          "kanji": "上手",
+          "type": "音",
+          "difficulty": 3
+        },
+        {
+          "text": "て",
+          "kanji": "手",
+          "type": "訓",
+          "difficulty": 1
+        }
+      ],
+      "spanCount": 3,
+      "compound": true,
+      "length": 25,
+      "sentenceCount": 2,
+      "theme": "遊び・運動",
+      "scene": "遊び・運動",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": [
+        "四人",
+        "上手"
+      ],
+      "difficulty": {
+        "score": 34.04761904761905,
+        "level": 8,
+        "factors": {
+          "spans": 12,
+          "reading": 8,
+          "compound": 10,
+          "okurigana": 0,
+          "context": 0,
+          "length": 4.0476190476190474
+        },
+        "provisional": true,
+        "rawLevel": 7,
+        "structuralLevels": [
+          4,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "linguisticScore": 30
+      }
+    }
+  },
+  {
+    "id": "H-739",
+    "source": "たいりょくを つけるために はしる。あしが つかれたら きゅうけいする。",
+    "targets": [
+      [
+        2,
+        5,
+        "力"
+      ],
+      [
+        18,
+        20,
+        "足"
+      ],
+      [
+        28,
+        31,
+        "休"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "力",
+        "足",
+        "休"
+      ],
+      "readings": [
+        {
+          "text": "りょく",
+          "kanji": "力",
+          "type": "音",
+          "difficulty": 3
+        },
+        {
+          "text": "あし",
+          "kanji": "足",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "きゅう",
+          "kanji": "休",
+          "type": "音",
+          "difficulty": 3
+        }
+      ],
+      "spanCount": 3,
+      "compound": false,
+      "length": 30,
+      "sentenceCount": 2,
+      "theme": "遊び・運動",
+      "scene": "遊び・運動",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": [],
+      "difficulty": {
+        "score": 24.238095238095237,
+        "level": 7,
+        "factors": {
+          "spans": 12,
+          "reading": 7,
+          "compound": 0,
+          "okurigana": 0,
+          "context": 0,
+          "length": 5.238095238095238
+        },
+        "provisional": true,
+        "rawLevel": 5,
+        "structuralLevels": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "linguisticScore": 11.666666666666666
+      }
+    }
+  },
+  {
+    "id": "H-740",
+    "source": "りょうてを うえに のばす。つぎに みぎあしを まえに だす。",
+    "targets": [
+      [
+        3,
+        4,
+        "手"
+      ],
+      [
+        6,
+        8,
+        "上"
+      ],
+      [
+        18,
+        22,
+        "右足"
+      ],
+      [
+        28,
+        29,
+        "出"
+      ]
+    ],
+    "okurigana": [
+      28
+    ],
+    "attributes": {
+      "kanji": [
+        "手",
+        "上",
+        "右",
+        "足",
+        "出"
+      ],
+      "readings": [
+        {
+          "text": "て",
+          "kanji": "手",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "うえ",
+          "kanji": "上",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "みぎあし",
+          "kanji": "右足",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "だ",
+          "kanji": "出",
+          "type": "訓",
+          "difficulty": 1
+        }
+      ],
+      "spanCount": 4,
+      "compound": true,
+      "length": 24,
+      "sentenceCount": 2,
+      "theme": "遊び・運動",
+      "scene": "遊び・運動",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": [
+        "右足"
+      ],
+      "difficulty": {
+        "score": 35.80952380952381,
+        "level": 10,
+        "factors": {
+          "spans": 18,
+          "reading": 4,
+          "compound": 5,
+          "okurigana": 5,
+          "context": 0,
+          "length": 3.8095238095238093
+        },
+        "provisional": true,
+        "rawLevel": 8,
+        "structuralLevels": [
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "linguisticScore": 23.333333333333332
+      }
+    }
+  },
+  {
+    "id": "H-741",
+    "source": "いちがつ ついたちに はつひのでを みる。",
+    "targets": [
+      [
+        0,
+        4,
+        "一月"
+      ],
+      [
+        5,
+        9,
+        "一日"
+      ],
+      [
+        13,
+        14,
+        "日"
+      ],
+      [
+        15,
+        16,
+        "出"
+      ],
+      [
+        18,
+        19,
+        "見"
+      ]
+    ],
+    "okurigana": [
+      18
+    ],
+    "attributes": {
+      "kanji": [
+        "一",
+        "月",
+        "日",
+        "出",
+        "見"
+      ],
+      "readings": [
+        {
+          "text": "いちがつ",
+          "kanji": "一月",
+          "type": "音",
+          "difficulty": 3
+        },
+        {
+          "text": "ついたち",
+          "kanji": "一日",
+          "type": "特殊",
+          "difficulty": 5
+        },
+        {
+          "text": "ひ",
+          "kanji": "日",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "で",
+          "kanji": "出",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "み",
+          "kanji": "見",
+          "type": "訓",
+          "difficulty": 1
+        }
+      ],
+      "spanCount": 5,
+      "compound": true,
+      "length": 17,
+      "sentenceCount": 1,
+      "theme": "季節・行事",
+      "scene": "季節・行事",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": [
+        "一月",
+        "一日"
+      ],
+      "difficulty": {
+        "score": 52.142857142857146,
+        "level": null,
+        "factors": {
+          "spans": 24,
+          "reading": 11,
+          "compound": 10,
+          "okurigana": 5,
+          "context": 0,
+          "length": 2.142857142857143
+        },
+        "provisional": true,
+        "rawLevel": 11,
+        "structuralLevels": [],
+        "linguisticScore": 43.333333333333336
+      }
+    }
+  },
+  {
+    "id": "H-742",
+    "source": "にがつに まめまきを する。おおきな こえで おにを おいだす。",
+    "targets": [
+      [
+        0,
+        3,
+        "二月"
+      ],
+      [
+        14,
+        16,
+        "大"
+      ],
+      [
+        29,
+        30,
+        "出"
+      ]
+    ],
+    "okurigana": [
+      14,
+      29
+    ],
+    "attributes": {
+      "kanji": [
+        "二",
+        "月",
+        "大",
+        "出"
+      ],
+      "readings": [
+        {
+          "text": "にがつ",
+          "kanji": "二月",
+          "type": "音",
+          "difficulty": 3
+        },
+        {
+          "text": "おお",
+          "kanji": "大",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "だ",
+          "kanji": "出",
+          "type": "訓",
+          "difficulty": 1
+        }
+      ],
+      "spanCount": 3,
+      "compound": true,
+      "length": 25,
+      "sentenceCount": 2,
+      "theme": "季節・行事",
+      "scene": "季節・行事",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": [
+        "二月"
+      ],
+      "difficulty": {
+        "score": 36.04761904761905,
+        "level": 8,
+        "factors": {
+          "spans": 12,
+          "reading": 5,
+          "compound": 5,
+          "okurigana": 10,
+          "context": 0,
+          "length": 4.0476190476190474
+        },
+        "provisional": true,
+        "rawLevel": 8,
+        "structuralLevels": [
+          4,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "linguisticScore": 33.33333333333333
+      }
+    }
+  },
+  {
+    "id": "H-743",
+    "source": "しがつに にゅうがくする。あたらしい ほんを てに とる。",
+    "targets": [
+      [
+        0,
+        3,
+        "四月"
+      ],
+      [
+        5,
+        10,
+        "入学"
+      ],
+      [
+        19,
+        21,
+        "本"
+      ],
+      [
+        23,
+        24,
+        "手"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "四",
+        "月",
+        "入",
+        "学",
+        "本",
+        "手"
+      ],
+      "readings": [
+        {
+          "text": "しがつ",
+          "kanji": "四月",
+          "type": "音",
+          "difficulty": 3
+        },
+        {
+          "text": "にゅうがく",
+          "kanji": "入学",
+          "type": "音",
+          "difficulty": 3
+        },
+        {
+          "text": "ほん",
+          "kanji": "本",
+          "type": "音",
+          "difficulty": 3
+        },
+        {
+          "text": "て",
+          "kanji": "手",
+          "type": "訓",
+          "difficulty": 1
+        }
+      ],
+      "spanCount": 4,
+      "compound": true,
+      "length": 23,
+      "sentenceCount": 2,
+      "theme": "季節・行事",
+      "scene": "季節・行事",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": [
+        "四月",
+        "入学"
+      ],
+      "difficulty": {
+        "score": 41.57142857142857,
+        "level": 11,
+        "factors": {
+          "spans": 18,
+          "reading": 10,
+          "compound": 10,
+          "okurigana": 0,
+          "context": 0,
+          "length": 3.5714285714285716
+        },
+        "provisional": true,
+        "rawLevel": 9,
+        "structuralLevels": [
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "linguisticScore": 33.33333333333333
+      }
+    }
+  },
+  {
+    "id": "H-744",
+    "source": "ごがつに こいのぼりを かざる。あおぞらを みあげて うたを うたう。",
+    "targets": [
+      [
+        0,
+        3,
+        "五月"
+      ],
+      [
+        16,
+        20,
+        "青空"
+      ],
+      [
+        22,
+        24,
+        "見上"
+      ]
+    ],
+    "okurigana": [
+      22
+    ],
+    "attributes": {
+      "kanji": [
+        "五",
+        "月",
+        "青",
+        "空",
+        "見",
+        "上"
+      ],
+      "readings": [
+        {
+          "text": "ごがつ",
+          "kanji": "五月",
+          "type": "音",
+          "difficulty": 3
+        },
+        {
+          "text": "あおぞら",
+          "kanji": "青空",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "みあ",
+          "kanji": "見上",
+          "type": "訓",
+          "difficulty": 1
+        }
+      ],
+      "spanCount": 3,
+      "compound": true,
+      "length": 28,
+      "sentenceCount": 2,
+      "theme": "季節・行事",
+      "scene": "季節・行事",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": [
+        "五月",
+        "青空",
+        "見上"
+      ],
+      "difficulty": {
+        "score": 41.76190476190476,
+        "level": 9,
+        "factors": {
+          "spans": 12,
+          "reading": 5,
+          "compound": 15,
+          "okurigana": 5,
+          "context": 0,
+          "length": 4.761904761904762
+        },
+        "provisional": true,
+        "rawLevel": 9,
+        "structuralLevels": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "linguisticScore": 41.66666666666667
+      }
+    }
+  },
+  {
+    "id": "H-745",
+    "source": "ろくがつは あめが よく ふる。あまみずが バケツに たまる。",
+    "targets": [
+      [
+        0,
+        4,
+        "六月"
+      ],
+      [
+        6,
+        8,
+        "雨"
+      ],
+      [
+        16,
+        20,
+        "雨水"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "六",
+        "月",
+        "雨",
+        "水"
+      ],
+      "readings": [
+        {
+          "text": "ろくがつ",
+          "kanji": "六月",
+          "type": "音",
+          "difficulty": 3
+        },
+        {
+          "text": "あめ",
+          "kanji": "雨",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "あまみず",
+          "kanji": "雨水",
+          "type": "訓",
+          "difficulty": 1
+        }
+      ],
+      "spanCount": 3,
+      "compound": true,
+      "length": 24,
+      "sentenceCount": 2,
+      "theme": "季節・行事",
+      "scene": "季節・行事",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": [
+        "六月",
+        "雨水"
+      ],
+      "difficulty": {
+        "score": 30.80952380952381,
+        "level": 7,
+        "factors": {
+          "spans": 12,
+          "reading": 5,
+          "compound": 10,
+          "okurigana": 0,
+          "context": 0,
+          "length": 3.8095238095238093
+        },
+        "provisional": true,
+        "rawLevel": 7,
+        "structuralLevels": [
+          4,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "linguisticScore": 25
+      }
+    }
+  },
+  {
+    "id": "H-746",
+    "source": "しちがつに プールへ はいる。みずの なかで めを あける。",
+    "targets": [
+      [
+        0,
+        4,
+        "七月"
+      ],
+      [
+        11,
+        13,
+        "入"
+      ],
+      [
+        15,
+        17,
+        "水"
+      ],
+      [
+        19,
+        21,
+        "中"
+      ],
+      [
+        23,
+        24,
+        "目"
+      ]
+    ],
+    "okurigana": [
+      11
+    ],
+    "attributes": {
+      "kanji": [
+        "七",
+        "月",
+        "入",
+        "水",
+        "中",
+        "目"
+      ],
+      "readings": [
+        {
+          "text": "しちがつ",
+          "kanji": "七月",
+          "type": "音",
+          "difficulty": 3
+        },
+        {
+          "text": "はい",
+          "kanji": "入",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "みず",
+          "kanji": "水",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "なか",
+          "kanji": "中",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "め",
+          "kanji": "目",
+          "type": "訓",
+          "difficulty": 1
+        }
+      ],
+      "spanCount": 5,
+      "compound": true,
+      "length": 23,
+      "sentenceCount": 2,
+      "theme": "季節・行事",
+      "scene": "季節・行事",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": [
+        "七月"
+      ],
+      "difficulty": {
+        "score": 44.57142857142857,
+        "level": 13,
+        "factors": {
+          "spans": 24,
+          "reading": 7,
+          "compound": 5,
+          "okurigana": 5,
+          "context": 0,
+          "length": 3.5714285714285716
+        },
+        "provisional": true,
+        "rawLevel": 9,
+        "structuralLevels": [
+          13,
+          14,
+          15
+        ],
+        "linguisticScore": 28.333333333333332
+      }
+    }
+  },
+  {
+    "id": "H-747",
+    "source": "はちがつの よるに はなびを みる。おおきな おとが ひびく。",
+    "targets": [
+      [
+        0,
+        4,
+        "八月"
+      ],
+      [
+        10,
+        13,
+        "花火"
+      ],
+      [
+        15,
+        16,
+        "見"
+      ],
+      [
+        18,
+        20,
+        "大"
+      ],
+      [
+        23,
+        25,
+        "音"
+      ]
+    ],
+    "okurigana": [
+      15,
+      18
+    ],
+    "attributes": {
+      "kanji": [
+        "八",
+        "月",
+        "花",
+        "火",
+        "見",
+        "大",
+        "音"
+      ],
+      "readings": [
+        {
+          "text": "はちがつ",
+          "kanji": "八月",
+          "type": "音",
+          "difficulty": 3
+        },
+        {
+          "text": "はなび",
+          "kanji": "花火",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "み",
+          "kanji": "見",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "おお",
+          "kanji": "大",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "おと",
+          "kanji": "音",
+          "type": "訓",
+          "difficulty": 1
+        }
+      ],
+      "spanCount": 5,
+      "compound": true,
+      "length": 24,
+      "sentenceCount": 2,
+      "theme": "季節・行事",
+      "scene": "季節・行事",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": [
+        "八月",
+        "花火"
+      ],
+      "difficulty": {
+        "score": 54.80952380952381,
+        "level": 14,
+        "factors": {
+          "spans": 24,
+          "reading": 7,
+          "compound": 10,
+          "okurigana": 10,
+          "context": 0,
+          "length": 3.8095238095238093
+        },
+        "provisional": true,
+        "rawLevel": 11,
+        "structuralLevels": [
+          13,
+          14,
+          15,
+          16
+        ],
+        "linguisticScore": 45
+      }
+    }
+  },
+  {
+    "id": "H-748",
+    "source": "くがつに なると むしの ねが きこえる。よるの そらに つきが うかぶ。",
+    "targets": [
+      [
+        0,
+        3,
+        "九月"
+      ],
+      [
+        9,
+        11,
+        "虫"
+      ],
+      [
+        13,
+        14,
+        "音"
+      ],
+      [
+        25,
+        27,
+        "空"
+      ],
+      [
+        29,
+        31,
+        "月"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "九",
+        "月",
+        "虫",
+        "音",
+        "空"
+      ],
+      "readings": [
+        {
+          "text": "くがつ",
+          "kanji": "九月",
+          "type": "音",
+          "difficulty": 3
+        },
+        {
+          "text": "むし",
+          "kanji": "虫",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "ね",
+          "kanji": "音",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "そら",
+          "kanji": "空",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "つき",
+          "kanji": "月",
+          "type": "訓",
+          "difficulty": 1
+        }
+      ],
+      "spanCount": 5,
+      "compound": true,
+      "length": 28,
+      "sentenceCount": 2,
+      "theme": "季節・行事",
+      "scene": "季節・行事",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": [
+        "九月"
+      ],
+      "difficulty": {
+        "score": 40.76190476190476,
+        "level": 14,
+        "factors": {
+          "spans": 24,
+          "reading": 7,
+          "compound": 5,
+          "okurigana": 0,
+          "context": 0,
+          "length": 4.761904761904762
+        },
+        "provisional": true,
+        "rawLevel": 9,
+        "structuralLevels": [
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "linguisticScore": 20
+      }
+    }
+  },
+  {
+    "id": "H-749",
+    "source": "じゅうがつに やまへ いく。あかい はが きから ひらひら おちる。",
+    "targets": [
+      [
+        0,
+        5,
+        "十月"
+      ],
+      [
+        7,
+        9,
+        "山"
+      ],
+      [
+        14,
+        16,
+        "赤"
+      ],
+      [
+        21,
+        22,
+        "木"
+      ]
+    ],
+    "okurigana": [
+      14
+    ],
+    "attributes": {
+      "kanji": [
+        "十",
+        "月",
+        "山",
+        "赤",
+        "木"
+      ],
+      "readings": [
+        {
+          "text": "じゅうがつ",
+          "kanji": "十月",
+          "type": "音",
+          "difficulty": 3
+        },
+        {
+          "text": "やま",
+          "kanji": "山",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "あか",
+          "kanji": "赤",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "き",
+          "kanji": "木",
+          "type": "訓",
+          "difficulty": 1
+        }
+      ],
+      "spanCount": 4,
+      "compound": true,
+      "length": 26,
+      "sentenceCount": 2,
+      "theme": "季節・行事",
+      "scene": "季節・行事",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": [
+        "十月"
+      ],
+      "difficulty": {
+        "score": 38.285714285714285,
+        "level": 11,
+        "factors": {
+          "spans": 18,
+          "reading": 6,
+          "compound": 5,
+          "okurigana": 5,
+          "context": 0,
+          "length": 4.285714285714286
+        },
+        "provisional": true,
+        "rawLevel": 8,
+        "structuralLevels": [
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "linguisticScore": 26.666666666666668
+      }
+    }
+  },
+  {
+    "id": "H-750",
+    "source": "じゅうにがつに しろい ゆきが ふる。おおきな ゆきだるまを ふたりで つくる。",
+    "targets": [
+      [
+        0,
+        6,
+        "十二月"
+      ],
+      [
+        8,
+        10,
+        "白"
+      ],
+      [
+        19,
+        21,
+        "大"
+      ],
+      [
+        31,
+        34,
+        "二人"
+      ]
+    ],
+    "okurigana": [
+      8,
+      19
+    ],
+    "attributes": {
+      "kanji": [
+        "十",
+        "二",
+        "月",
+        "白",
+        "大",
+        "人"
+      ],
+      "readings": [
+        {
+          "text": "じゅうにがつ",
+          "kanji": "十二月",
+          "type": "音",
+          "difficulty": 3
+        },
+        {
+          "text": "しろ",
+          "kanji": "白",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "おお",
+          "kanji": "大",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "ふたり",
+          "kanji": "二人",
+          "type": "特殊",
+          "difficulty": 5
+        }
+      ],
+      "spanCount": 4,
+      "compound": true,
+      "length": 32,
+      "sentenceCount": 2,
+      "theme": "季節・行事",
+      "scene": "季節・行事",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": [
+        "十二月",
+        "二人"
+      ],
+      "difficulty": {
+        "score": 58.714285714285715,
+        "level": 14,
+        "factors": {
+          "spans": 18,
+          "reading": 10,
+          "compound": 15,
+          "okurigana": 10,
+          "context": 0,
+          "length": 5.714285714285714
+        },
+        "provisional": true,
+        "rawLevel": 12,
+        "structuralLevels": [
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "linguisticScore": 58.333333333333336
+      }
+    }
   }
 ]
