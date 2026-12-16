@@ -5,39 +5,41 @@
   "rows": [
     {
       "kanji": "一",
-      "usable": 4,
+      "usable": 5,
       "minimumAdditional": 0,
-      "targetAdditional": 2,
+      "targetAdditional": 1,
       "existingReadings": [
         "ひと",
         "いちねん",
-        "いっぽん"
+        "いっぽん",
+        "ひとり"
       ],
       "existingIds": [
         "L01-001",
         "L02-001",
         "H-188",
-        "H-255"
-      ],
-      "flaggedIds": [
+        "H-255",
         "H-296"
       ],
+      "flaggedIds": [],
       "readingReview": "pending"
     },
     {
       "kanji": "右",
-      "usable": 4,
+      "usable": 5,
       "minimumAdditional": 0,
-      "targetAdditional": 2,
+      "targetAdditional": 1,
       "existingReadings": [
         "みぎ",
-        "みぎあし"
+        "みぎあし",
+        "みぎて"
       ],
       "existingIds": [
         "L01-002",
         "L02-002",
         "H-201",
-        "H-265"
+        "H-265",
+        "H-293"
       ],
       "flaggedIds": [],
       "readingReview": "pending"
@@ -170,20 +172,19 @@
     },
     {
       "kanji": "貝",
-      "usable": 3,
+      "usable": 4,
       "minimumAdditional": 0,
-      "targetAdditional": 3,
+      "targetAdditional": 2,
       "existingReadings": [
         "かい"
       ],
       "existingIds": [
         "L01-010",
         "L01-098",
-        "L02-010"
-      ],
-      "flaggedIds": [
+        "L02-010",
         "H-288"
       ],
+      "flaggedIds": [],
       "readingReview": "pending"
     },
     {
@@ -276,20 +277,19 @@
     },
     {
       "kanji": "玉",
-      "usable": 3,
+      "usable": 4,
       "minimumAdditional": 0,
-      "targetAdditional": 3,
+      "targetAdditional": 2,
       "existingReadings": [
         "たま"
       ],
       "existingIds": [
         "L01-015",
         "L01-095",
-        "L02-015"
-      ],
-      "flaggedIds": [
+        "L02-015",
         "H-216"
       ],
+      "flaggedIds": [],
       "readingReview": "pending"
     },
     {
@@ -310,7 +310,7 @@
     },
     {
       "kanji": "空",
-      "usable": 7,
+      "usable": 8,
       "minimumAdditional": 0,
       "targetAdditional": 0,
       "existingReadings": [
@@ -320,6 +320,7 @@
         "L01-017",
         "L01-085",
         "L02-017",
+        "H-152",
         "H-249",
         "H-277",
         "H-278",
@@ -380,7 +381,7 @@
     },
     {
       "kanji": "見",
-      "usable": 6,
+      "usable": 8,
       "minimumAdditional": 0,
       "targetAdditional": 0,
       "existingReadings": [
@@ -388,7 +389,9 @@
       ],
       "existingIds": [
         "L01-020",
+        "L01-045",
         "L02-020",
+        "H-153",
         "H-209",
         "H-213",
         "H-273",
@@ -399,9 +402,9 @@
     },
     {
       "kanji": "五",
-      "usable": 3,
+      "usable": 4,
       "minimumAdditional": 0,
-      "targetAdditional": 3,
+      "targetAdditional": 2,
       "existingReadings": [
         "いつ",
         "ごほん"
@@ -409,11 +412,10 @@
       "existingIds": [
         "L01-021",
         "L02-021",
-        "H-210"
-      ],
-      "flaggedIds": [
+        "H-210",
         "H-259"
       ],
+      "flaggedIds": [],
       "readingReview": "pending"
     },
     {
@@ -453,43 +455,43 @@
     },
     {
       "kanji": "三",
-      "usable": 6,
+      "usable": 8,
       "minimumAdditional": 0,
       "targetAdditional": 0,
       "existingReadings": [
         "みっ",
-        "さんぼん",
-        "みっか"
+        "みっか",
+        "さんぼん"
       ],
       "existingIds": [
         "L01-024",
         "L02-024",
+        "H-183",
         "H-212",
         "H-242",
         "H-257",
-        "H-274"
-      ],
-      "flaggedIds": [
+        "H-274",
         "H-288"
       ],
+      "flaggedIds": [],
       "readingReview": "pending"
     },
     {
       "kanji": "山",
-      "usable": 3,
+      "usable": 5,
       "minimumAdditional": 0,
-      "targetAdditional": 3,
+      "targetAdditional": 1,
       "existingReadings": [
         "やま"
       ],
       "existingIds": [
         "L01-025",
         "L02-025",
-        "H-213"
-      ],
-      "flaggedIds": [
+        "L02-045",
+        "H-213",
         "H-279"
       ],
+      "flaggedIds": [],
       "readingReview": "pending"
     },
     {
@@ -579,22 +581,23 @@
     },
     {
       "kanji": "七",
-      "usable": 4,
+      "usable": 6,
       "minimumAdditional": 0,
-      "targetAdditional": 2,
+      "targetAdditional": 0,
       "existingReadings": [
         "なな",
+        "しちねん",
         "しちがつ"
       ],
       "existingIds": [
         "L01-031",
         "L02-031",
+        "H-187",
+        "H-216",
         "H-251",
         "H-252"
       ],
-      "flaggedIds": [
-        "H-216"
-      ],
+      "flaggedIds": [],
       "readingReview": "pending"
     },
     {
@@ -615,30 +618,30 @@
     },
     {
       "kanji": "手",
-      "usable": 5,
+      "usable": 6,
       "minimumAdditional": 0,
-      "targetAdditional": 1,
+      "targetAdditional": 0,
       "existingReadings": [
         "て",
-        "ひだりて"
+        "ひだりて",
+        "みぎて"
       ],
       "existingIds": [
         "L01-033",
         "L01-087",
         "L02-033",
         "H-266",
-        "H-270"
-      ],
-      "flaggedIds": [
+        "H-270",
         "H-293"
       ],
+      "flaggedIds": [],
       "readingReview": "pending"
     },
     {
       "kanji": "十",
-      "usable": 4,
+      "usable": 6,
       "minimumAdditional": 0,
-      "targetAdditional": 2,
+      "targetAdditional": 0,
       "existingReadings": [
         "じゅう",
         "じっ",
@@ -647,14 +650,13 @@
       ],
       "existingIds": [
         "L01-034",
+        "L02-034",
         "H-157",
         "H-158",
-        "H-243"
-      ],
-      "flaggedIds": [
-        "L02-034",
+        "H-243",
         "H-262"
       ],
+      "flaggedIds": [],
       "readingReview": "pending"
     },
     {
@@ -710,7 +712,7 @@
     },
     {
       "kanji": "上",
-      "usable": 9,
+      "usable": 11,
       "minimumAdditional": 0,
       "targetAdditional": 0,
       "existingReadings": [
@@ -719,6 +721,7 @@
         "のぼ"
       ],
       "existingIds": [
+        "L01-038",
         "L02-038",
         "H-159",
         "H-160",
@@ -727,11 +730,10 @@
         "H-268",
         "H-270",
         "H-271",
+        "H-279",
         "H-287"
       ],
-      "flaggedIds": [
-        "L01-038"
-      ],
+      "flaggedIds": [],
       "readingReview": "pending"
     },
     {
@@ -753,20 +755,20 @@
     },
     {
       "kanji": "人",
-      "usable": 3,
+      "usable": 4,
       "minimumAdditional": 0,
-      "targetAdditional": 3,
+      "targetAdditional": 2,
       "existingReadings": [
-        "ひと"
+        "ひと",
+        "ひとり"
       ],
       "existingIds": [
         "L01-040",
         "L02-040",
-        "H-172"
-      ],
-      "flaggedIds": [
+        "H-172",
         "H-296"
       ],
+      "flaggedIds": [],
       "readingReview": "pending"
     },
     {
@@ -788,22 +790,21 @@
     },
     {
       "kanji": "正",
-      "usable": 5,
+      "usable": 6,
       "minimumAdditional": 0,
-      "targetAdditional": 1,
+      "targetAdditional": 0,
       "existingReadings": [
         "ただ"
       ],
       "existingIds": [
         "L01-042",
+        "L02-042",
         "H-161",
         "H-162",
         "H-247",
         "H-298"
       ],
-      "flaggedIds": [
-        "L02-042"
-      ],
+      "flaggedIds": [],
       "readingReview": "pending"
     },
     {
@@ -846,23 +847,22 @@
     },
     {
       "kanji": "夕",
-      "usable": 3,
+      "usable": 7,
       "minimumAdditional": 0,
-      "targetAdditional": 3,
+      "targetAdditional": 0,
       "existingReadings": [
         "ゆうひ"
       ],
       "existingIds": [
+        "L01-045",
+        "L02-045",
         "H-151",
+        "H-152",
+        "H-153",
         "H-221",
         "H-222"
       ],
-      "flaggedIds": [
-        "L01-045",
-        "L02-045",
-        "H-152",
-        "H-153"
-      ],
+      "flaggedIds": [],
       "readingReview": "pending"
     },
     {
@@ -885,18 +885,20 @@
     },
     {
       "kanji": "赤",
-      "usable": 5,
+      "usable": 7,
       "minimumAdditional": 0,
-      "targetAdditional": 1,
+      "targetAdditional": 0,
       "existingReadings": [
         "あか"
       ],
       "existingIds": [
         "L01-047",
         "L02-047",
+        "H-152",
         "H-223",
         "H-248",
-        "H-271"
+        "H-271",
+        "H-296"
       ],
       "flaggedIds": [],
       "readingReview": "pending"
@@ -1177,7 +1179,7 @@
     },
     {
       "kanji": "二",
-      "usable": 7,
+      "usable": 8,
       "minimumAdditional": 0,
       "targetAdditional": 0,
       "existingReadings": [
@@ -1186,6 +1188,7 @@
         "にほん"
       ],
       "existingIds": [
+        "L01-064",
         "H-154",
         "H-155",
         "H-156",
@@ -1194,33 +1197,34 @@
         "H-256",
         "H-283"
       ],
-      "flaggedIds": [
-        "L01-064"
-      ],
+      "flaggedIds": [],
       "readingReview": "pending"
     },
     {
       "kanji": "日",
-      "usable": 6,
+      "usable": 12,
       "minimumAdditional": 0,
       "targetAdditional": 0,
       "existingReadings": [
-        "ひ",
         "ゆうひ",
+        "ひ",
         "みっか"
       ],
       "existingIds": [
+        "L01-045",
         "L01-065",
+        "L02-045",
         "H-151",
+        "H-152",
+        "H-153",
+        "H-183",
         "H-184",
         "H-221",
         "H-222",
-        "H-242"
-      ],
-      "flaggedIds": [
-        "H-183",
+        "H-242",
         "H-279"
       ],
+      "flaggedIds": [],
       "readingReview": "pending"
     },
     {
@@ -1245,21 +1249,21 @@
     },
     {
       "kanji": "年",
-      "usable": 3,
+      "usable": 4,
       "minimumAdditional": 0,
-      "targetAdditional": 3,
+      "targetAdditional": 2,
       "existingReadings": [
         "とし",
+        "しちねん",
         "いちねん"
       ],
       "existingIds": [
         "L01-067",
+        "H-187",
         "H-188",
         "H-230"
       ],
-      "flaggedIds": [
-        "H-187"
-      ],
+      "flaggedIds": [],
       "readingReview": "pending"
     },
     {
@@ -1352,7 +1356,7 @@
     },
     {
       "kanji": "本",
-      "usable": 10,
+      "usable": 11,
       "minimumAdditional": 0,
       "targetAdditional": 0,
       "existingReadings": [
@@ -1360,6 +1364,7 @@
         "にほん",
         "ごほん",
         "さんぼん",
+        "ろっぽん",
         "じっぽん",
         "いっぽん",
         "はっぽん"
@@ -1370,33 +1375,31 @@
         "H-156",
         "H-210",
         "H-212",
+        "H-240",
         "H-243",
         "H-255",
         "H-256",
         "H-260",
         "H-300"
       ],
-      "flaggedIds": [
-        "H-240"
-      ],
+      "flaggedIds": [],
       "readingReview": "pending"
     },
     {
       "kanji": "名",
-      "usable": 3,
+      "usable": 4,
       "minimumAdditional": 0,
-      "targetAdditional": 3,
+      "targetAdditional": 2,
       "existingReadings": [
         "な"
       ],
       "existingIds": [
         "L01-074",
         "H-199",
+        "H-200",
         "H-231"
       ],
-      "flaggedIds": [
-        "H-200"
-      ],
+      "flaggedIds": [],
       "readingReview": "pending"
     },
     {
@@ -1418,20 +1421,19 @@
     },
     {
       "kanji": "立",
-      "usable": 3,
+      "usable": 4,
       "minimumAdditional": 0,
-      "targetAdditional": 3,
+      "targetAdditional": 2,
       "existingReadings": [
         "た"
       ],
       "existingIds": [
         "L01-076",
         "H-233",
-        "H-234"
-      ],
-      "flaggedIds": [
+        "H-234",
         "H-296"
       ],
+      "flaggedIds": [],
       "readingReview": "pending"
     },
     {
@@ -1470,22 +1472,22 @@
     },
     {
       "kanji": "六",
-      "usable": 4,
+      "usable": 5,
       "minimumAdditional": 0,
-      "targetAdditional": 2,
+      "targetAdditional": 1,
       "existingReadings": [
         "むっ",
+        "ろっぽん",
         "ろくがつ"
       ],
       "existingIds": [
         "L01-079",
         "H-239",
+        "H-240",
         "H-253",
         "H-254"
       ],
-      "flaggedIds": [
-        "H-240"
-      ],
+      "flaggedIds": [],
       "readingReview": "pending"
     }
   ],
