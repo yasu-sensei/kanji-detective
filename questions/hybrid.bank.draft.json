@@ -19,16 +19,16 @@
         {
           "text": "ひと",
           "kanji": "一",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 11,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "数量",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -51,16 +51,16 @@
         {
           "text": "みぎ",
           "kanji": "右",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 9,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "位置・形",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -83,16 +83,16 @@
         {
           "text": "あめ",
           "kanji": "雨",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 13,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "自然",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -115,16 +115,16 @@
         {
           "text": "えん",
           "kanji": "円",
-          "type": null
+          "type": "音"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 10,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "数量",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -147,16 +147,16 @@
         {
           "text": "おう",
           "kanji": "王",
-          "type": null
+          "type": "音"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 12,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "人物・身体",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -179,16 +179,16 @@
         {
           "text": "おと",
           "kanji": "音",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 12,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "学校・言葉",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -211,16 +211,16 @@
         {
           "text": "した",
           "kanji": "下",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 12,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "位置・形",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -243,16 +243,16 @@
         {
           "text": "ひ",
           "kanji": "火",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 13,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "自然",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -275,16 +275,16 @@
         {
           "text": "はな",
           "kanji": "花",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 9,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "生き物",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -307,16 +307,16 @@
         {
           "text": "かい",
           "kanji": "貝",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 11,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "生き物",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -340,16 +340,16 @@
         {
           "text": "がっこう",
           "kanji": "学校",
-          "type": null
+          "type": "熟語"
         }
       ],
       "spanCount": 1,
       "compound": true,
       "length": 11,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "学校・言葉",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -372,16 +372,16 @@
         {
           "text": "き",
           "kanji": "気",
-          "type": null
+          "type": "音"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 14,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "動作・状態",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -404,16 +404,16 @@
         {
           "text": "ここの",
           "kanji": "九",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 16,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "数量",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -438,16 +438,16 @@
         {
           "text": "やす",
           "kanji": "休",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 10,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "動作・状態",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -470,16 +470,16 @@
         {
           "text": "たま",
           "kanji": "玉",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 10,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "生活",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -502,16 +502,16 @@
         {
           "text": "きん",
           "kanji": "金",
-          "type": null
+          "type": "音"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 14,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "自然",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -534,16 +534,16 @@
         {
           "text": "そら",
           "kanji": "空",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 10,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "自然",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -566,16 +566,16 @@
         {
           "text": "つき",
           "kanji": "月",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 11,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "自然",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -598,16 +598,16 @@
         {
           "text": "いぬ",
           "kanji": "犬",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 10,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "生き物",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -632,16 +632,16 @@
         {
           "text": "み",
           "kanji": "見",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 10,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "動作・状態",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -664,16 +664,16 @@
         {
           "text": "いつ",
           "kanji": "五",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 12,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "数量",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -696,16 +696,16 @@
         {
           "text": "くち",
           "kanji": "口",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 13,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "人物・身体",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -728,16 +728,16 @@
         {
           "text": "ひだり",
           "kanji": "左",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 12,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "位置・形",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -760,16 +760,16 @@
         {
           "text": "みっ",
           "kanji": "三",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 12,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "数量",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -792,16 +792,16 @@
         {
           "text": "やま",
           "kanji": "山",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 10,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "自然",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -824,16 +824,16 @@
         {
           "text": "こ",
           "kanji": "子",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 10,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "人物・身体",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -856,16 +856,16 @@
         {
           "text": "よっ",
           "kanji": "四",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 11,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "数量",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -888,16 +888,16 @@
         {
           "text": "いと",
           "kanji": "糸",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 13,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "生活",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -920,16 +920,16 @@
         {
           "text": "じ",
           "kanji": "字",
-          "type": null
+          "type": "音"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 12,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "学校・言葉",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -952,16 +952,16 @@
         {
           "text": "みみ",
           "kanji": "耳",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 13,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "人物・身体",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -984,16 +984,16 @@
         {
           "text": "なな",
           "kanji": "七",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 12,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "数量",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -1016,16 +1016,16 @@
         {
           "text": "くるま",
           "kanji": "車",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 10,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "生活",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -1048,16 +1048,16 @@
         {
           "text": "て",
           "kanji": "手",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 12,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "人物・身体",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -1080,16 +1080,16 @@
         {
           "text": "じゅう",
           "kanji": "十",
-          "type": null
+          "type": "音"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 13,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "数量",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -1114,16 +1114,16 @@
         {
           "text": "で",
           "kanji": "出",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 11,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "動作・状態",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -1146,16 +1146,16 @@
         {
           "text": "おんな",
           "kanji": "女",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 10,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "人物・身体",
+      "combinable": false,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -1180,16 +1180,16 @@
         {
           "text": "ちい",
           "kanji": "小",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 10,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "位置・形",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -1212,16 +1212,17 @@
         {
           "text": "うえ",
           "kanji": "上",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 14,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "位置・形",
+      "combinable": false,
+      "reviewStatus": "flagged",
+      "reviewNote": "鉛筆の表記確認"
     }
   },
   {
@@ -1244,16 +1245,16 @@
         {
           "text": "もり",
           "kanji": "森",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 12,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "生き物",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -1276,16 +1277,16 @@
         {
           "text": "ひと",
           "kanji": "人",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 9,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "人物・身体",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -1308,16 +1309,16 @@
         {
           "text": "みず",
           "kanji": "水",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 9,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "自然",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -1342,16 +1343,16 @@
         {
           "text": "ただ",
           "kanji": "正",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 10,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "動作・状態",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -1376,16 +1377,16 @@
         {
           "text": "う",
           "kanji": "生",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 11,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "人物・身体",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -1410,16 +1411,16 @@
         {
           "text": "あお",
           "kanji": "青",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 9,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "自然",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -1442,16 +1443,17 @@
         {
           "text": "ゆう",
           "kanji": "夕",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 12,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "自然",
+      "combinable": false,
+      "reviewStatus": "flagged",
+      "reviewNote": "夕方の混在"
     }
   },
   {
@@ -1474,16 +1476,16 @@
         {
           "text": "いし",
           "kanji": "石",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 14,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "自然",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -1508,16 +1510,16 @@
         {
           "text": "あか",
           "kanji": "赤",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 9,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "自然",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -1540,16 +1542,16 @@
         {
           "text": "せん",
           "kanji": "千",
-          "type": null
+          "type": "音"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 13,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "数量",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -1572,16 +1574,16 @@
         {
           "text": "かわ",
           "kanji": "川",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 13,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "自然",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -1605,16 +1607,16 @@
         {
           "text": "せんせい",
           "kanji": "先生",
-          "type": null
+          "type": "熟語"
         }
       ],
       "spanCount": 1,
       "compound": true,
       "length": 14,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "人物・身体",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -1639,16 +1641,16 @@
         {
           "text": "はや",
           "kanji": "早",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 9,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "動作・状態",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -1671,16 +1673,16 @@
         {
           "text": "くさ",
           "kanji": "草",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 11,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "生き物",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -1703,16 +1705,16 @@
         {
           "text": "あし",
           "kanji": "足",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 12,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "人物・身体",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -1735,16 +1737,16 @@
         {
           "text": "むら",
           "kanji": "村",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 15,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "生活",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -1769,16 +1771,16 @@
         {
           "text": "おお",
           "kanji": "大",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 11,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "位置・形",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -1801,16 +1803,16 @@
         {
           "text": "おとこ",
           "kanji": "男",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 10,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "人物・身体",
+      "combinable": false,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -1833,16 +1835,16 @@
         {
           "text": "たけ",
           "kanji": "竹",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 11,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "生き物",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -1865,16 +1867,16 @@
         {
           "text": "なか",
           "kanji": "中",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 12,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "位置・形",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -1897,16 +1899,16 @@
         {
           "text": "むし",
           "kanji": "虫",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 10,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "生き物",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -1929,16 +1931,16 @@
         {
           "text": "まち",
           "kanji": "町",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 9,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "生活",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -1961,16 +1963,16 @@
         {
           "text": "てん",
           "kanji": "天",
-          "type": null
+          "type": "音"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 11,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "自然",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -1993,16 +1995,16 @@
         {
           "text": "た",
           "kanji": "田",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 13,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "生活",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -2025,16 +2027,16 @@
         {
           "text": "つち",
           "kanji": "土",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 9,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "自然",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -2057,16 +2059,17 @@
         {
           "text": "ふた",
           "kanji": "二",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 13,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "数量",
+      "combinable": false,
+      "reviewStatus": "flagged",
+      "reviewNote": "いちごの表記確認"
     }
   },
   {
@@ -2089,16 +2092,16 @@
         {
           "text": "ひ",
           "kanji": "日",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 9,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "自然",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -2123,16 +2126,16 @@
         {
           "text": "はい",
           "kanji": "入",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 10,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "動作・状態",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -2155,16 +2158,16 @@
         {
           "text": "とし",
           "kanji": "年",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 10,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "生活",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -2189,16 +2192,16 @@
         {
           "text": "しろ",
           "kanji": "白",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 9,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "自然",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -2221,16 +2224,16 @@
         {
           "text": "やっ",
           "kanji": "八",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 12,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "数量",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -2253,16 +2256,16 @@
         {
           "text": "ひゃく",
           "kanji": "百",
-          "type": null
+          "type": "音"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 14,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "数量",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -2285,16 +2288,16 @@
         {
           "text": "ぶん",
           "kanji": "文",
-          "type": null
+          "type": "音"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 9,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "学校・言葉",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -2317,16 +2320,16 @@
         {
           "text": "き",
           "kanji": "木",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 8,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "自然",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -2349,16 +2352,16 @@
         {
           "text": "ほん",
           "kanji": "本",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 9,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "学校・言葉",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -2381,16 +2384,16 @@
         {
           "text": "な",
           "kanji": "名",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 10,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "学校・言葉",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -2413,16 +2416,16 @@
         {
           "text": "め",
           "kanji": "目",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 8,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "人物・身体",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -2447,16 +2450,16 @@
         {
           "text": "た",
           "kanji": "立",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 13,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "動作・状態",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -2479,16 +2482,16 @@
         {
           "text": "ちから",
           "kanji": "力",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 10,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "人物・身体",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -2511,16 +2514,16 @@
         {
           "text": "はやし",
           "kanji": "林",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 11,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "生き物",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -2543,16 +2546,16 @@
         {
           "text": "むっ",
           "kanji": "六",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 13,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "数量",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -2575,16 +2578,16 @@
         {
           "text": "き",
           "kanji": "気",
-          "type": null
+          "type": "音"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 12,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "動作・状態",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -2607,16 +2610,16 @@
         {
           "text": "いぬ",
           "kanji": "犬",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 10,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "生き物",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -2639,16 +2642,16 @@
         {
           "text": "はな",
           "kanji": "花",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 9,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "生き物",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -2671,16 +2674,16 @@
         {
           "text": "みず",
           "kanji": "水",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 9,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "自然",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -2703,16 +2706,16 @@
         {
           "text": "ほん",
           "kanji": "本",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 13,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "学校・言葉",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -2735,16 +2738,16 @@
         {
           "text": "そら",
           "kanji": "空",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 13,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "自然",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -2767,16 +2770,16 @@
         {
           "text": "あめ",
           "kanji": "雨",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 10,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "自然",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -2799,16 +2802,16 @@
         {
           "text": "て",
           "kanji": "手",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 9,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "人物・身体",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -2831,16 +2834,16 @@
         {
           "text": "みみ",
           "kanji": "耳",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 15,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "人物・身体",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -2863,16 +2866,16 @@
         {
           "text": "くち",
           "kanji": "口",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 10,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "人物・身体",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -2895,16 +2898,16 @@
         {
           "text": "め",
           "kanji": "目",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 12,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "人物・身体",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -2927,16 +2930,16 @@
         {
           "text": "くるま",
           "kanji": "車",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 14,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "生活",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -2959,16 +2962,16 @@
         {
           "text": "むし",
           "kanji": "虫",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 12,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "生き物",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -2991,16 +2994,16 @@
         {
           "text": "いし",
           "kanji": "石",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 11,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "自然",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -3023,16 +3026,16 @@
         {
           "text": "いと",
           "kanji": "糸",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 9,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "生活",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -3055,16 +3058,16 @@
         {
           "text": "たま",
           "kanji": "玉",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 11,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "生活",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -3087,16 +3090,16 @@
         {
           "text": "つち",
           "kanji": "土",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 10,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "自然",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -3119,16 +3122,16 @@
         {
           "text": "くさ",
           "kanji": "草",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 9,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "生き物",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -3151,16 +3154,16 @@
         {
           "text": "かい",
           "kanji": "貝",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 11,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "生き物",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -3183,16 +3186,16 @@
         {
           "text": "おと",
           "kanji": "音",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 12,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "学校・言葉",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -3215,16 +3218,16 @@
         {
           "text": "もり",
           "kanji": "森",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 12,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "生き物",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -3247,16 +3250,16 @@
         {
           "text": "ひと",
           "kanji": "一",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 11,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "数量",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -3279,16 +3282,16 @@
         {
           "text": "みぎ",
           "kanji": "右",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 9,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "位置・形",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -3311,16 +3314,16 @@
         {
           "text": "あめ",
           "kanji": "雨",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 10,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "自然",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -3343,16 +3346,16 @@
         {
           "text": "えん",
           "kanji": "円",
-          "type": null
+          "type": "音"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 11,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "数量",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -3375,16 +3378,16 @@
         {
           "text": "おう",
           "kanji": "王",
-          "type": null
+          "type": "音"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 10,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "人物・身体",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -3407,16 +3410,16 @@
         {
           "text": "おと",
           "kanji": "音",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 10,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "学校・言葉",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -3439,16 +3442,16 @@
         {
           "text": "した",
           "kanji": "下",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 10,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "位置・形",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -3471,16 +3474,16 @@
         {
           "text": "ひ",
           "kanji": "火",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 10,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "自然",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -3503,16 +3506,16 @@
         {
           "text": "はな",
           "kanji": "花",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 9,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "生き物",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -3535,16 +3538,16 @@
         {
           "text": "かい",
           "kanji": "貝",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 9,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "生き物",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -3568,16 +3571,16 @@
         {
           "text": "がっこう",
           "kanji": "学校",
-          "type": null
+          "type": "熟語"
         }
       ],
       "spanCount": 1,
       "compound": true,
       "length": 12,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "学校・言葉",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -3600,16 +3603,16 @@
         {
           "text": "き",
           "kanji": "気",
-          "type": null
+          "type": "音"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 10,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "動作・状態",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -3632,16 +3635,16 @@
         {
           "text": "ここの",
           "kanji": "九",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 12,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "数量",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -3666,16 +3669,16 @@
         {
           "text": "やす",
           "kanji": "休",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 9,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "動作・状態",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -3698,16 +3701,16 @@
         {
           "text": "たま",
           "kanji": "玉",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 10,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "生活",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -3730,16 +3733,16 @@
         {
           "text": "きん",
           "kanji": "金",
-          "type": null
+          "type": "音"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 12,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "自然",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -3762,16 +3765,16 @@
         {
           "text": "そら",
           "kanji": "空",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 10,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "自然",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -3794,16 +3797,16 @@
         {
           "text": "つき",
           "kanji": "月",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 10,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "自然",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -3826,16 +3829,16 @@
         {
           "text": "いぬ",
           "kanji": "犬",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 11,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "生き物",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -3860,16 +3863,16 @@
         {
           "text": "み",
           "kanji": "見",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 10,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "動作・状態",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -3892,16 +3895,16 @@
         {
           "text": "いつ",
           "kanji": "五",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 10,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "数量",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -3924,16 +3927,16 @@
         {
           "text": "くち",
           "kanji": "口",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 9,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "人物・身体",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -3956,16 +3959,16 @@
         {
           "text": "ひだり",
           "kanji": "左",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 10,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "位置・形",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -3988,16 +3991,16 @@
         {
           "text": "みっ",
           "kanji": "三",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 10,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "数量",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -4020,16 +4023,16 @@
         {
           "text": "やま",
           "kanji": "山",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 9,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "自然",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -4052,16 +4055,16 @@
         {
           "text": "こ",
           "kanji": "子",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 9,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "人物・身体",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -4084,16 +4087,16 @@
         {
           "text": "よっ",
           "kanji": "四",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 10,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "数量",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -4116,16 +4119,16 @@
         {
           "text": "いと",
           "kanji": "糸",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 11,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "生活",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -4148,16 +4151,16 @@
         {
           "text": "じ",
           "kanji": "字",
-          "type": null
+          "type": "音"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 10,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "学校・言葉",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -4180,16 +4183,16 @@
         {
           "text": "みみ",
           "kanji": "耳",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 10,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "人物・身体",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -4212,16 +4215,16 @@
         {
           "text": "なな",
           "kanji": "七",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 10,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "数量",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -4244,16 +4247,16 @@
         {
           "text": "くるま",
           "kanji": "車",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 10,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "生活",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -4276,16 +4279,16 @@
         {
           "text": "て",
           "kanji": "手",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 8,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "人物・身体",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -4308,16 +4311,17 @@
         {
           "text": "じゅう",
           "kanji": "十",
-          "type": null
+          "type": "音"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 12,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "数量",
+      "combinable": false,
+      "reviewStatus": "flagged",
+      "reviewNote": "十枚の読み確認"
     }
   },
   {
@@ -4342,16 +4346,16 @@
         {
           "text": "で",
           "kanji": "出",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 11,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "動作・状態",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -4374,16 +4378,16 @@
         {
           "text": "おんな",
           "kanji": "女",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 10,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "人物・身体",
+      "combinable": false,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -4408,16 +4412,16 @@
         {
           "text": "ちい",
           "kanji": "小",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 9,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "位置・形",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -4440,16 +4444,16 @@
         {
           "text": "うえ",
           "kanji": "上",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 10,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "位置・形",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -4472,16 +4476,16 @@
         {
           "text": "もり",
           "kanji": "森",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 10,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "生き物",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -4504,16 +4508,16 @@
         {
           "text": "ひと",
           "kanji": "人",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 11,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "人物・身体",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -4536,16 +4540,16 @@
         {
           "text": "みず",
           "kanji": "水",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 10,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "自然",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -4570,16 +4574,17 @@
         {
           "text": "ただ",
           "kanji": "正",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 11,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "動作・状態",
+      "combinable": false,
+      "reviewStatus": "flagged",
+      "reviewNote": "やり方の表記確認"
     }
   },
   {
@@ -4604,16 +4609,16 @@
         {
           "text": "う",
           "kanji": "生",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 10,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "人物・身体",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -4638,16 +4643,16 @@
         {
           "text": "あお",
           "kanji": "青",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 8,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "自然",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -4670,16 +4675,17 @@
         {
           "text": "ゆう",
           "kanji": "夕",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 11,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "自然",
+      "combinable": false,
+      "reviewStatus": "flagged",
+      "reviewNote": "夕方の混在"
     }
   },
   {
@@ -4702,16 +4708,16 @@
         {
           "text": "いし",
           "kanji": "石",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 11,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "自然",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -4736,16 +4742,16 @@
         {
           "text": "あか",
           "kanji": "赤",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 9,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "自然",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -4768,16 +4774,16 @@
         {
           "text": "せん",
           "kanji": "千",
-          "type": null
+          "type": "音"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 12,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "数量",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -4800,16 +4806,16 @@
         {
           "text": "かわ",
           "kanji": "川",
-          "type": null
+          "type": "訓"
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 12,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "自然",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -4833,16 +4839,16 @@
         {
           "text": "せんせい",
           "kanji": "先生",
-          "type": null
+          "type": "熟語"
         }
       ],
       "spanCount": 1,
       "compound": true,
       "length": 11,
       "sentenceCount": 1,
-      "theme": null,
-      "combinable": null,
-      "reviewStatus": "pending"
+      "theme": "人物・身体",
+      "combinable": true,
+      "reviewStatus": "provisional"
     }
   }
 ]
