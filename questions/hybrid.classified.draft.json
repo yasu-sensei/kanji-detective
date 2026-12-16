@@ -9817,7 +9817,7 @@
       "okuriganaStatus": "rule_refined_pending_review",
       "difficulty": {
         "score": 25.952380952380953,
-        "level": 6,
+        "level": 4,
         "factors": {
           "spans": 12,
           "reading": 3,
@@ -9829,6 +9829,7 @@
         "provisional": true,
         "rawLevel": 6,
         "structuralLevels": [
+          4,
           6,
           7,
           8
@@ -10956,7 +10957,7 @@
       "okuriganaStatus": "rule_refined_pending_review",
       "difficulty": {
         "score": 6,
-        "level": null,
+        "level": 1,
         "factors": {
           "spans": 0,
           "reading": 1,
@@ -10967,7 +10968,12 @@
         },
         "provisional": true,
         "rawLevel": 2,
-        "structuralLevels": [],
+        "structuralLevels": [
+          1,
+          2,
+          3,
+          4
+        ],
         "linguisticScore": 10
       }
     }
@@ -11636,7 +11642,7 @@
       "okuriganaStatus": "rule_refined_pending_review",
       "difficulty": {
         "score": 24.714285714285715,
-        "level": 6,
+        "level": 4,
         "factors": {
           "spans": 12,
           "reading": 7,
@@ -11648,6 +11654,7 @@
         "provisional": true,
         "rawLevel": 5,
         "structuralLevels": [
+          4,
           6
         ],
         "linguisticScore": 20
@@ -12718,7 +12725,7 @@
       "okuriganaStatus": "rule_refined_pending_review",
       "difficulty": {
         "score": 3,
-        "level": null,
+        "level": 1,
         "factors": {
           "spans": 0,
           "reading": 3,
@@ -12729,7 +12736,12 @@
         },
         "provisional": true,
         "rawLevel": 1,
-        "structuralLevels": [],
+        "structuralLevels": [
+          1,
+          2,
+          3,
+          4
+        ],
         "linguisticScore": 5
       }
     }
@@ -14301,7 +14313,7 @@
       "okuriganaStatus": "rule_refined_pending_review",
       "difficulty": {
         "score": 6,
-        "level": null,
+        "level": 1,
         "factors": {
           "spans": 0,
           "reading": 1,
@@ -14312,7 +14324,12 @@
         },
         "provisional": true,
         "rawLevel": 2,
-        "structuralLevels": [],
+        "structuralLevels": [
+          1,
+          2,
+          3,
+          4
+        ],
         "linguisticScore": 10
       }
     }
@@ -14490,7 +14507,7 @@
       "okuriganaStatus": "rule_refined_pending_review",
       "difficulty": {
         "score": 6,
-        "level": null,
+        "level": 1,
         "factors": {
           "spans": 0,
           "reading": 1,
@@ -14501,7 +14518,12 @@
         },
         "provisional": true,
         "rawLevel": 2,
-        "structuralLevels": [],
+        "structuralLevels": [
+          1,
+          2,
+          3,
+          4
+        ],
         "linguisticScore": 10
       }
     }
@@ -15142,7 +15164,7 @@
       "okuriganaStatus": "rule_refined_pending_review",
       "difficulty": {
         "score": 6,
-        "level": null,
+        "level": 1,
         "factors": {
           "spans": 0,
           "reading": 1,
@@ -15153,7 +15175,12 @@
         },
         "provisional": true,
         "rawLevel": 2,
-        "structuralLevels": [],
+        "structuralLevels": [
+          1,
+          2,
+          3,
+          4
+        ],
         "linguisticScore": 10
       }
     }
@@ -17505,7 +17532,7 @@
       "okuriganaStatus": "rule_refined_pending_review",
       "difficulty": {
         "score": 6,
-        "level": null,
+        "level": 1,
         "factors": {
           "spans": 0,
           "reading": 1,
@@ -17516,7 +17543,12 @@
         },
         "provisional": true,
         "rawLevel": 2,
-        "structuralLevels": [],
+        "structuralLevels": [
+          1,
+          2,
+          3,
+          4
+        ],
         "linguisticScore": 10
       }
     }
@@ -17898,7 +17930,7 @@
       "okuriganaStatus": "rule_refined_pending_review",
       "difficulty": {
         "score": 26.19047619047619,
-        "level": 6,
+        "level": 4,
         "factors": {
           "spans": 12,
           "reading": 3,
@@ -17910,6 +17942,7 @@
         "provisional": true,
         "rawLevel": 6,
         "structuralLevels": [
+          4,
           6,
           7,
           8
@@ -18369,7 +18402,7 @@
       "okuriganaStatus": "rule_refined_pending_review",
       "difficulty": {
         "score": 21.19047619047619,
-        "level": 6,
+        "level": 4,
         "factors": {
           "spans": 12,
           "reading": 3,
@@ -18381,6 +18414,7 @@
         "provisional": true,
         "rawLevel": 5,
         "structuralLevels": [
+          4,
           6,
           7,
           8
@@ -18749,7 +18783,7 @@
       "okuriganaStatus": "rule_refined_pending_review",
       "difficulty": {
         "score": 20.952380952380953,
-        "level": 6,
+        "level": 4,
         "factors": {
           "spans": 12,
           "reading": 3,
@@ -18761,6 +18795,7 @@
         "provisional": true,
         "rawLevel": 5,
         "structuralLevels": [
+          4,
           6,
           7,
           8
@@ -18837,7 +18872,7 @@
       "okuriganaStatus": "rule_refined_pending_review",
       "difficulty": {
         "score": 20.714285714285715,
-        "level": 6,
+        "level": 4,
         "factors": {
           "spans": 12,
           "reading": 3,
@@ -18849,6 +18884,7 @@
         "provisional": true,
         "rawLevel": 5,
         "structuralLevels": [
+          4,
           6
         ],
         "linguisticScore": 13.333333333333334
@@ -19138,7 +19174,7 @@
       "okuriganaStatus": "rule_refined_pending_review",
       "difficulty": {
         "score": 16.428571428571427,
-        "level": 6,
+        "level": 4,
         "factors": {
           "spans": 12,
           "reading": 3,
@@ -19150,6 +19186,7 @@
         "provisional": true,
         "rawLevel": 4,
         "structuralLevels": [
+          4,
           6,
           7,
           8,
@@ -19292,7 +19329,7 @@
       "okuriganaStatus": "rule_refined_pending_review",
       "difficulty": {
         "score": 22.952380952380953,
-        "level": 6,
+        "level": 4,
         "factors": {
           "spans": 12,
           "reading": 5,
@@ -19304,6 +19341,7 @@
         "provisional": true,
         "rawLevel": 5,
         "structuralLevels": [
+          4,
           6,
           7,
           8
@@ -19648,6 +19686,7 @@
         "provisional": true,
         "rawLevel": 6,
         "structuralLevels": [
+          4,
           6,
           7,
           8
@@ -27120,7 +27159,7 @@
       "okuriganaStatus": "rule_refined_pending_review",
       "difficulty": {
         "score": 6,
-        "level": null,
+        "level": 1,
         "factors": {
           "spans": 0,
           "reading": 1,
@@ -27131,7 +27170,12 @@
         },
         "provisional": true,
         "rawLevel": 2,
-        "structuralLevels": [],
+        "structuralLevels": [
+          1,
+          2,
+          3,
+          4
+        ],
         "linguisticScore": 10
       }
     }
@@ -29216,7 +29260,7 @@
       "okuriganaStatus": "rule_refined_pending_review",
       "difficulty": {
         "score": 6,
-        "level": null,
+        "level": 1,
         "factors": {
           "spans": 0,
           "reading": 1,
@@ -29227,7 +29271,12 @@
         },
         "provisional": true,
         "rawLevel": 2,
-        "structuralLevels": [],
+        "structuralLevels": [
+          1,
+          2,
+          3,
+          4
+        ],
         "linguisticScore": 10
       }
     }
@@ -29485,7 +29534,7 @@
       "okuriganaStatus": "rule_refined_pending_review",
       "difficulty": {
         "score": 18,
-        "level": null,
+        "level": 3,
         "factors": {
           "spans": 6,
           "reading": 2,
@@ -29496,7 +29545,10 @@
         },
         "provisional": true,
         "rawLevel": 4,
-        "structuralLevels": [],
+        "structuralLevels": [
+          3,
+          4
+        ],
         "linguisticScore": 20
       }
     }
@@ -31792,6 +31844,7 @@
         "provisional": true,
         "rawLevel": 6,
         "structuralLevels": [
+          4,
           6,
           7,
           8
@@ -32306,7 +32359,7 @@
       "okuriganaStatus": "rule_refined_pending_review",
       "difficulty": {
         "score": 8,
-        "level": null,
+        "level": 1,
         "factors": {
           "spans": 0,
           "reading": 3,
@@ -32317,7 +32370,12 @@
         },
         "provisional": true,
         "rawLevel": 2,
-        "structuralLevels": [],
+        "structuralLevels": [
+          1,
+          2,
+          3,
+          4
+        ],
         "linguisticScore": 13.333333333333334
       }
     }
@@ -32623,7 +32681,7 @@
       "okuriganaStatus": "rule_refined_pending_review",
       "difficulty": {
         "score": 11,
-        "level": null,
+        "level": 1,
         "factors": {
           "spans": 0,
           "reading": 3,
@@ -32634,7 +32692,12 @@
         },
         "provisional": true,
         "rawLevel": 3,
-        "structuralLevels": [],
+        "structuralLevels": [
+          1,
+          2,
+          3,
+          4
+        ],
         "linguisticScore": 18.333333333333332
       }
     }
@@ -32881,7 +32944,7 @@
       "okuriganaStatus": "rule_refined_pending_review",
       "difficulty": {
         "score": 6,
-        "level": null,
+        "level": 1,
         "factors": {
           "spans": 0,
           "reading": 1,
@@ -32892,7 +32955,12 @@
         },
         "provisional": true,
         "rawLevel": 2,
-        "structuralLevels": [],
+        "structuralLevels": [
+          1,
+          2,
+          3,
+          4
+        ],
         "linguisticScore": 10
       }
     }
@@ -33155,7 +33223,7 @@
       "okuriganaStatus": "rule_refined_pending_review",
       "difficulty": {
         "score": 13,
-        "level": null,
+        "level": 3,
         "factors": {
           "spans": 6,
           "reading": 2,
@@ -33166,7 +33234,10 @@
         },
         "provisional": true,
         "rawLevel": 3,
-        "structuralLevels": [],
+        "structuralLevels": [
+          3,
+          4
+        ],
         "linguisticScore": 11.666666666666666
       }
     }
@@ -33316,7 +33387,7 @@
       "okuriganaStatus": "rule_refined_pending_review",
       "difficulty": {
         "score": 20,
-        "level": null,
+        "level": 4,
         "factors": {
           "spans": 12,
           "reading": 3,
@@ -33327,7 +33398,9 @@
         },
         "provisional": true,
         "rawLevel": 5,
-        "structuralLevels": [],
+        "structuralLevels": [
+          4
+        ],
         "linguisticScore": 13.333333333333334
       }
     }
@@ -34191,7 +34264,7 @@
       "okuriganaStatus": "rule_refined_pending_review",
       "difficulty": {
         "score": 1,
-        "level": null,
+        "level": 1,
         "factors": {
           "spans": 0,
           "reading": 1,
@@ -34202,7 +34275,12 @@
         },
         "provisional": true,
         "rawLevel": 1,
-        "structuralLevels": [],
+        "structuralLevels": [
+          1,
+          2,
+          3,
+          4
+        ],
         "linguisticScore": 1.6666666666666667
       }
     }
@@ -35077,7 +35155,7 @@
       "okuriganaStatus": "rule_refined_pending_review",
       "difficulty": {
         "score": 1,
-        "level": null,
+        "level": 1,
         "factors": {
           "spans": 0,
           "reading": 1,
@@ -35088,7 +35166,12 @@
         },
         "provisional": true,
         "rawLevel": 1,
-        "structuralLevels": [],
+        "structuralLevels": [
+          1,
+          2,
+          3,
+          4
+        ],
         "linguisticScore": 1.6666666666666667
       }
     }
@@ -37033,7 +37116,7 @@
       "okuriganaStatus": "rule_refined_pending_review",
       "difficulty": {
         "score": 21.19047619047619,
-        "level": 6,
+        "level": 4,
         "factors": {
           "spans": 12,
           "reading": 3,
@@ -37045,6 +37128,7 @@
         "provisional": true,
         "rawLevel": 5,
         "structuralLevels": [
+          4,
           6,
           7,
           8
@@ -37232,7 +37316,7 @@
       "okuriganaStatus": "rule_refined_pending_review",
       "difficulty": {
         "score": 6,
-        "level": null,
+        "level": 1,
         "factors": {
           "spans": 0,
           "reading": 1,
@@ -37243,7 +37327,12 @@
         },
         "provisional": true,
         "rawLevel": 2,
-        "structuralLevels": [],
+        "structuralLevels": [
+          1,
+          2,
+          3,
+          4
+        ],
         "linguisticScore": 10
       }
     }
@@ -37290,7 +37379,7 @@
       "okuriganaStatus": "rule_refined_pending_review",
       "difficulty": {
         "score": 6,
-        "level": null,
+        "level": 1,
         "factors": {
           "spans": 0,
           "reading": 1,
@@ -37301,7 +37390,12 @@
         },
         "provisional": true,
         "rawLevel": 2,
-        "structuralLevels": [],
+        "structuralLevels": [
+          1,
+          2,
+          3,
+          4
+        ],
         "linguisticScore": 10
       }
     }
@@ -37348,7 +37442,7 @@
       "okuriganaStatus": "rule_refined_pending_review",
       "difficulty": {
         "score": 3,
-        "level": null,
+        "level": 1,
         "factors": {
           "spans": 0,
           "reading": 3,
@@ -37359,7 +37453,12 @@
         },
         "provisional": true,
         "rawLevel": 1,
-        "structuralLevels": [],
+        "structuralLevels": [
+          1,
+          2,
+          3,
+          4
+        ],
         "linguisticScore": 5
       }
     }
@@ -37432,7 +37531,7 @@
       "okuriganaStatus": "rule_refined_pending_review",
       "difficulty": {
         "score": 23.19047619047619,
-        "level": 6,
+        "level": 4,
         "factors": {
           "spans": 12,
           "reading": 5,
@@ -37444,6 +37543,7 @@
         "provisional": true,
         "rawLevel": 5,
         "structuralLevels": [
+          4,
           6,
           7,
           8
@@ -38930,7 +39030,7 @@
       "okuriganaStatus": "rule_refined_pending_review",
       "difficulty": {
         "score": 23.19047619047619,
-        "level": 6,
+        "level": 4,
         "factors": {
           "spans": 12,
           "reading": 5,
@@ -38942,6 +39042,7 @@
         "provisional": true,
         "rawLevel": 5,
         "structuralLevels": [
+          4,
           6,
           7,
           8
@@ -39003,7 +39104,7 @@
       "okuriganaStatus": "rule_refined_pending_review",
       "difficulty": {
         "score": 8,
-        "level": null,
+        "level": 3,
         "factors": {
           "spans": 6,
           "reading": 2,
@@ -39014,7 +39115,10 @@
         },
         "provisional": true,
         "rawLevel": 2,
-        "structuralLevels": [],
+        "structuralLevels": [
+          3,
+          4
+        ],
         "linguisticScore": 3.3333333333333335
       }
     }
@@ -39498,7 +39602,7 @@
       "okuriganaStatus": "rule_refined_pending_review",
       "difficulty": {
         "score": 25.476190476190474,
-        "level": 6,
+        "level": 4,
         "factors": {
           "spans": 12,
           "reading": 3,
@@ -39510,6 +39614,7 @@
         "provisional": true,
         "rawLevel": 6,
         "structuralLevels": [
+          4,
           6
         ],
         "linguisticScore": 21.666666666666668
