@@ -31394,5 +31394,4448 @@
         "linguisticScore": 58.333333333333336
       }
     }
+  },
+  {
+    "id": "H-751",
+    "source": "にゅうがくしてから ろっかげつが すぎた。せんせいに わたす てがみを かき、さいごに なまえを かく。",
+    "targets": [
+      [
+        0,
+        5,
+        "入学"
+      ],
+      [
+        10,
+        12,
+        "六"
+      ],
+      [
+        13,
+        15,
+        "月"
+      ],
+      [
+        21,
+        25,
+        "先生"
+      ],
+      [
+        31,
+        32,
+        "手"
+      ],
+      [
+        44,
+        45,
+        "名"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "入",
+        "学",
+        "六",
+        "月",
+        "先",
+        "生",
+        "手",
+        "名"
+      ],
+      "readings": [
+        {
+          "text": "にゅうがく",
+          "kanji": "入学",
+          "type": "未分類"
+        },
+        {
+          "text": "ろっ",
+          "kanji": "六",
+          "type": "未分類"
+        },
+        {
+          "text": "げつ",
+          "kanji": "月",
+          "type": "未分類"
+        },
+        {
+          "text": "せんせい",
+          "kanji": "先生",
+          "type": "未分類"
+        },
+        {
+          "text": "て",
+          "kanji": "手",
+          "type": "未分類"
+        },
+        {
+          "text": "な",
+          "kanji": "名",
+          "type": "未分類"
+        }
+      ],
+      "spanCount": 6,
+      "compound": true,
+      "length": 42,
+      "sentenceCount": 2,
+      "theme": "生活・自然",
+      "scene": "生活・自然",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": [
+        "入学",
+        "先生"
+      ]
+    }
+  },
+  {
+    "id": "H-752",
+    "source": "ひゃくえんの パンを みっつ かう。せんえんさつを だすと、おつりは ななひゃくえんだった。",
+    "targets": [
+      [
+        0,
+        5,
+        "百円"
+      ],
+      [
+        11,
+        13,
+        "三"
+      ],
+      [
+        18,
+        22,
+        "千円"
+      ],
+      [
+        26,
+        27,
+        "出"
+      ],
+      [
+        35,
+        42,
+        "七百円"
+      ]
+    ],
+    "okurigana": [
+      26
+    ],
+    "attributes": {
+      "kanji": [
+        "百",
+        "円",
+        "三",
+        "千",
+        "出",
+        "七"
+      ],
+      "readings": [
+        {
+          "text": "ひゃくえん",
+          "kanji": "百円",
+          "type": "未分類"
+        },
+        {
+          "text": "みっ",
+          "kanji": "三",
+          "type": "未分類"
+        },
+        {
+          "text": "せんえん",
+          "kanji": "千円",
+          "type": "未分類"
+        },
+        {
+          "text": "だ",
+          "kanji": "出",
+          "type": "未分類"
+        },
+        {
+          "text": "ななひゃくえん",
+          "kanji": "七百円",
+          "type": "未分類"
+        }
+      ],
+      "spanCount": 5,
+      "compound": true,
+      "length": 38,
+      "sentenceCount": 2,
+      "theme": "生活・自然",
+      "scene": "生活・自然",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": [
+        "百円",
+        "千円",
+        "七百円"
+      ]
+    }
+  },
+  {
+    "id": "H-753",
+    "source": "おうさまの えを かく。きんの かんむりを かぶせ、みぎてに たまを もたせる。あかい マントも かく。",
+    "targets": [
+      [
+        0,
+        2,
+        "王"
+      ],
+      [
+        12,
+        14,
+        "金"
+      ],
+      [
+        26,
+        29,
+        "右手"
+      ],
+      [
+        31,
+        33,
+        "玉"
+      ],
+      [
+        40,
+        42,
+        "赤"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "王",
+        "金",
+        "右",
+        "手",
+        "玉",
+        "赤"
+      ],
+      "readings": [
+        {
+          "text": "おう",
+          "kanji": "王",
+          "type": "未分類"
+        },
+        {
+          "text": "きん",
+          "kanji": "金",
+          "type": "未分類"
+        },
+        {
+          "text": "みぎて",
+          "kanji": "右手",
+          "type": "未分類"
+        },
+        {
+          "text": "たま",
+          "kanji": "玉",
+          "type": "未分類"
+        },
+        {
+          "text": "あか",
+          "kanji": "赤",
+          "type": "未分類"
+        }
+      ],
+      "spanCount": 5,
+      "compound": true,
+      "length": 40,
+      "sentenceCount": 3,
+      "theme": "生活・自然",
+      "scene": "生活・自然",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": [
+        "右手"
+      ]
+    }
+  },
+  {
+    "id": "H-754",
+    "source": "こうていで さんにんが なわとびを する。ひとりずつ じゅっかい とび、ただしく かぞえたか たしかめる。",
+    "targets": [
+      [
+        0,
+        2,
+        "校"
+      ],
+      [
+        6,
+        10,
+        "三人"
+      ],
+      [
+        21,
+        24,
+        "一人"
+      ],
+      [
+        27,
+        30,
+        "十"
+      ],
+      [
+        36,
+        38,
+        "正"
+      ]
+    ],
+    "okurigana": [
+      36
+    ],
+    "attributes": {
+      "kanji": [
+        "校",
+        "三",
+        "人",
+        "一",
+        "十",
+        "正"
+      ],
+      "readings": [
+        {
+          "text": "こう",
+          "kanji": "校",
+          "type": "未分類"
+        },
+        {
+          "text": "さんにん",
+          "kanji": "三人",
+          "type": "未分類"
+        },
+        {
+          "text": "ひとり",
+          "kanji": "一人",
+          "type": "未分類"
+        },
+        {
+          "text": "じゅっ",
+          "kanji": "十",
+          "type": "未分類"
+        },
+        {
+          "text": "ただ",
+          "kanji": "正",
+          "type": "未分類"
+        }
+      ],
+      "spanCount": 5,
+      "compound": true,
+      "length": 43,
+      "sentenceCount": 2,
+      "theme": "生活・自然",
+      "scene": "生活・自然",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": [
+        "三人",
+        "一人"
+      ]
+    }
+  },
+  {
+    "id": "H-755",
+    "source": "かいがらを いとで つなぐ。おおきな かいがらを まんなかに つけて、くびかざりを つくる。",
+    "targets": [
+      [
+        0,
+        2,
+        "貝"
+      ],
+      [
+        6,
+        8,
+        "糸"
+      ],
+      [
+        14,
+        16,
+        "大"
+      ],
+      [
+        19,
+        21,
+        "貝"
+      ],
+      [
+        27,
+        29,
+        "中"
+      ]
+    ],
+    "okurigana": [
+      14
+    ],
+    "attributes": {
+      "kanji": [
+        "貝",
+        "糸",
+        "大",
+        "中"
+      ],
+      "readings": [
+        {
+          "text": "かい",
+          "kanji": "貝",
+          "type": "未分類"
+        },
+        {
+          "text": "いと",
+          "kanji": "糸",
+          "type": "未分類"
+        },
+        {
+          "text": "おお",
+          "kanji": "大",
+          "type": "未分類"
+        },
+        {
+          "text": "かい",
+          "kanji": "貝",
+          "type": "未分類"
+        },
+        {
+          "text": "なか",
+          "kanji": "中",
+          "type": "未分類"
+        }
+      ],
+      "spanCount": 5,
+      "compound": false,
+      "length": 37,
+      "sentenceCount": 2,
+      "theme": "生活・自然",
+      "scene": "生活・自然",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": []
+    }
+  },
+  {
+    "id": "H-756",
+    "source": "あめの ひに かさを さして でかける。みぎあしが みずたまりに はいり、くつの なかまで ぬれた。",
+    "targets": [
+      [
+        0,
+        2,
+        "雨"
+      ],
+      [
+        4,
+        5,
+        "日"
+      ],
+      [
+        15,
+        16,
+        "出"
+      ],
+      [
+        20,
+        24,
+        "右足"
+      ],
+      [
+        26,
+        28,
+        "水"
+      ],
+      [
+        33,
+        35,
+        "入"
+      ],
+      [
+        41,
+        43,
+        "中"
+      ]
+    ],
+    "okurigana": [
+      33
+    ],
+    "attributes": {
+      "kanji": [
+        "雨",
+        "日",
+        "出",
+        "右",
+        "足",
+        "水",
+        "入",
+        "中"
+      ],
+      "readings": [
+        {
+          "text": "あめ",
+          "kanji": "雨",
+          "type": "未分類"
+        },
+        {
+          "text": "ひ",
+          "kanji": "日",
+          "type": "未分類"
+        },
+        {
+          "text": "で",
+          "kanji": "出",
+          "type": "未分類"
+        },
+        {
+          "text": "みぎあし",
+          "kanji": "右足",
+          "type": "未分類"
+        },
+        {
+          "text": "みず",
+          "kanji": "水",
+          "type": "未分類"
+        },
+        {
+          "text": "はい",
+          "kanji": "入",
+          "type": "未分類"
+        },
+        {
+          "text": "なか",
+          "kanji": "中",
+          "type": "未分類"
+        }
+      ],
+      "spanCount": 7,
+      "compound": true,
+      "length": 39,
+      "sentenceCount": 2,
+      "theme": "生活・自然",
+      "scene": "生活・自然",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": [
+        "右足"
+      ]
+    }
+  },
+  {
+    "id": "H-757",
+    "source": "おとこの こが ろっぽんの えんぴつを ならべる。おんなの こが さんぼんを とり、のこりを かぞえる。",
+    "targets": [
+      [
+        0,
+        3,
+        "男"
+      ],
+      [
+        5,
+        6,
+        "子"
+      ],
+      [
+        8,
+        12,
+        "六本"
+      ],
+      [
+        25,
+        28,
+        "女"
+      ],
+      [
+        30,
+        31,
+        "子"
+      ],
+      [
+        33,
+        37,
+        "三本"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "男",
+        "子",
+        "六",
+        "本",
+        "女",
+        "三"
+      ],
+      "readings": [
+        {
+          "text": "おとこ",
+          "kanji": "男",
+          "type": "未分類"
+        },
+        {
+          "text": "こ",
+          "kanji": "子",
+          "type": "未分類"
+        },
+        {
+          "text": "ろっぽん",
+          "kanji": "六本",
+          "type": "未分類"
+        },
+        {
+          "text": "おんな",
+          "kanji": "女",
+          "type": "未分類"
+        },
+        {
+          "text": "こ",
+          "kanji": "子",
+          "type": "未分類"
+        },
+        {
+          "text": "さんぼん",
+          "kanji": "三本",
+          "type": "未分類"
+        }
+      ],
+      "spanCount": 6,
+      "compound": true,
+      "length": 41,
+      "sentenceCount": 2,
+      "theme": "生活・自然",
+      "scene": "生活・自然",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": [
+        "六本",
+        "三本"
+      ]
+    }
+  },
+  {
+    "id": "H-758",
+    "source": "ゆうごはんの まえに てを あらう。ちいさな おとうとにも こえを かけ、ふたりで いすに すわり、てを あわせる。",
+    "targets": [
+      [
+        0,
+        2,
+        "夕"
+      ],
+      [
+        11,
+        12,
+        "手"
+      ],
+      [
+        18,
+        20,
+        "小"
+      ],
+      [
+        37,
+        40,
+        "二人"
+      ],
+      [
+        50,
+        51,
+        "手"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "夕",
+        "手",
+        "小",
+        "二",
+        "人"
+      ],
+      "readings": [
+        {
+          "text": "ゆう",
+          "kanji": "夕",
+          "type": "未分類"
+        },
+        {
+          "text": "て",
+          "kanji": "手",
+          "type": "未分類"
+        },
+        {
+          "text": "ちい",
+          "kanji": "小",
+          "type": "未分類"
+        },
+        {
+          "text": "ふたり",
+          "kanji": "二人",
+          "type": "未分類"
+        },
+        {
+          "text": "て",
+          "kanji": "手",
+          "type": "未分類"
+        }
+      ],
+      "spanCount": 5,
+      "compound": true,
+      "length": 45,
+      "sentenceCount": 2,
+      "theme": "生活・自然",
+      "scene": "生活・自然",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": [
+        "二人"
+      ]
+    }
+  },
+  {
+    "id": "H-759",
+    "source": "てんきよほうを みる。ごごから おおあめに なるそうなので、はやめに にわの うえきばちを かたづける。",
+    "targets": [
+      [
+        0,
+        2,
+        "天"
+      ],
+      [
+        8,
+        9,
+        "見"
+      ],
+      [
+        16,
+        20,
+        "大雨"
+      ],
+      [
+        30,
+        32,
+        "早"
+      ],
+      [
+        41,
+        42,
+        "木"
+      ]
+    ],
+    "okurigana": [
+      8,
+      30
+    ],
+    "attributes": {
+      "kanji": [
+        "天",
+        "見",
+        "大",
+        "雨",
+        "早",
+        "木"
+      ],
+      "readings": [
+        {
+          "text": "てん",
+          "kanji": "天",
+          "type": "未分類"
+        },
+        {
+          "text": "み",
+          "kanji": "見",
+          "type": "未分類"
+        },
+        {
+          "text": "おおあめ",
+          "kanji": "大雨",
+          "type": "未分類"
+        },
+        {
+          "text": "はや",
+          "kanji": "早",
+          "type": "未分類"
+        },
+        {
+          "text": "き",
+          "kanji": "木",
+          "type": "未分類"
+        }
+      ],
+      "spanCount": 5,
+      "compound": true,
+      "length": 43,
+      "sentenceCount": 2,
+      "theme": "生活・自然",
+      "scene": "生活・自然",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": [
+        "大雨"
+      ]
+    }
+  },
+  {
+    "id": "H-760",
+    "source": "おんがくの じかんに さんにんで がっきを ならす。せんせいの あいずを みて、おとを ぴたりと とめる。",
+    "targets": [
+      [
+        0,
+        2,
+        "音"
+      ],
+      [
+        11,
+        15,
+        "三人"
+      ],
+      [
+        26,
+        30,
+        "先生"
+      ],
+      [
+        37,
+        38,
+        "見"
+      ],
+      [
+        40,
+        42,
+        "音"
+      ]
+    ],
+    "okurigana": [
+      37
+    ],
+    "attributes": {
+      "kanji": [
+        "音",
+        "三",
+        "人",
+        "先",
+        "生",
+        "見"
+      ],
+      "readings": [
+        {
+          "text": "おん",
+          "kanji": "音",
+          "type": "未分類"
+        },
+        {
+          "text": "さんにん",
+          "kanji": "三人",
+          "type": "未分類"
+        },
+        {
+          "text": "せんせい",
+          "kanji": "先生",
+          "type": "未分類"
+        },
+        {
+          "text": "み",
+          "kanji": "見",
+          "type": "未分類"
+        },
+        {
+          "text": "おと",
+          "kanji": "音",
+          "type": "未分類"
+        }
+      ],
+      "spanCount": 5,
+      "compound": true,
+      "length": 42,
+      "sentenceCount": 2,
+      "theme": "生活・自然",
+      "scene": "生活・自然",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": [
+        "三人",
+        "先生"
+      ]
+    }
+  },
+  {
+    "id": "H-761",
+    "source": "もくようびの ひるやすみに としょしつへ いく。むしの ほんを かりて、なまえを カードに かく。",
+    "targets": [
+      [
+        0,
+        2,
+        "木"
+      ],
+      [
+        4,
+        5,
+        "日"
+      ],
+      [
+        9,
+        11,
+        "休"
+      ],
+      [
+        24,
+        26,
+        "虫"
+      ],
+      [
+        28,
+        30,
+        "本"
+      ],
+      [
+        36,
+        37,
+        "名"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "木",
+        "日",
+        "休",
+        "虫",
+        "本",
+        "名"
+      ],
+      "readings": [
+        {
+          "text": "もく",
+          "kanji": "木",
+          "type": "未分類"
+        },
+        {
+          "text": "び",
+          "kanji": "日",
+          "type": "未分類"
+        },
+        {
+          "text": "やす",
+          "kanji": "休",
+          "type": "未分類"
+        },
+        {
+          "text": "むし",
+          "kanji": "虫",
+          "type": "未分類"
+        },
+        {
+          "text": "ほん",
+          "kanji": "本",
+          "type": "未分類"
+        },
+        {
+          "text": "な",
+          "kanji": "名",
+          "type": "未分類"
+        }
+      ],
+      "spanCount": 6,
+      "compound": false,
+      "length": 39,
+      "sentenceCount": 2,
+      "theme": "生活・自然",
+      "scene": "生活・自然",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": []
+    }
+  },
+  {
+    "id": "H-762",
+    "source": "こうちょうせんせいの はなしを きく。めを むけ、せすじを のばして たち、おおきな こえで あいさつを する。",
+    "targets": [
+      [
+        0,
+        2,
+        "校"
+      ],
+      [
+        5,
+        9,
+        "先生"
+      ],
+      [
+        19,
+        20,
+        "目"
+      ],
+      [
+        35,
+        36,
+        "立"
+      ],
+      [
+        38,
+        40,
+        "大"
+      ]
+    ],
+    "okurigana": [
+      35,
+      38
+    ],
+    "attributes": {
+      "kanji": [
+        "校",
+        "先",
+        "生",
+        "目",
+        "立",
+        "大"
+      ],
+      "readings": [
+        {
+          "text": "こう",
+          "kanji": "校",
+          "type": "未分類"
+        },
+        {
+          "text": "せんせい",
+          "kanji": "先生",
+          "type": "未分類"
+        },
+        {
+          "text": "め",
+          "kanji": "目",
+          "type": "未分類"
+        },
+        {
+          "text": "た",
+          "kanji": "立",
+          "type": "未分類"
+        },
+        {
+          "text": "おお",
+          "kanji": "大",
+          "type": "未分類"
+        }
+      ],
+      "spanCount": 5,
+      "compound": true,
+      "length": 44,
+      "sentenceCount": 2,
+      "theme": "生活・自然",
+      "scene": "生活・自然",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": [
+        "先生"
+      ]
+    }
+  },
+  {
+    "id": "H-763",
+    "source": "さんかくの かみを ふたつ おる。うえと したを つなぎ、いとを つけて かざりに する。",
+    "targets": [
+      [
+        0,
+        2,
+        "三"
+      ],
+      [
+        10,
+        12,
+        "二"
+      ],
+      [
+        17,
+        19,
+        "上"
+      ],
+      [
+        21,
+        23,
+        "下"
+      ],
+      [
+        29,
+        31,
+        "糸"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "三",
+        "二",
+        "上",
+        "下",
+        "糸"
+      ],
+      "readings": [
+        {
+          "text": "さん",
+          "kanji": "三",
+          "type": "未分類"
+        },
+        {
+          "text": "ふた",
+          "kanji": "二",
+          "type": "未分類"
+        },
+        {
+          "text": "うえ",
+          "kanji": "上",
+          "type": "未分類"
+        },
+        {
+          "text": "した",
+          "kanji": "下",
+          "type": "未分類"
+        },
+        {
+          "text": "いと",
+          "kanji": "糸",
+          "type": "未分類"
+        }
+      ],
+      "spanCount": 5,
+      "compound": false,
+      "length": 34,
+      "sentenceCount": 2,
+      "theme": "生活・自然",
+      "scene": "生活・自然",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": []
+    }
+  },
+  {
+    "id": "H-764",
+    "source": "いちれつに ならんで こうしゃを でる。せんせいの あとに つづき、みぎがわの みちを あるく。",
+    "targets": [
+      [
+        0,
+        2,
+        "一"
+      ],
+      [
+        11,
+        13,
+        "校"
+      ],
+      [
+        17,
+        18,
+        "出"
+      ],
+      [
+        20,
+        24,
+        "先生"
+      ],
+      [
+        34,
+        36,
+        "右"
+      ]
+    ],
+    "okurigana": [
+      17
+    ],
+    "attributes": {
+      "kanji": [
+        "一",
+        "校",
+        "出",
+        "先",
+        "生",
+        "右"
+      ],
+      "readings": [
+        {
+          "text": "いち",
+          "kanji": "一",
+          "type": "未分類"
+        },
+        {
+          "text": "こう",
+          "kanji": "校",
+          "type": "未分類"
+        },
+        {
+          "text": "で",
+          "kanji": "出",
+          "type": "未分類"
+        },
+        {
+          "text": "せんせい",
+          "kanji": "先生",
+          "type": "未分類"
+        },
+        {
+          "text": "みぎ",
+          "kanji": "右",
+          "type": "未分類"
+        }
+      ],
+      "spanCount": 5,
+      "compound": true,
+      "length": 38,
+      "sentenceCount": 2,
+      "theme": "生活・自然",
+      "scene": "生活・自然",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": [
+        "先生"
+      ]
+    }
+  },
+  {
+    "id": "H-765",
+    "source": "せきけんで てを あらう。みずで あわを ながしたら、しろい タオルで りょうてを ふく。",
+    "targets": [
+      [
+        0,
+        2,
+        "石"
+      ],
+      [
+        6,
+        7,
+        "手"
+      ],
+      [
+        13,
+        15,
+        "水"
+      ],
+      [
+        27,
+        29,
+        "白"
+      ],
+      [
+        39,
+        40,
+        "手"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "石",
+        "手",
+        "水",
+        "白"
+      ],
+      "readings": [
+        {
+          "text": "せき",
+          "kanji": "石",
+          "type": "未分類"
+        },
+        {
+          "text": "て",
+          "kanji": "手",
+          "type": "未分類"
+        },
+        {
+          "text": "みず",
+          "kanji": "水",
+          "type": "未分類"
+        },
+        {
+          "text": "しろ",
+          "kanji": "白",
+          "type": "未分類"
+        },
+        {
+          "text": "て",
+          "kanji": "手",
+          "type": "未分類"
+        }
+      ],
+      "spanCount": 5,
+      "compound": false,
+      "length": 35,
+      "sentenceCount": 2,
+      "theme": "生活・自然",
+      "scene": "生活・自然",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": []
+    }
+  },
+  {
+    "id": "H-766",
+    "source": "むらの おまつりで たいこの おとが ひびく。こどもたちは えんに なり、てを たたきながら おどる。",
+    "targets": [
+      [
+        0,
+        2,
+        "村"
+      ],
+      [
+        15,
+        17,
+        "音"
+      ],
+      [
+        23,
+        24,
+        "子"
+      ],
+      [
+        30,
+        32,
+        "円"
+      ],
+      [
+        37,
+        38,
+        "手"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "村",
+        "音",
+        "子",
+        "円",
+        "手"
+      ],
+      "readings": [
+        {
+          "text": "むら",
+          "kanji": "村",
+          "type": "未分類"
+        },
+        {
+          "text": "おと",
+          "kanji": "音",
+          "type": "未分類"
+        },
+        {
+          "text": "こ",
+          "kanji": "子",
+          "type": "未分類"
+        },
+        {
+          "text": "えん",
+          "kanji": "円",
+          "type": "未分類"
+        },
+        {
+          "text": "て",
+          "kanji": "手",
+          "type": "未分類"
+        }
+      ],
+      "spanCount": 5,
+      "compound": false,
+      "length": 40,
+      "sentenceCount": 2,
+      "theme": "生活・自然",
+      "scene": "生活・自然",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": []
+    }
+  },
+  {
+    "id": "H-767",
+    "source": "くじに えきで まちあわせる。でんしゃから おとなが おりてきたので、てを あげて あいずを する。",
+    "targets": [
+      [
+        0,
+        1,
+        "九"
+      ],
+      [
+        17,
+        19,
+        "車"
+      ],
+      [
+        22,
+        25,
+        "大人"
+      ],
+      [
+        35,
+        36,
+        "手"
+      ],
+      [
+        38,
+        39,
+        "上"
+      ]
+    ],
+    "okurigana": [
+      38
+    ],
+    "attributes": {
+      "kanji": [
+        "九",
+        "車",
+        "大",
+        "人",
+        "手",
+        "上"
+      ],
+      "readings": [
+        {
+          "text": "く",
+          "kanji": "九",
+          "type": "未分類"
+        },
+        {
+          "text": "しゃ",
+          "kanji": "車",
+          "type": "未分類"
+        },
+        {
+          "text": "おとな",
+          "kanji": "大人",
+          "type": "未分類"
+        },
+        {
+          "text": "て",
+          "kanji": "手",
+          "type": "未分類"
+        },
+        {
+          "text": "あ",
+          "kanji": "上",
+          "type": "未分類"
+        }
+      ],
+      "spanCount": 5,
+      "compound": true,
+      "length": 40,
+      "sentenceCount": 2,
+      "theme": "生活・自然",
+      "scene": "生活・自然",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": [
+        "大人"
+      ]
+    }
+  },
+  {
+    "id": "H-768",
+    "source": "きんようびに ぶんぼうぐを かいに いく。はっぽんいりの えんぴつと ひゃくえんの ノートを えらぶ。",
+    "targets": [
+      [
+        0,
+        2,
+        "金"
+      ],
+      [
+        4,
+        5,
+        "日"
+      ],
+      [
+        7,
+        9,
+        "文"
+      ],
+      [
+        21,
+        25,
+        "八本"
+      ],
+      [
+        35,
+        40,
+        "百円"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "金",
+        "日",
+        "文",
+        "八",
+        "本",
+        "百",
+        "円"
+      ],
+      "readings": [
+        {
+          "text": "きん",
+          "kanji": "金",
+          "type": "未分類"
+        },
+        {
+          "text": "び",
+          "kanji": "日",
+          "type": "未分類"
+        },
+        {
+          "text": "ぶん",
+          "kanji": "文",
+          "type": "未分類"
+        },
+        {
+          "text": "はっぽん",
+          "kanji": "八本",
+          "type": "未分類"
+        },
+        {
+          "text": "ひゃくえん",
+          "kanji": "百円",
+          "type": "未分類"
+        }
+      ],
+      "spanCount": 5,
+      "compound": true,
+      "length": 42,
+      "sentenceCount": 2,
+      "theme": "生活・自然",
+      "scene": "生活・自然",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": [
+        "八本",
+        "百円"
+      ]
+    }
+  },
+  {
+    "id": "H-769",
+    "source": "たけの ものさしで はこの ながさを はかる。じゅうセンチの ところに しるしを つけ、あかい いとを きって いれる。",
+    "targets": [
+      [
+        0,
+        2,
+        "竹"
+      ],
+      [
+        23,
+        26,
+        "十"
+      ],
+      [
+        44,
+        46,
+        "赤"
+      ],
+      [
+        48,
+        50,
+        "糸"
+      ],
+      [
+        56,
+        57,
+        "入"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "竹",
+        "十",
+        "赤",
+        "糸",
+        "入"
+      ],
+      "readings": [
+        {
+          "text": "たけ",
+          "kanji": "竹",
+          "type": "未分類"
+        },
+        {
+          "text": "じゅう",
+          "kanji": "十",
+          "type": "未分類"
+        },
+        {
+          "text": "あか",
+          "kanji": "赤",
+          "type": "未分類"
+        },
+        {
+          "text": "いと",
+          "kanji": "糸",
+          "type": "未分類"
+        },
+        {
+          "text": "い",
+          "kanji": "入",
+          "type": "未分類"
+        }
+      ],
+      "spanCount": 5,
+      "compound": false,
+      "length": 47,
+      "sentenceCount": 2,
+      "theme": "生活・自然",
+      "scene": "生活・自然",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": []
+    }
+  },
+  {
+    "id": "H-770",
+    "source": "きゅうけいの あとで すいとうを かたづける。ごにんで ちからを あわせ、おおきな マットを はこぶ。",
+    "targets": [
+      [
+        0,
+        3,
+        "休"
+      ],
+      [
+        11,
+        13,
+        "水"
+      ],
+      [
+        23,
+        26,
+        "五人"
+      ],
+      [
+        28,
+        31,
+        "力"
+      ],
+      [
+        37,
+        39,
+        "大"
+      ]
+    ],
+    "okurigana": [
+      37
+    ],
+    "attributes": {
+      "kanji": [
+        "休",
+        "水",
+        "五",
+        "人",
+        "力",
+        "大"
+      ],
+      "readings": [
+        {
+          "text": "きゅう",
+          "kanji": "休",
+          "type": "未分類"
+        },
+        {
+          "text": "すい",
+          "kanji": "水",
+          "type": "未分類"
+        },
+        {
+          "text": "ごにん",
+          "kanji": "五人",
+          "type": "未分類"
+        },
+        {
+          "text": "ちから",
+          "kanji": "力",
+          "type": "未分類"
+        },
+        {
+          "text": "おお",
+          "kanji": "大",
+          "type": "未分類"
+        }
+      ],
+      "spanCount": 5,
+      "compound": true,
+      "length": 41,
+      "sentenceCount": 2,
+      "theme": "生活・自然",
+      "scene": "生活・自然",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": [
+        "五人"
+      ]
+    }
+  },
+  {
+    "id": "H-771",
+    "source": "せんピースの パズルを おとなと いっしょに つくる。あおぞらの ぶぶんを さきに つなぎ、しろい くもの かたちを さがす。",
+    "targets": [
+      [
+        0,
+        2,
+        "千"
+      ],
+      [
+        12,
+        15,
+        "大人"
+      ],
+      [
+        27,
+        31,
+        "青空"
+      ],
+      [
+        38,
+        40,
+        "先"
+      ],
+      [
+        46,
+        48,
+        "白"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "千",
+        "大",
+        "人",
+        "青",
+        "空",
+        "先",
+        "白"
+      ],
+      "readings": [
+        {
+          "text": "せん",
+          "kanji": "千",
+          "type": "未分類"
+        },
+        {
+          "text": "おとな",
+          "kanji": "大人",
+          "type": "未分類"
+        },
+        {
+          "text": "あおぞら",
+          "kanji": "青空",
+          "type": "未分類"
+        },
+        {
+          "text": "さき",
+          "kanji": "先",
+          "type": "未分類"
+        },
+        {
+          "text": "しろ",
+          "kanji": "白",
+          "type": "未分類"
+        }
+      ],
+      "spanCount": 5,
+      "compound": true,
+      "length": 50,
+      "sentenceCount": 2,
+      "theme": "生活・自然",
+      "scene": "生活・自然",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": [
+        "大人",
+        "青空"
+      ]
+    }
+  },
+  {
+    "id": "H-772",
+    "source": "がっこうの きに とりの すが ある。きゅうけいの じかんに みあげると、おやどりが くちに えさを くわえていた。",
+    "targets": [
+      [
+        0,
+        4,
+        "学校"
+      ],
+      [
+        6,
+        7,
+        "木"
+      ],
+      [
+        19,
+        22,
+        "休"
+      ],
+      [
+        31,
+        33,
+        "見上"
+      ],
+      [
+        43,
+        45,
+        "口"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "学",
+        "校",
+        "木",
+        "休",
+        "見",
+        "上",
+        "口"
+      ],
+      "readings": [
+        {
+          "text": "がっこう",
+          "kanji": "学校",
+          "type": "未分類"
+        },
+        {
+          "text": "き",
+          "kanji": "木",
+          "type": "未分類"
+        },
+        {
+          "text": "きゅう",
+          "kanji": "休",
+          "type": "未分類"
+        },
+        {
+          "text": "みあ",
+          "kanji": "見上",
+          "type": "未分類"
+        },
+        {
+          "text": "くち",
+          "kanji": "口",
+          "type": "未分類"
+        }
+      ],
+      "spanCount": 5,
+      "compound": true,
+      "length": 46,
+      "sentenceCount": 2,
+      "theme": "生活・自然",
+      "scene": "生活・自然",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": [
+        "学校",
+        "見上"
+      ]
+    }
+  },
+  {
+    "id": "H-773",
+    "source": "きんメダルを かみで つくる。まんなかに おうさまの えを かき、あかい いとを とおして くびに かける。",
+    "targets": [
+      [
+        0,
+        2,
+        "金"
+      ],
+      [
+        17,
+        19,
+        "中"
+      ],
+      [
+        21,
+        23,
+        "王"
+      ],
+      [
+        33,
+        35,
+        "赤"
+      ],
+      [
+        37,
+        39,
+        "糸"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "金",
+        "中",
+        "王",
+        "赤",
+        "糸"
+      ],
+      "readings": [
+        {
+          "text": "きん",
+          "kanji": "金",
+          "type": "未分類"
+        },
+        {
+          "text": "なか",
+          "kanji": "中",
+          "type": "未分類"
+        },
+        {
+          "text": "おう",
+          "kanji": "王",
+          "type": "未分類"
+        },
+        {
+          "text": "あか",
+          "kanji": "赤",
+          "type": "未分類"
+        },
+        {
+          "text": "いと",
+          "kanji": "糸",
+          "type": "未分類"
+        }
+      ],
+      "spanCount": 5,
+      "compound": false,
+      "length": 42,
+      "sentenceCount": 2,
+      "theme": "生活・自然",
+      "scene": "生活・自然",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": []
+    }
+  },
+  {
+    "id": "H-774",
+    "source": "いちねんせいが にゅうじょうする。せんせいたちは おおきく てを たたいて、えがおで むかえる。",
+    "targets": [
+      [
+        0,
+        6,
+        "一年生"
+      ],
+      [
+        8,
+        11,
+        "入"
+      ],
+      [
+        17,
+        21,
+        "先生"
+      ],
+      [
+        25,
+        27,
+        "大"
+      ],
+      [
+        30,
+        31,
+        "手"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "一",
+        "年",
+        "生",
+        "入",
+        "先",
+        "大",
+        "手"
+      ],
+      "readings": [
+        {
+          "text": "いちねんせい",
+          "kanji": "一年生",
+          "type": "未分類"
+        },
+        {
+          "text": "にゅう",
+          "kanji": "入",
+          "type": "未分類"
+        },
+        {
+          "text": "せんせい",
+          "kanji": "先生",
+          "type": "未分類"
+        },
+        {
+          "text": "おお",
+          "kanji": "大",
+          "type": "未分類"
+        },
+        {
+          "text": "て",
+          "kanji": "手",
+          "type": "未分類"
+        }
+      ],
+      "spanCount": 5,
+      "compound": true,
+      "length": 40,
+      "sentenceCount": 2,
+      "theme": "生活・自然",
+      "scene": "生活・自然",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": [
+        "一年生",
+        "先生"
+      ]
+    }
+  },
+  {
+    "id": "H-775",
+    "source": "いしを つかって みずの ながれを かえる。みぎから ひだりへ ながれるように、つちを もりあげる。",
+    "targets": [
+      [
+        0,
+        2,
+        "石"
+      ],
+      [
+        9,
+        11,
+        "水"
+      ],
+      [
+        22,
+        24,
+        "右"
+      ],
+      [
+        27,
+        30,
+        "左"
+      ],
+      [
+        40,
+        42,
+        "土"
+      ],
+      [
+        46,
+        47,
+        "上"
+      ]
+    ],
+    "okurigana": [
+      46
+    ],
+    "attributes": {
+      "kanji": [
+        "石",
+        "水",
+        "右",
+        "左",
+        "土",
+        "上"
+      ],
+      "readings": [
+        {
+          "text": "いし",
+          "kanji": "石",
+          "type": "未分類"
+        },
+        {
+          "text": "みず",
+          "kanji": "水",
+          "type": "未分類"
+        },
+        {
+          "text": "みぎ",
+          "kanji": "右",
+          "type": "未分類"
+        },
+        {
+          "text": "ひだり",
+          "kanji": "左",
+          "type": "未分類"
+        },
+        {
+          "text": "つち",
+          "kanji": "土",
+          "type": "未分類"
+        },
+        {
+          "text": "あ",
+          "kanji": "上",
+          "type": "未分類"
+        }
+      ],
+      "spanCount": 6,
+      "compound": false,
+      "length": 40,
+      "sentenceCount": 2,
+      "theme": "生活・自然",
+      "scene": "生活・自然",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": []
+    }
+  },
+  {
+    "id": "H-776",
+    "source": "しちじに めざましの おとが なる。めを あけると、まどから ひが さしている。はやく したくを する。",
+    "targets": [
+      [
+        0,
+        2,
+        "七"
+      ],
+      [
+        11,
+        13,
+        "音"
+      ],
+      [
+        18,
+        19,
+        "目"
+      ],
+      [
+        31,
+        32,
+        "日"
+      ],
+      [
+        40,
+        42,
+        "早"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "七",
+        "音",
+        "目",
+        "日",
+        "早"
+      ],
+      "readings": [
+        {
+          "text": "しち",
+          "kanji": "七",
+          "type": "未分類"
+        },
+        {
+          "text": "おと",
+          "kanji": "音",
+          "type": "未分類"
+        },
+        {
+          "text": "め",
+          "kanji": "目",
+          "type": "未分類"
+        },
+        {
+          "text": "ひ",
+          "kanji": "日",
+          "type": "未分類"
+        },
+        {
+          "text": "はや",
+          "kanji": "早",
+          "type": "未分類"
+        }
+      ],
+      "spanCount": 5,
+      "compound": false,
+      "length": 40,
+      "sentenceCount": 3,
+      "theme": "生活・自然",
+      "scene": "生活・自然",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": []
+    }
+  },
+  {
+    "id": "H-777",
+    "source": "かいがらを よっつ ひろう。しろい ものと あかい ものに わけ、ひとつずつ はこの なかに しまう。",
+    "targets": [
+      [
+        0,
+        2,
+        "貝"
+      ],
+      [
+        6,
+        8,
+        "四"
+      ],
+      [
+        14,
+        16,
+        "白"
+      ],
+      [
+        22,
+        24,
+        "赤"
+      ],
+      [
+        33,
+        35,
+        "一"
+      ],
+      [
+        43,
+        45,
+        "中"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "貝",
+        "四",
+        "白",
+        "赤",
+        "一",
+        "中"
+      ],
+      "readings": [
+        {
+          "text": "かい",
+          "kanji": "貝",
+          "type": "未分類"
+        },
+        {
+          "text": "よっ",
+          "kanji": "四",
+          "type": "未分類"
+        },
+        {
+          "text": "しろ",
+          "kanji": "白",
+          "type": "未分類"
+        },
+        {
+          "text": "あか",
+          "kanji": "赤",
+          "type": "未分類"
+        },
+        {
+          "text": "ひと",
+          "kanji": "一",
+          "type": "未分類"
+        },
+        {
+          "text": "なか",
+          "kanji": "中",
+          "type": "未分類"
+        }
+      ],
+      "spanCount": 6,
+      "compound": false,
+      "length": 39,
+      "sentenceCount": 2,
+      "theme": "生活・自然",
+      "scene": "生活・自然",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": []
+    }
+  },
+  {
+    "id": "H-778",
+    "source": "おとこの こが たけうまに のる。りょうあしを のせて たち、てで しっかり ささえる。",
+    "targets": [
+      [
+        0,
+        3,
+        "男"
+      ],
+      [
+        5,
+        6,
+        "子"
+      ],
+      [
+        8,
+        10,
+        "竹"
+      ],
+      [
+        20,
+        22,
+        "足"
+      ],
+      [
+        28,
+        29,
+        "立"
+      ],
+      [
+        31,
+        32,
+        "手"
+      ]
+    ],
+    "okurigana": [
+      28
+    ],
+    "attributes": {
+      "kanji": [
+        "男",
+        "子",
+        "竹",
+        "足",
+        "立",
+        "手"
+      ],
+      "readings": [
+        {
+          "text": "おとこ",
+          "kanji": "男",
+          "type": "未分類"
+        },
+        {
+          "text": "こ",
+          "kanji": "子",
+          "type": "未分類"
+        },
+        {
+          "text": "たけ",
+          "kanji": "竹",
+          "type": "未分類"
+        },
+        {
+          "text": "あし",
+          "kanji": "足",
+          "type": "未分類"
+        },
+        {
+          "text": "た",
+          "kanji": "立",
+          "type": "未分類"
+        },
+        {
+          "text": "て",
+          "kanji": "手",
+          "type": "未分類"
+        }
+      ],
+      "spanCount": 6,
+      "compound": false,
+      "length": 34,
+      "sentenceCount": 2,
+      "theme": "生活・自然",
+      "scene": "生活・自然",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": []
+    }
+  },
+  {
+    "id": "H-779",
+    "source": "ぶんの おわりに まるを つける。ほんを みながら、ただしい じの かたちに なるように かきなおす。",
+    "targets": [
+      [
+        0,
+        2,
+        "文"
+      ],
+      [
+        17,
+        19,
+        "本"
+      ],
+      [
+        21,
+        22,
+        "見"
+      ],
+      [
+        26,
+        28,
+        "正"
+      ],
+      [
+        31,
+        32,
+        "字"
+      ]
+    ],
+    "okurigana": [
+      26
+    ],
+    "attributes": {
+      "kanji": [
+        "文",
+        "本",
+        "見",
+        "正",
+        "字"
+      ],
+      "readings": [
+        {
+          "text": "ぶん",
+          "kanji": "文",
+          "type": "未分類"
+        },
+        {
+          "text": "ほん",
+          "kanji": "本",
+          "type": "未分類"
+        },
+        {
+          "text": "み",
+          "kanji": "見",
+          "type": "未分類"
+        },
+        {
+          "text": "ただ",
+          "kanji": "正",
+          "type": "未分類"
+        },
+        {
+          "text": "じ",
+          "kanji": "字",
+          "type": "未分類"
+        }
+      ],
+      "spanCount": 5,
+      "compound": false,
+      "length": 40,
+      "sentenceCount": 2,
+      "theme": "生活・自然",
+      "scene": "生活・自然",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": []
+    }
+  },
+  {
+    "id": "H-780",
+    "source": "もりの いりぐちに かんばんが ある。ひだりの みちは いけへ、みぎの みちは やまへ つづく。",
+    "targets": [
+      [
+        0,
+        2,
+        "森"
+      ],
+      [
+        4,
+        8,
+        "入口"
+      ],
+      [
+        19,
+        22,
+        "左"
+      ],
+      [
+        32,
+        34,
+        "右"
+      ],
+      [
+        40,
+        42,
+        "山"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "森",
+        "入",
+        "口",
+        "左",
+        "右",
+        "山"
+      ],
+      "readings": [
+        {
+          "text": "もり",
+          "kanji": "森",
+          "type": "未分類"
+        },
+        {
+          "text": "いりぐち",
+          "kanji": "入口",
+          "type": "未分類"
+        },
+        {
+          "text": "ひだり",
+          "kanji": "左",
+          "type": "未分類"
+        },
+        {
+          "text": "みぎ",
+          "kanji": "右",
+          "type": "未分類"
+        },
+        {
+          "text": "やま",
+          "kanji": "山",
+          "type": "未分類"
+        }
+      ],
+      "spanCount": 5,
+      "compound": true,
+      "length": 37,
+      "sentenceCount": 2,
+      "theme": "生活・自然",
+      "scene": "生活・自然",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": [
+        "入口"
+      ]
+    }
+  },
+  {
+    "id": "H-781",
+    "source": "ひゃくますの けいさんに とりくむ。せんせいに こたえを みてもらい、ただしく できた ことを てを あげて しらせる。",
+    "targets": [
+      [
+        0,
+        3,
+        "百"
+      ],
+      [
+        18,
+        22,
+        "先生"
+      ],
+      [
+        29,
+        30,
+        "見"
+      ],
+      [
+        35,
+        37,
+        "正"
+      ],
+      [
+        48,
+        49,
+        "手"
+      ]
+    ],
+    "okurigana": [
+      29,
+      35
+    ],
+    "attributes": {
+      "kanji": [
+        "百",
+        "先",
+        "生",
+        "見",
+        "正",
+        "手"
+      ],
+      "readings": [
+        {
+          "text": "ひゃく",
+          "kanji": "百",
+          "type": "未分類"
+        },
+        {
+          "text": "せんせい",
+          "kanji": "先生",
+          "type": "未分類"
+        },
+        {
+          "text": "み",
+          "kanji": "見",
+          "type": "未分類"
+        },
+        {
+          "text": "ただ",
+          "kanji": "正",
+          "type": "未分類"
+        },
+        {
+          "text": "て",
+          "kanji": "手",
+          "type": "未分類"
+        }
+      ],
+      "spanCount": 5,
+      "compound": true,
+      "length": 48,
+      "sentenceCount": 2,
+      "theme": "生活・自然",
+      "scene": "生活・自然",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": [
+        "先生"
+      ]
+    }
+  },
+  {
+    "id": "H-782",
+    "source": "てんじょうに ほしの かざりを つるす。あおい かみに つきの えを かき、きんいろの いとで つなぐ。",
+    "targets": [
+      [
+        0,
+        2,
+        "天"
+      ],
+      [
+        20,
+        22,
+        "青"
+      ],
+      [
+        28,
+        30,
+        "月"
+      ],
+      [
+        38,
+        40,
+        "金"
+      ],
+      [
+        44,
+        46,
+        "糸"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "天",
+        "青",
+        "月",
+        "金",
+        "糸"
+      ],
+      "readings": [
+        {
+          "text": "てん",
+          "kanji": "天",
+          "type": "未分類"
+        },
+        {
+          "text": "あお",
+          "kanji": "青",
+          "type": "未分類"
+        },
+        {
+          "text": "つき",
+          "kanji": "月",
+          "type": "未分類"
+        },
+        {
+          "text": "きん",
+          "kanji": "金",
+          "type": "未分類"
+        },
+        {
+          "text": "いと",
+          "kanji": "糸",
+          "type": "未分類"
+        }
+      ],
+      "spanCount": 5,
+      "compound": false,
+      "length": 40,
+      "sentenceCount": 2,
+      "theme": "生活・自然",
+      "scene": "生活・自然",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": []
+    }
+  },
+  {
+    "id": "H-783",
+    "source": "くるまいすを おす ひとが いる。いりぐちの ドアを あけて、なかに はいれるように まつ。",
+    "targets": [
+      [
+        0,
+        3,
+        "車"
+      ],
+      [
+        10,
+        12,
+        "人"
+      ],
+      [
+        17,
+        21,
+        "入口"
+      ],
+      [
+        31,
+        33,
+        "中"
+      ],
+      [
+        35,
+        37,
+        "入"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "車",
+        "人",
+        "入",
+        "口",
+        "中"
+      ],
+      "readings": [
+        {
+          "text": "くるま",
+          "kanji": "車",
+          "type": "未分類"
+        },
+        {
+          "text": "ひと",
+          "kanji": "人",
+          "type": "未分類"
+        },
+        {
+          "text": "いりぐち",
+          "kanji": "入口",
+          "type": "未分類"
+        },
+        {
+          "text": "なか",
+          "kanji": "中",
+          "type": "未分類"
+        },
+        {
+          "text": "はい",
+          "kanji": "入",
+          "type": "未分類"
+        }
+      ],
+      "spanCount": 5,
+      "compound": true,
+      "length": 36,
+      "sentenceCount": 2,
+      "theme": "生活・自然",
+      "scene": "生活・自然",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": [
+        "入口"
+      ]
+    }
+  },
+  {
+    "id": "H-784",
+    "source": "はやおきして たんぼへ いく。みずの なかを のぞくと、ちいさな おたまじゃくしが たくさん およいでいた。",
+    "targets": [
+      [
+        0,
+        2,
+        "早"
+      ],
+      [
+        7,
+        8,
+        "田"
+      ],
+      [
+        15,
+        17,
+        "水"
+      ],
+      [
+        19,
+        21,
+        "中"
+      ],
+      [
+        28,
+        30,
+        "小"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "早",
+        "田",
+        "水",
+        "中",
+        "小"
+      ],
+      "readings": [
+        {
+          "text": "はや",
+          "kanji": "早",
+          "type": "未分類"
+        },
+        {
+          "text": "た",
+          "kanji": "田",
+          "type": "未分類"
+        },
+        {
+          "text": "みず",
+          "kanji": "水",
+          "type": "未分類"
+        },
+        {
+          "text": "なか",
+          "kanji": "中",
+          "type": "未分類"
+        },
+        {
+          "text": "ちい",
+          "kanji": "小",
+          "type": "未分類"
+        }
+      ],
+      "spanCount": 5,
+      "compound": false,
+      "length": 44,
+      "sentenceCount": 2,
+      "theme": "生活・自然",
+      "scene": "生活・自然",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": []
+    }
+  },
+  {
+    "id": "H-785",
+    "source": "がくねんの はっぴょうかいで さんにんが まえに でる。ぶんを よむ ひとに あわせて、えを みせる。",
+    "targets": [
+      [
+        0,
+        2,
+        "学"
+      ],
+      [
+        15,
+        19,
+        "三人"
+      ],
+      [
+        25,
+        26,
+        "出"
+      ],
+      [
+        28,
+        30,
+        "文"
+      ],
+      [
+        35,
+        37,
+        "人"
+      ],
+      [
+        47,
+        48,
+        "見"
+      ]
+    ],
+    "okurigana": [
+      25
+    ],
+    "attributes": {
+      "kanji": [
+        "学",
+        "三",
+        "人",
+        "出",
+        "文",
+        "見"
+      ],
+      "readings": [
+        {
+          "text": "がく",
+          "kanji": "学",
+          "type": "未分類"
+        },
+        {
+          "text": "さんにん",
+          "kanji": "三人",
+          "type": "未分類"
+        },
+        {
+          "text": "で",
+          "kanji": "出",
+          "type": "未分類"
+        },
+        {
+          "text": "ぶん",
+          "kanji": "文",
+          "type": "未分類"
+        },
+        {
+          "text": "ひと",
+          "kanji": "人",
+          "type": "未分類"
+        },
+        {
+          "text": "み",
+          "kanji": "見",
+          "type": "未分類"
+        }
+      ],
+      "spanCount": 6,
+      "compound": true,
+      "length": 40,
+      "sentenceCount": 2,
+      "theme": "生活・自然",
+      "scene": "生活・自然",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": [
+        "三人"
+      ]
+    }
+  },
+  {
+    "id": "H-786",
+    "source": "しろい たまを ろっこ ふくろに いれる。あかい たまも よんこ いれて、そっと とりだす。",
+    "targets": [
+      [
+        0,
+        2,
+        "白"
+      ],
+      [
+        4,
+        6,
+        "玉"
+      ],
+      [
+        8,
+        10,
+        "六"
+      ],
+      [
+        17,
+        18,
+        "入"
+      ],
+      [
+        21,
+        23,
+        "赤"
+      ],
+      [
+        25,
+        27,
+        "玉"
+      ],
+      [
+        29,
+        31,
+        "四"
+      ],
+      [
+        33,
+        34,
+        "入"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "白",
+        "玉",
+        "六",
+        "入",
+        "赤",
+        "四"
+      ],
+      "readings": [
+        {
+          "text": "しろ",
+          "kanji": "白",
+          "type": "未分類"
+        },
+        {
+          "text": "たま",
+          "kanji": "玉",
+          "type": "未分類"
+        },
+        {
+          "text": "ろっ",
+          "kanji": "六",
+          "type": "未分類"
+        },
+        {
+          "text": "い",
+          "kanji": "入",
+          "type": "未分類"
+        },
+        {
+          "text": "あか",
+          "kanji": "赤",
+          "type": "未分類"
+        },
+        {
+          "text": "たま",
+          "kanji": "玉",
+          "type": "未分類"
+        },
+        {
+          "text": "よん",
+          "kanji": "四",
+          "type": "未分類"
+        },
+        {
+          "text": "い",
+          "kanji": "入",
+          "type": "未分類"
+        }
+      ],
+      "spanCount": 8,
+      "compound": false,
+      "length": 35,
+      "sentenceCount": 2,
+      "theme": "生活・自然",
+      "scene": "生活・自然",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": []
+    }
+  },
+  {
+    "id": "H-787",
+    "source": "きゅうけいする ばしょを ちずで さがす。やまの ふもとに ある むらまで くるまで すすみ、みずを のむ。",
+    "targets": [
+      [
+        0,
+        3,
+        "休"
+      ],
+      [
+        21,
+        23,
+        "山"
+      ],
+      [
+        33,
+        35,
+        "村"
+      ],
+      [
+        38,
+        41,
+        "車"
+      ],
+      [
+        47,
+        49,
+        "水"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "休",
+        "山",
+        "村",
+        "車",
+        "水"
+      ],
+      "readings": [
+        {
+          "text": "きゅう",
+          "kanji": "休",
+          "type": "未分類"
+        },
+        {
+          "text": "やま",
+          "kanji": "山",
+          "type": "未分類"
+        },
+        {
+          "text": "むら",
+          "kanji": "村",
+          "type": "未分類"
+        },
+        {
+          "text": "くるま",
+          "kanji": "車",
+          "type": "未分類"
+        },
+        {
+          "text": "みず",
+          "kanji": "水",
+          "type": "未分類"
+        }
+      ],
+      "spanCount": 5,
+      "compound": false,
+      "length": 42,
+      "sentenceCount": 2,
+      "theme": "生活・自然",
+      "scene": "生活・自然",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": []
+    }
+  },
+  {
+    "id": "H-788",
+    "source": "みぎてで みぎの みみを さわる。つぎに ひだりてで ひだりの みみを さわり、せんせいと おなじ ポーズを する。",
+    "targets": [
+      [
+        0,
+        3,
+        "右手"
+      ],
+      [
+        5,
+        7,
+        "右"
+      ],
+      [
+        9,
+        11,
+        "耳"
+      ],
+      [
+        21,
+        25,
+        "左手"
+      ],
+      [
+        27,
+        30,
+        "左"
+      ],
+      [
+        32,
+        34,
+        "耳"
+      ],
+      [
+        40,
+        44,
+        "先生"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "右",
+        "手",
+        "耳",
+        "左",
+        "先",
+        "生"
+      ],
+      "readings": [
+        {
+          "text": "みぎて",
+          "kanji": "右手",
+          "type": "未分類"
+        },
+        {
+          "text": "みぎ",
+          "kanji": "右",
+          "type": "未分類"
+        },
+        {
+          "text": "みみ",
+          "kanji": "耳",
+          "type": "未分類"
+        },
+        {
+          "text": "ひだりて",
+          "kanji": "左手",
+          "type": "未分類"
+        },
+        {
+          "text": "ひだり",
+          "kanji": "左",
+          "type": "未分類"
+        },
+        {
+          "text": "みみ",
+          "kanji": "耳",
+          "type": "未分類"
+        },
+        {
+          "text": "せんせい",
+          "kanji": "先生",
+          "type": "未分類"
+        }
+      ],
+      "spanCount": 7,
+      "compound": true,
+      "length": 45,
+      "sentenceCount": 2,
+      "theme": "生活・自然",
+      "scene": "生活・自然",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": [
+        "右手",
+        "左手",
+        "先生"
+      ]
+    }
+  },
+  {
+    "id": "H-789",
+    "source": "ひを つかわずに おやつを つくる。こさな パンに あかい いちごを みっつ のせ、おおきな くちを あけて たべる。",
+    "targets": [
+      [
+        0,
+        1,
+        "火"
+      ],
+      [
+        18,
+        19,
+        "小"
+      ],
+      [
+        26,
+        28,
+        "赤"
+      ],
+      [
+        35,
+        37,
+        "三"
+      ],
+      [
+        42,
+        44,
+        "大"
+      ],
+      [
+        47,
+        49,
+        "口"
+      ]
+    ],
+    "okurigana": [
+      42
+    ],
+    "attributes": {
+      "kanji": [
+        "火",
+        "小",
+        "赤",
+        "三",
+        "大",
+        "口"
+      ],
+      "readings": [
+        {
+          "text": "ひ",
+          "kanji": "火",
+          "type": "未分類"
+        },
+        {
+          "text": "こ",
+          "kanji": "小",
+          "type": "未分類"
+        },
+        {
+          "text": "あか",
+          "kanji": "赤",
+          "type": "未分類"
+        },
+        {
+          "text": "みっ",
+          "kanji": "三",
+          "type": "未分類"
+        },
+        {
+          "text": "おお",
+          "kanji": "大",
+          "type": "未分類"
+        },
+        {
+          "text": "くち",
+          "kanji": "口",
+          "type": "未分類"
+        }
+      ],
+      "spanCount": 6,
+      "compound": false,
+      "length": 45,
+      "sentenceCount": 2,
+      "theme": "生活・自然",
+      "scene": "生活・自然",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": []
+    }
+  },
+  {
+    "id": "H-790",
+    "source": "はちじに いえを でる。がっこうの いりぐちで せんせいに あいさつを して、きょうしつに はいる。",
+    "targets": [
+      [
+        0,
+        2,
+        "八"
+      ],
+      [
+        9,
+        10,
+        "出"
+      ],
+      [
+        12,
+        16,
+        "学校"
+      ],
+      [
+        18,
+        22,
+        "入口"
+      ],
+      [
+        24,
+        28,
+        "先生"
+      ],
+      [
+        46,
+        48,
+        "入"
+      ]
+    ],
+    "okurigana": [
+      9,
+      46
+    ],
+    "attributes": {
+      "kanji": [
+        "八",
+        "出",
+        "学",
+        "校",
+        "入",
+        "口",
+        "先",
+        "生"
+      ],
+      "readings": [
+        {
+          "text": "はち",
+          "kanji": "八",
+          "type": "未分類"
+        },
+        {
+          "text": "で",
+          "kanji": "出",
+          "type": "未分類"
+        },
+        {
+          "text": "がっこう",
+          "kanji": "学校",
+          "type": "未分類"
+        },
+        {
+          "text": "いりぐち",
+          "kanji": "入口",
+          "type": "未分類"
+        },
+        {
+          "text": "せんせい",
+          "kanji": "先生",
+          "type": "未分類"
+        },
+        {
+          "text": "はい",
+          "kanji": "入",
+          "type": "未分類"
+        }
+      ],
+      "spanCount": 6,
+      "compound": true,
+      "length": 40,
+      "sentenceCount": 2,
+      "theme": "生活・自然",
+      "scene": "生活・自然",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": [
+        "学校",
+        "入口",
+        "先生"
+      ]
+    }
+  },
+  {
+    "id": "H-791",
+    "source": "ちくりんで ちいさな とりを みつける。たけの うえに とまり、くちに きの みを くわえている。",
+    "targets": [
+      [
+        0,
+        4,
+        "竹林"
+      ],
+      [
+        6,
+        8,
+        "小"
+      ],
+      [
+        15,
+        16,
+        "見"
+      ],
+      [
+        20,
+        22,
+        "竹"
+      ],
+      [
+        24,
+        26,
+        "上"
+      ],
+      [
+        32,
+        34,
+        "口"
+      ],
+      [
+        36,
+        37,
+        "木"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "竹",
+        "林",
+        "小",
+        "見",
+        "上",
+        "口",
+        "木"
+      ],
+      "readings": [
+        {
+          "text": "ちくりん",
+          "kanji": "竹林",
+          "type": "未分類"
+        },
+        {
+          "text": "ちい",
+          "kanji": "小",
+          "type": "未分類"
+        },
+        {
+          "text": "み",
+          "kanji": "見",
+          "type": "未分類"
+        },
+        {
+          "text": "たけ",
+          "kanji": "竹",
+          "type": "未分類"
+        },
+        {
+          "text": "うえ",
+          "kanji": "上",
+          "type": "未分類"
+        },
+        {
+          "text": "くち",
+          "kanji": "口",
+          "type": "未分類"
+        },
+        {
+          "text": "き",
+          "kanji": "木",
+          "type": "未分類"
+        }
+      ],
+      "spanCount": 7,
+      "compound": true,
+      "length": 38,
+      "sentenceCount": 2,
+      "theme": "生活・自然",
+      "scene": "生活・自然",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": [
+        "竹林"
+      ]
+    }
+  },
+  {
+    "id": "H-792",
+    "source": "しんりんの なかを あるく。おおきな きの したで こいぬが たちどまり、しっぽを ふる。",
+    "targets": [
+      [
+        0,
+        4,
+        "森林"
+      ],
+      [
+        6,
+        8,
+        "中"
+      ],
+      [
+        14,
+        16,
+        "大"
+      ],
+      [
+        19,
+        20,
+        "木"
+      ],
+      [
+        22,
+        24,
+        "下"
+      ],
+      [
+        26,
+        29,
+        "子犬"
+      ],
+      [
+        31,
+        32,
+        "立"
+      ]
+    ],
+    "okurigana": [
+      14,
+      31
+    ],
+    "attributes": {
+      "kanji": [
+        "森",
+        "林",
+        "中",
+        "大",
+        "木",
+        "下",
+        "子",
+        "犬",
+        "立"
+      ],
+      "readings": [
+        {
+          "text": "しんりん",
+          "kanji": "森林",
+          "type": "未分類"
+        },
+        {
+          "text": "なか",
+          "kanji": "中",
+          "type": "未分類"
+        },
+        {
+          "text": "おお",
+          "kanji": "大",
+          "type": "未分類"
+        },
+        {
+          "text": "き",
+          "kanji": "木",
+          "type": "未分類"
+        },
+        {
+          "text": "した",
+          "kanji": "下",
+          "type": "未分類"
+        },
+        {
+          "text": "こいぬ",
+          "kanji": "子犬",
+          "type": "未分類"
+        },
+        {
+          "text": "た",
+          "kanji": "立",
+          "type": "未分類"
+        }
+      ],
+      "spanCount": 7,
+      "compound": true,
+      "length": 35,
+      "sentenceCount": 2,
+      "theme": "生活・自然",
+      "scene": "生活・自然",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": [
+        "森林",
+        "子犬"
+      ]
+    }
+  },
+  {
+    "id": "H-793",
+    "source": "あまおとを ききながら えほんを よむ。あめが やんだので、そらを みあげて にわに でる。",
+    "targets": [
+      [
+        0,
+        4,
+        "雨音"
+      ],
+      [
+        13,
+        15,
+        "本"
+      ],
+      [
+        20,
+        22,
+        "雨"
+      ],
+      [
+        30,
+        32,
+        "空"
+      ],
+      [
+        34,
+        36,
+        "見上"
+      ],
+      [
+        43,
+        44,
+        "出"
+      ]
+    ],
+    "okurigana": [
+      43
+    ],
+    "attributes": {
+      "kanji": [
+        "雨",
+        "音",
+        "本",
+        "空",
+        "見",
+        "上",
+        "出"
+      ],
+      "readings": [
+        {
+          "text": "あまおと",
+          "kanji": "雨音",
+          "type": "未分類"
+        },
+        {
+          "text": "ほん",
+          "kanji": "本",
+          "type": "未分類"
+        },
+        {
+          "text": "あめ",
+          "kanji": "雨",
+          "type": "未分類"
+        },
+        {
+          "text": "そら",
+          "kanji": "空",
+          "type": "未分類"
+        },
+        {
+          "text": "みあ",
+          "kanji": "見上",
+          "type": "未分類"
+        },
+        {
+          "text": "で",
+          "kanji": "出",
+          "type": "未分類"
+        }
+      ],
+      "spanCount": 6,
+      "compound": true,
+      "length": 36,
+      "sentenceCount": 2,
+      "theme": "生活・自然",
+      "scene": "生活・自然",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": [
+        "雨音",
+        "見上"
+      ]
+    }
+  },
+  {
+    "id": "H-794",
+    "source": "おがわの そばで しろい はなを みつける。みずに うつる あおぞらが きれいなので、しばらく ながめる。",
+    "targets": [
+      [
+        0,
+        3,
+        "小川"
+      ],
+      [
+        9,
+        11,
+        "白"
+      ],
+      [
+        13,
+        15,
+        "花"
+      ],
+      [
+        17,
+        18,
+        "見"
+      ],
+      [
+        22,
+        24,
+        "水"
+      ],
+      [
+        30,
+        34,
+        "青空"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "小",
+        "川",
+        "白",
+        "花",
+        "見",
+        "水",
+        "青",
+        "空"
+      ],
+      "readings": [
+        {
+          "text": "おがわ",
+          "kanji": "小川",
+          "type": "未分類"
+        },
+        {
+          "text": "しろ",
+          "kanji": "白",
+          "type": "未分類"
+        },
+        {
+          "text": "はな",
+          "kanji": "花",
+          "type": "未分類"
+        },
+        {
+          "text": "み",
+          "kanji": "見",
+          "type": "未分類"
+        },
+        {
+          "text": "みず",
+          "kanji": "水",
+          "type": "未分類"
+        },
+        {
+          "text": "あおぞら",
+          "kanji": "青空",
+          "type": "未分類"
+        }
+      ],
+      "spanCount": 6,
+      "compound": true,
+      "length": 42,
+      "sentenceCount": 2,
+      "theme": "生活・自然",
+      "scene": "生活・自然",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": [
+        "小川",
+        "青空"
+      ]
+    }
+  },
+  {
+    "id": "H-795",
+    "source": "ゆうひが やまに しずむ。そらに みかづきが うかび、きの うえで とりが なく。",
+    "targets": [
+      [
+        0,
+        3,
+        "夕日"
+      ],
+      [
+        5,
+        7,
+        "山"
+      ],
+      [
+        13,
+        15,
+        "空"
+      ],
+      [
+        17,
+        21,
+        "三日月"
+      ],
+      [
+        27,
+        28,
+        "木"
+      ],
+      [
+        30,
+        32,
+        "上"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "夕",
+        "日",
+        "山",
+        "空",
+        "三",
+        "月",
+        "木",
+        "上"
+      ],
+      "readings": [
+        {
+          "text": "ゆうひ",
+          "kanji": "夕日",
+          "type": "未分類"
+        },
+        {
+          "text": "やま",
+          "kanji": "山",
+          "type": "未分類"
+        },
+        {
+          "text": "そら",
+          "kanji": "空",
+          "type": "未分類"
+        },
+        {
+          "text": "みかづき",
+          "kanji": "三日月",
+          "type": "未分類"
+        },
+        {
+          "text": "き",
+          "kanji": "木",
+          "type": "未分類"
+        },
+        {
+          "text": "うえ",
+          "kanji": "上",
+          "type": "未分類"
+        }
+      ],
+      "spanCount": 6,
+      "compound": true,
+      "length": 31,
+      "sentenceCount": 2,
+      "theme": "生活・自然",
+      "scene": "生活・自然",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": [
+        "夕日",
+        "三日月"
+      ]
+    }
+  },
+  {
+    "id": "H-796",
+    "source": "はなびの おとが ひびく。おおきな おとに おどろいた ちいさな こが みみを ふさぐ。",
+    "targets": [
+      [
+        0,
+        3,
+        "花火"
+      ],
+      [
+        5,
+        7,
+        "音"
+      ],
+      [
+        13,
+        15,
+        "大"
+      ],
+      [
+        18,
+        20,
+        "音"
+      ],
+      [
+        28,
+        30,
+        "小"
+      ],
+      [
+        33,
+        34,
+        "子"
+      ],
+      [
+        36,
+        38,
+        "耳"
+      ]
+    ],
+    "okurigana": [
+      13
+    ],
+    "attributes": {
+      "kanji": [
+        "花",
+        "火",
+        "音",
+        "大",
+        "小",
+        "子",
+        "耳"
+      ],
+      "readings": [
+        {
+          "text": "はなび",
+          "kanji": "花火",
+          "type": "未分類"
+        },
+        {
+          "text": "おと",
+          "kanji": "音",
+          "type": "未分類"
+        },
+        {
+          "text": "おお",
+          "kanji": "大",
+          "type": "未分類"
+        },
+        {
+          "text": "おと",
+          "kanji": "音",
+          "type": "未分類"
+        },
+        {
+          "text": "ちい",
+          "kanji": "小",
+          "type": "未分類"
+        },
+        {
+          "text": "こ",
+          "kanji": "子",
+          "type": "未分類"
+        },
+        {
+          "text": "みみ",
+          "kanji": "耳",
+          "type": "未分類"
+        }
+      ],
+      "spanCount": 7,
+      "compound": true,
+      "length": 34,
+      "sentenceCount": 2,
+      "theme": "生活・自然",
+      "scene": "生活・自然",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": [
+        "花火"
+      ]
+    }
+  },
+  {
+    "id": "H-797",
+    "source": "たうえを てつだう。てあしに つちが ついたので、みずで あらってから しろい タオルで ふく。",
+    "targets": [
+      [
+        0,
+        1,
+        "田"
+      ],
+      [
+        5,
+        6,
+        "手"
+      ],
+      [
+        10,
+        13,
+        "手足"
+      ],
+      [
+        15,
+        17,
+        "土"
+      ],
+      [
+        25,
+        27,
+        "水"
+      ],
+      [
+        36,
+        38,
+        "白"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "田",
+        "手",
+        "足",
+        "土",
+        "水",
+        "白"
+      ],
+      "readings": [
+        {
+          "text": "た",
+          "kanji": "田",
+          "type": "未分類"
+        },
+        {
+          "text": "て",
+          "kanji": "手",
+          "type": "未分類"
+        },
+        {
+          "text": "てあし",
+          "kanji": "手足",
+          "type": "未分類"
+        },
+        {
+          "text": "つち",
+          "kanji": "土",
+          "type": "未分類"
+        },
+        {
+          "text": "みず",
+          "kanji": "水",
+          "type": "未分類"
+        },
+        {
+          "text": "しろ",
+          "kanji": "白",
+          "type": "未分類"
+        }
+      ],
+      "spanCount": 6,
+      "compound": true,
+      "length": 38,
+      "sentenceCount": 2,
+      "theme": "生活・自然",
+      "scene": "生活・自然",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": [
+        "手足"
+      ]
+    }
+  },
+  {
+    "id": "H-798",
+    "source": "あおむしが くさの うえを すすむ。ちいさな くちで はを たべる ようすを みて、ノートに かく。",
+    "targets": [
+      [
+        0,
+        4,
+        "青虫"
+      ],
+      [
+        6,
+        8,
+        "草"
+      ],
+      [
+        10,
+        12,
+        "上"
+      ],
+      [
+        18,
+        20,
+        "小"
+      ],
+      [
+        23,
+        25,
+        "口"
+      ],
+      [
+        39,
+        40,
+        "見"
+      ]
+    ],
+    "okurigana": [
+      39
+    ],
+    "attributes": {
+      "kanji": [
+        "青",
+        "虫",
+        "草",
+        "上",
+        "小",
+        "口",
+        "見"
+      ],
+      "readings": [
+        {
+          "text": "あおむし",
+          "kanji": "青虫",
+          "type": "未分類"
+        },
+        {
+          "text": "くさ",
+          "kanji": "草",
+          "type": "未分類"
+        },
+        {
+          "text": "うえ",
+          "kanji": "上",
+          "type": "未分類"
+        },
+        {
+          "text": "ちい",
+          "kanji": "小",
+          "type": "未分類"
+        },
+        {
+          "text": "くち",
+          "kanji": "口",
+          "type": "未分類"
+        },
+        {
+          "text": "み",
+          "kanji": "見",
+          "type": "未分類"
+        }
+      ],
+      "spanCount": 6,
+      "compound": true,
+      "length": 38,
+      "sentenceCount": 2,
+      "theme": "生活・自然",
+      "scene": "生活・自然",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": [
+        "青虫"
+      ]
+    }
+  },
+  {
+    "id": "H-799",
+    "source": "すいしゃが ゆっくり まわる。かわの みずの ちからで おおきな くるまが うごく ようすを みる。",
+    "targets": [
+      [
+        0,
+        4,
+        "水車"
+      ],
+      [
+        15,
+        17,
+        "川"
+      ],
+      [
+        19,
+        21,
+        "水"
+      ],
+      [
+        23,
+        26,
+        "力"
+      ],
+      [
+        28,
+        30,
+        "大"
+      ],
+      [
+        33,
+        36,
+        "車"
+      ],
+      [
+        47,
+        48,
+        "見"
+      ]
+    ],
+    "okurigana": [
+      28,
+      47
+    ],
+    "attributes": {
+      "kanji": [
+        "水",
+        "車",
+        "川",
+        "力",
+        "大",
+        "見"
+      ],
+      "readings": [
+        {
+          "text": "すいしゃ",
+          "kanji": "水車",
+          "type": "未分類"
+        },
+        {
+          "text": "かわ",
+          "kanji": "川",
+          "type": "未分類"
+        },
+        {
+          "text": "みず",
+          "kanji": "水",
+          "type": "未分類"
+        },
+        {
+          "text": "ちから",
+          "kanji": "力",
+          "type": "未分類"
+        },
+        {
+          "text": "おお",
+          "kanji": "大",
+          "type": "未分類"
+        },
+        {
+          "text": "くるま",
+          "kanji": "車",
+          "type": "未分類"
+        },
+        {
+          "text": "み",
+          "kanji": "見",
+          "type": "未分類"
+        }
+      ],
+      "spanCount": 7,
+      "compound": true,
+      "length": 39,
+      "sentenceCount": 2,
+      "theme": "生活・自然",
+      "scene": "生活・自然",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": [
+        "水車"
+      ]
+    }
+  },
+  {
+    "id": "H-800",
+    "source": "おとなと こどもが ふたりで まちの おまつりへ いく。ひとでが おおいので、てを つないで あるく。",
+    "targets": [
+      [
+        0,
+        3,
+        "大人"
+      ],
+      [
+        5,
+        6,
+        "子"
+      ],
+      [
+        10,
+        13,
+        "二人"
+      ],
+      [
+        15,
+        17,
+        "町"
+      ],
+      [
+        28,
+        31,
+        "人出"
+      ],
+      [
+        39,
+        40,
+        "手"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "大",
+        "人",
+        "子",
+        "二",
+        "町",
+        "出",
+        "手"
+      ],
+      "readings": [
+        {
+          "text": "おとな",
+          "kanji": "大人",
+          "type": "未分類"
+        },
+        {
+          "text": "こ",
+          "kanji": "子",
+          "type": "未分類"
+        },
+        {
+          "text": "ふたり",
+          "kanji": "二人",
+          "type": "未分類"
+        },
+        {
+          "text": "まち",
+          "kanji": "町",
+          "type": "未分類"
+        },
+        {
+          "text": "ひとで",
+          "kanji": "人出",
+          "type": "未分類"
+        },
+        {
+          "text": "て",
+          "kanji": "手",
+          "type": "未分類"
+        }
+      ],
+      "spanCount": 6,
+      "compound": true,
+      "length": 40,
+      "sentenceCount": 2,
+      "theme": "生活・自然",
+      "scene": "生活・自然",
+      "combinable": false,
+      "reviewStatus": "provisional",
+      "classificationStatus": "manual_draft",
+      "contextDifficulty": 0,
+      "lexicalCompounds": [
+        "大人",
+        "二人",
+        "人出"
+      ]
+    }
   }
 ]
