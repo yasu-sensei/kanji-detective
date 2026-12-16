@@ -13515,5 +13515,1713 @@
       "combinable": false,
       "reviewStatus": "provisional"
     }
+  },
+  {
+    "id": "H-401",
+    "source": "もうすぐ にねんせいに なる。",
+    "targets": [
+      [
+        5,
+        10,
+        "二年生"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "二",
+        "年",
+        "生"
+      ],
+      "readings": [
+        {
+          "text": "にねんせい",
+          "kanji": "二年生",
+          "type": null
+        }
+      ],
+      "spanCount": 1,
+      "compound": true,
+      "length": 12,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "provisional"
+    }
+  },
+  {
+    "id": "H-402",
+    "source": "ノートに みじかい ぶんを かく。",
+    "targets": [
+      [
+        10,
+        12,
+        "文"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "文"
+      ],
+      "readings": [
+        {
+          "text": "ぶん",
+          "kanji": "文",
+          "type": null
+        }
+      ],
+      "spanCount": 1,
+      "compound": false,
+      "length": 13,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "provisional"
+    }
+  },
+  {
+    "id": "H-403",
+    "source": "カードの もじを なぞる。",
+    "targets": [
+      [
+        5,
+        7,
+        "文字"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "文",
+        "字"
+      ],
+      "readings": [
+        {
+          "text": "もじ",
+          "kanji": "文字",
+          "type": null
+        }
+      ],
+      "spanCount": 1,
+      "compound": true,
+      "length": 10,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "provisional"
+    }
+  },
+  {
+    "id": "H-404",
+    "source": "ふたつの ぶんを つなげる。",
+    "targets": [
+      [
+        0,
+        2,
+        "二"
+      ],
+      [
+        5,
+        7,
+        "文"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "二",
+        "文"
+      ],
+      "readings": [
+        {
+          "text": "ふた",
+          "kanji": "二",
+          "type": null
+        },
+        {
+          "text": "ぶん",
+          "kanji": "文",
+          "type": null
+        }
+      ],
+      "spanCount": 2,
+      "compound": false,
+      "length": 11,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "provisional"
+    }
+  },
+  {
+    "id": "H-405",
+    "source": "こうえんに たいぼくが ある。",
+    "targets": [
+      [
+        6,
+        10,
+        "大木"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "大",
+        "木"
+      ],
+      "readings": [
+        {
+          "text": "たいぼく",
+          "kanji": "大木",
+          "type": null
+        }
+      ],
+      "spanCount": 1,
+      "compound": true,
+      "length": 12,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "provisional"
+    }
+  },
+  {
+    "id": "H-406",
+    "source": "カードに じぶんの なを かく。",
+    "targets": [
+      [
+        10,
+        11,
+        "名"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "名"
+      ],
+      "readings": [
+        {
+          "text": "な",
+          "kanji": "名",
+          "type": null
+        }
+      ],
+      "spanCount": 1,
+      "compound": false,
+      "length": 12,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "provisional"
+    }
+  },
+  {
+    "id": "H-407",
+    "source": "この はなの なを おしえて。",
+    "targets": [
+      [
+        3,
+        5,
+        "花"
+      ],
+      [
+        7,
+        8,
+        "名"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "花",
+        "名"
+      ],
+      "readings": [
+        {
+          "text": "はな",
+          "kanji": "花",
+          "type": null
+        },
+        {
+          "text": "な",
+          "kanji": "名",
+          "type": null
+        }
+      ],
+      "spanCount": 2,
+      "compound": false,
+      "length": 11,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "provisional"
+    }
+  },
+  {
+    "id": "H-408",
+    "source": "バスていに たつ。",
+    "targets": [
+      [
+        6,
+        7,
+        "立"
+      ]
+    ],
+    "okurigana": [
+      6
+    ],
+    "attributes": {
+      "kanji": [
+        "立"
+      ],
+      "readings": [
+        {
+          "text": "た",
+          "kanji": "立",
+          "type": null
+        }
+      ],
+      "spanCount": 1,
+      "compound": false,
+      "length": 7,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "provisional"
+    }
+  },
+  {
+    "id": "H-409",
+    "source": "ロボットが ちからを だす。",
+    "targets": [
+      [
+        6,
+        9,
+        "力"
+      ],
+      [
+        11,
+        12,
+        "出"
+      ]
+    ],
+    "okurigana": [
+      11
+    ],
+    "attributes": {
+      "kanji": [
+        "力",
+        "出"
+      ],
+      "readings": [
+        {
+          "text": "ちから",
+          "kanji": "力",
+          "type": null
+        },
+        {
+          "text": "だ",
+          "kanji": "出",
+          "type": null
+        }
+      ],
+      "spanCount": 2,
+      "compound": false,
+      "length": 11,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "provisional"
+    }
+  },
+  {
+    "id": "H-410",
+    "source": "はやしに キノコが はえる。",
+    "targets": [
+      [
+        0,
+        3,
+        "林"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "林"
+      ],
+      "readings": [
+        {
+          "text": "はやし",
+          "kanji": "林",
+          "type": null
+        }
+      ],
+      "spanCount": 1,
+      "compound": false,
+      "length": 11,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "provisional"
+    }
+  },
+  {
+    "id": "H-411",
+    "source": "はやしの そばを バスが とおる。",
+    "targets": [
+      [
+        0,
+        3,
+        "林"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "林"
+      ],
+      "readings": [
+        {
+          "text": "はやし",
+          "kanji": "林",
+          "type": null
+        }
+      ],
+      "spanCount": 1,
+      "compound": false,
+      "length": 13,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "provisional"
+    }
+  },
+  {
+    "id": "H-412",
+    "source": "リレーに だんしが さんかする。",
+    "targets": [
+      [
+        5,
+        8,
+        "男子"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "男",
+        "子"
+      ],
+      "readings": [
+        {
+          "text": "だんし",
+          "kanji": "男子",
+          "type": null
+        }
+      ],
+      "spanCount": 1,
+      "compound": true,
+      "length": 13,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "provisional"
+    }
+  },
+  {
+    "id": "H-413",
+    "source": "じょしが ダンスを おどる。",
+    "targets": [
+      [
+        0,
+        3,
+        "女子"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "女",
+        "子"
+      ],
+      "readings": [
+        {
+          "text": "じょし",
+          "kanji": "女子",
+          "type": null
+        }
+      ],
+      "spanCount": 1,
+      "compound": true,
+      "length": 11,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "provisional"
+    }
+  },
+  {
+    "id": "H-414",
+    "source": "とおくに かざんが ある。",
+    "targets": [
+      [
+        5,
+        8,
+        "火山"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "火",
+        "山"
+      ],
+      "readings": [
+        {
+          "text": "かざん",
+          "kanji": "火山",
+          "type": null
+        }
+      ],
+      "spanCount": 1,
+      "compound": true,
+      "length": 10,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "provisional"
+    }
+  },
+  {
+    "id": "H-415",
+    "source": "なつの よるに はなびを みる。",
+    "targets": [
+      [
+        8,
+        11,
+        "花火"
+      ],
+      [
+        13,
+        14,
+        "見"
+      ]
+    ],
+    "okurigana": [
+      13
+    ],
+    "attributes": {
+      "kanji": [
+        "花",
+        "火",
+        "見"
+      ],
+      "readings": [
+        {
+          "text": "はなび",
+          "kanji": "花火",
+          "type": null
+        },
+        {
+          "text": "み",
+          "kanji": "見",
+          "type": null
+        }
+      ],
+      "spanCount": 2,
+      "compound": true,
+      "length": 12,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "provisional"
+    }
+  },
+  {
+    "id": "H-416",
+    "source": "すいちゅうで さかなが およぐ。",
+    "targets": [
+      [
+        0,
+        5,
+        "水中"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "水",
+        "中"
+      ],
+      "readings": [
+        {
+          "text": "すいちゅう",
+          "kanji": "水中",
+          "type": null
+        }
+      ],
+      "spanCount": 1,
+      "compound": true,
+      "length": 13,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "provisional"
+    }
+  },
+  {
+    "id": "H-417",
+    "source": "すいでんに いねが そだつ。",
+    "targets": [
+      [
+        0,
+        4,
+        "水田"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "水",
+        "田"
+      ],
+      "readings": [
+        {
+          "text": "すいでん",
+          "kanji": "水田",
+          "type": null
+        }
+      ],
+      "spanCount": 1,
+      "compound": true,
+      "length": 11,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "provisional"
+    }
+  },
+  {
+    "id": "H-418",
+    "source": "トンネルの でぐちが みえる。",
+    "targets": [
+      [
+        6,
+        9,
+        "出口"
+      ],
+      [
+        11,
+        12,
+        "見"
+      ]
+    ],
+    "okurigana": [
+      11
+    ],
+    "attributes": {
+      "kanji": [
+        "出",
+        "口",
+        "見"
+      ],
+      "readings": [
+        {
+          "text": "でぐち",
+          "kanji": "出口",
+          "type": null
+        },
+        {
+          "text": "み",
+          "kanji": "見",
+          "type": null
+        }
+      ],
+      "spanCount": 2,
+      "compound": true,
+      "length": 12,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "provisional"
+    }
+  },
+  {
+    "id": "H-419",
+    "source": "プールの いりぐちで まつ。",
+    "targets": [
+      [
+        5,
+        9,
+        "入口"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "入",
+        "口"
+      ],
+      "readings": [
+        {
+          "text": "いりぐち",
+          "kanji": "入口",
+          "type": null
+        }
+      ],
+      "spanCount": 1,
+      "compound": true,
+      "length": 11,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "provisional"
+    }
+  },
+  {
+    "id": "H-420",
+    "source": "がっこうの そばで ともだちを まつ。",
+    "targets": [
+      [
+        0,
+        4,
+        "学校"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "学",
+        "校"
+      ],
+      "readings": [
+        {
+          "text": "がっこう",
+          "kanji": "学校",
+          "type": null
+        }
+      ],
+      "spanCount": 1,
+      "compound": true,
+      "length": 15,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "provisional"
+    }
+  },
+  {
+    "id": "H-421",
+    "source": "きんぎょではなく めだかを かう。",
+    "targets": [
+      [
+        0,
+        2,
+        "金"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "金"
+      ],
+      "readings": [
+        {
+          "text": "きん",
+          "kanji": "金",
+          "type": null
+        }
+      ],
+      "spanCount": 1,
+      "compound": false,
+      "length": 14,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "provisional"
+    }
+  },
+  {
+    "id": "H-422",
+    "source": "きゅうじつは ゆっくり すごす。",
+    "targets": [
+      [
+        0,
+        5,
+        "休日"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "休",
+        "日"
+      ],
+      "readings": [
+        {
+          "text": "きゅうじつ",
+          "kanji": "休日",
+          "type": null
+        }
+      ],
+      "spanCount": 1,
+      "compound": true,
+      "length": 13,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "provisional"
+    }
+  },
+  {
+    "id": "H-423",
+    "source": "おうじが おしろに かえる。",
+    "targets": [
+      [
+        0,
+        3,
+        "王子"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "王",
+        "子"
+      ],
+      "readings": [
+        {
+          "text": "おうじ",
+          "kanji": "王子",
+          "type": null
+        }
+      ],
+      "spanCount": 1,
+      "compound": true,
+      "length": 11,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "provisional"
+    }
+  },
+  {
+    "id": "H-424",
+    "source": "てんくうに くもが うかぶ。",
+    "targets": [
+      [
+        0,
+        4,
+        "天空"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "天",
+        "空"
+      ],
+      "readings": [
+        {
+          "text": "てんくう",
+          "kanji": "天空",
+          "type": null
+        }
+      ],
+      "spanCount": 1,
+      "compound": true,
+      "length": 11,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "provisional"
+    }
+  },
+  {
+    "id": "H-425",
+    "source": "さんりんを あるく。",
+    "targets": [
+      [
+        0,
+        4,
+        "山林"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "山",
+        "林"
+      ],
+      "readings": [
+        {
+          "text": "さんりん",
+          "kanji": "山林",
+          "type": null
+        }
+      ],
+      "spanCount": 1,
+      "compound": true,
+      "length": 8,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "provisional"
+    }
+  },
+  {
+    "id": "H-426",
+    "source": "いちねんせいが うたを うたう。",
+    "targets": [
+      [
+        0,
+        6,
+        "一年生"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "一",
+        "年",
+        "生"
+      ],
+      "readings": [
+        {
+          "text": "いちねんせい",
+          "kanji": "一年生",
+          "type": null
+        }
+      ],
+      "spanCount": 1,
+      "compound": true,
+      "length": 13,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "provisional"
+    }
+  },
+  {
+    "id": "H-427",
+    "source": "ろうかから あしおとが きこえる。",
+    "targets": [
+      [
+        6,
+        10,
+        "足音"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "足",
+        "音"
+      ],
+      "readings": [
+        {
+          "text": "あしおと",
+          "kanji": "足音",
+          "type": null
+        }
+      ],
+      "spanCount": 1,
+      "compound": true,
+      "length": 14,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "provisional"
+    }
+  },
+  {
+    "id": "H-428",
+    "source": "まどから あおぞらが みえる。",
+    "targets": [
+      [
+        5,
+        9,
+        "青空"
+      ],
+      [
+        11,
+        12,
+        "見"
+      ]
+    ],
+    "okurigana": [
+      11
+    ],
+    "attributes": {
+      "kanji": [
+        "青",
+        "空",
+        "見"
+      ],
+      "readings": [
+        {
+          "text": "あおぞら",
+          "kanji": "青空",
+          "type": null
+        },
+        {
+          "text": "み",
+          "kanji": "見",
+          "type": null
+        }
+      ],
+      "spanCount": 2,
+      "compound": true,
+      "length": 12,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "provisional"
+    }
+  },
+  {
+    "id": "H-429",
+    "source": "おさらに しらたまが ある。",
+    "targets": [
+      [
+        5,
+        9,
+        "白玉"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "白",
+        "玉"
+      ],
+      "readings": [
+        {
+          "text": "しらたま",
+          "kanji": "白玉",
+          "type": null
+        }
+      ],
+      "spanCount": 1,
+      "compound": true,
+      "length": 11,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "provisional"
+    }
+  },
+  {
+    "id": "H-430",
+    "source": "ねこの めだまが ひかる。",
+    "targets": [
+      [
+        4,
+        7,
+        "目玉"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "目",
+        "玉"
+      ],
+      "readings": [
+        {
+          "text": "めだま",
+          "kanji": "目玉",
+          "type": null
+        }
+      ],
+      "spanCount": 1,
+      "compound": true,
+      "length": 10,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "provisional"
+    }
+  },
+  {
+    "id": "H-431",
+    "source": "かわの みずが つめたい。",
+    "targets": [
+      [
+        0,
+        2,
+        "川"
+      ],
+      [
+        4,
+        6,
+        "水"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "川",
+        "水"
+      ],
+      "readings": [
+        {
+          "text": "かわ",
+          "kanji": "川",
+          "type": null
+        },
+        {
+          "text": "みず",
+          "kanji": "水",
+          "type": null
+        }
+      ],
+      "spanCount": 2,
+      "compound": false,
+      "length": 10,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "provisional"
+    }
+  },
+  {
+    "id": "H-432",
+    "source": "たけやぶで すずめが なく。",
+    "targets": [
+      [
+        0,
+        2,
+        "竹"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "竹"
+      ],
+      "readings": [
+        {
+          "text": "たけ",
+          "kanji": "竹",
+          "type": null
+        }
+      ],
+      "spanCount": 1,
+      "compound": false,
+      "length": 11,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "provisional"
+    }
+  },
+  {
+    "id": "H-433",
+    "source": "いしころを ひろう。",
+    "targets": [
+      [
+        0,
+        2,
+        "石"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "石"
+      ],
+      "readings": [
+        {
+          "text": "いし",
+          "kanji": "石",
+          "type": null
+        }
+      ],
+      "spanCount": 1,
+      "compound": false,
+      "length": 8,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "provisional"
+    }
+  },
+  {
+    "id": "H-434",
+    "source": "けいとを まるめる。",
+    "targets": [
+      [
+        1,
+        3,
+        "糸"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "糸"
+      ],
+      "readings": [
+        {
+          "text": "いと",
+          "kanji": "糸",
+          "type": null
+        }
+      ],
+      "spanCount": 1,
+      "compound": false,
+      "length": 8,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "provisional"
+    }
+  },
+  {
+    "id": "H-435",
+    "source": "はやおきして さんぽする。",
+    "targets": [
+      [
+        0,
+        2,
+        "早"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "早"
+      ],
+      "readings": [
+        {
+          "text": "はや",
+          "kanji": "早",
+          "type": null
+        }
+      ],
+      "spanCount": 1,
+      "compound": false,
+      "length": 11,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "provisional"
+    }
+  },
+  {
+    "id": "H-436",
+    "source": "ひだりあしで ボールを ける。",
+    "targets": [
+      [
+        0,
+        5,
+        "左足"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "左",
+        "足"
+      ],
+      "readings": [
+        {
+          "text": "ひだりあし",
+          "kanji": "左足",
+          "type": null
+        }
+      ],
+      "spanCount": 1,
+      "compound": true,
+      "length": 12,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "provisional"
+    }
+  },
+  {
+    "id": "H-437",
+    "source": "みぎみみを さわる。",
+    "targets": [
+      [
+        0,
+        4,
+        "右耳"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "右",
+        "耳"
+      ],
+      "readings": [
+        {
+          "text": "みぎみみ",
+          "kanji": "右耳",
+          "type": null
+        }
+      ],
+      "spanCount": 1,
+      "compound": true,
+      "length": 8,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "provisional"
+    }
+  },
+  {
+    "id": "H-438",
+    "source": "きの したで すずむ。",
+    "targets": [
+      [
+        0,
+        1,
+        "木"
+      ],
+      [
+        3,
+        5,
+        "下"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "木",
+        "下"
+      ],
+      "readings": [
+        {
+          "text": "き",
+          "kanji": "木",
+          "type": null
+        },
+        {
+          "text": "した",
+          "kanji": "下",
+          "type": null
+        }
+      ],
+      "spanCount": 2,
+      "compound": false,
+      "length": 8,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "provisional"
+    }
+  },
+  {
+    "id": "H-439",
+    "source": "くさばなを つむ。",
+    "targets": [
+      [
+        0,
+        4,
+        "草花"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "草",
+        "花"
+      ],
+      "readings": [
+        {
+          "text": "くさばな",
+          "kanji": "草花",
+          "type": null
+        }
+      ],
+      "spanCount": 1,
+      "compound": true,
+      "length": 7,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "provisional"
+    }
+  },
+  {
+    "id": "H-440",
+    "source": "こいぬが しっぽを ふる。",
+    "targets": [
+      [
+        0,
+        3,
+        "子犬"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "子",
+        "犬"
+      ],
+      "readings": [
+        {
+          "text": "こいぬ",
+          "kanji": "子犬",
+          "type": null
+        }
+      ],
+      "spanCount": 1,
+      "compound": true,
+      "length": 10,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "provisional"
+    }
+  },
+  {
+    "id": "H-441",
+    "source": "こいしを ならべる。",
+    "targets": [
+      [
+        0,
+        3,
+        "小石"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "小",
+        "石"
+      ],
+      "readings": [
+        {
+          "text": "こいし",
+          "kanji": "小石",
+          "type": null
+        }
+      ],
+      "spanCount": 1,
+      "compound": true,
+      "length": 8,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "provisional"
+    }
+  },
+  {
+    "id": "H-442",
+    "source": "ちからもちが はこを はこぶ。",
+    "targets": [
+      [
+        0,
+        3,
+        "力"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "力"
+      ],
+      "readings": [
+        {
+          "text": "ちから",
+          "kanji": "力",
+          "type": null
+        }
+      ],
+      "spanCount": 1,
+      "compound": false,
+      "length": 12,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "provisional"
+    }
+  },
+  {
+    "id": "H-443",
+    "source": "そらを みあげる。",
+    "targets": [
+      [
+        0,
+        2,
+        "空"
+      ],
+      [
+        4,
+        6,
+        "見上"
+      ]
+    ],
+    "okurigana": [
+      4
+    ],
+    "attributes": {
+      "kanji": [
+        "空",
+        "見",
+        "上"
+      ],
+      "readings": [
+        {
+          "text": "そら",
+          "kanji": "空",
+          "type": null
+        },
+        {
+          "text": "みあ",
+          "kanji": "見上",
+          "type": null
+        }
+      ],
+      "spanCount": 2,
+      "compound": true,
+      "length": 7,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "provisional"
+    }
+  },
+  {
+    "id": "H-444",
+    "source": "ドアを あけて へやに はいる。",
+    "targets": [
+      [
+        12,
+        14,
+        "入"
+      ]
+    ],
+    "okurigana": [
+      12
+    ],
+    "attributes": {
+      "kanji": [
+        "入"
+      ],
+      "readings": [
+        {
+          "text": "はい",
+          "kanji": "入",
+          "type": null
+        }
+      ],
+      "spanCount": 1,
+      "compound": false,
+      "length": 12,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "provisional"
+    }
+  },
+  {
+    "id": "H-445",
+    "source": "かばんから ノートを だした。",
+    "targets": [
+      [
+        11,
+        12,
+        "出"
+      ]
+    ],
+    "okurigana": [
+      11
+    ],
+    "attributes": {
+      "kanji": [
+        "出"
+      ],
+      "readings": [
+        {
+          "text": "だ",
+          "kanji": "出",
+          "type": null
+        }
+      ],
+      "spanCount": 1,
+      "compound": false,
+      "length": 12,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "provisional"
+    }
+  },
+  {
+    "id": "H-446",
+    "source": "ねこが うしろあしで たつ。",
+    "targets": [
+      [
+        7,
+        9,
+        "足"
+      ],
+      [
+        11,
+        12,
+        "立"
+      ]
+    ],
+    "okurigana": [
+      11
+    ],
+    "attributes": {
+      "kanji": [
+        "足",
+        "立"
+      ],
+      "readings": [
+        {
+          "text": "あし",
+          "kanji": "足",
+          "type": null
+        },
+        {
+          "text": "た",
+          "kanji": "立",
+          "type": null
+        }
+      ],
+      "spanCount": 2,
+      "compound": false,
+      "length": 11,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "provisional"
+    }
+  },
+  {
+    "id": "H-447",
+    "source": "ひを けしてから ねる。",
+    "targets": [
+      [
+        0,
+        1,
+        "火"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "火"
+      ],
+      "readings": [
+        {
+          "text": "ひ",
+          "kanji": "火",
+          "type": null
+        }
+      ],
+      "spanCount": 1,
+      "compound": false,
+      "length": 9,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "provisional"
+    }
+  },
+  {
+    "id": "H-448",
+    "source": "かぜで きが ゆれる。",
+    "targets": [
+      [
+        4,
+        5,
+        "木"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "木"
+      ],
+      "readings": [
+        {
+          "text": "き",
+          "kanji": "木",
+          "type": null
+        }
+      ],
+      "spanCount": 1,
+      "compound": false,
+      "length": 8,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "provisional"
+    }
+  },
+  {
+    "id": "H-449",
+    "source": "おさらを じっこ かさねる。",
+    "targets": [
+      [
+        5,
+        7,
+        "十"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "十"
+      ],
+      "readings": [
+        {
+          "text": "じっ",
+          "kanji": "十",
+          "type": null
+        }
+      ],
+      "spanCount": 1,
+      "compound": false,
+      "length": 11,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "provisional"
+    }
+  },
+  {
+    "id": "H-450",
+    "source": "あしたは じゅうがつ です。",
+    "targets": [
+      [
+        5,
+        10,
+        "十月"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "十",
+        "月"
+      ],
+      "readings": [
+        {
+          "text": "じゅうがつ",
+          "kanji": "十月",
+          "type": null
+        }
+      ],
+      "spanCount": 1,
+      "compound": true,
+      "length": 11,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "provisional"
+    }
   }
 ]
