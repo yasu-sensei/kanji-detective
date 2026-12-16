@@ -1,0 +1,1218 @@
+{
+  "version": "0.15",
+  "status": "draft",
+  "notes": "Six distinct material encounters per kanji is a provisional target, not six standalone questions. Reading metadata requires editorial review. Multi-target materials may satisfy several deficits.",
+  "rows": [
+    {
+      "kanji": "一",
+      "usable": 2,
+      "minimumAdditional": 1,
+      "targetAdditional": 4,
+      "existingReadings": [
+        "ひと"
+      ],
+      "existingIds": [
+        "L01-001",
+        "L02-001"
+      ],
+      "flaggedIds": [],
+      "readingReview": "pending"
+    },
+    {
+      "kanji": "右",
+      "usable": 2,
+      "minimumAdditional": 1,
+      "targetAdditional": 4,
+      "existingReadings": [
+        "みぎ"
+      ],
+      "existingIds": [
+        "L01-002",
+        "L02-002"
+      ],
+      "flaggedIds": [],
+      "readingReview": "pending"
+    },
+    {
+      "kanji": "雨",
+      "usable": 3,
+      "minimumAdditional": 0,
+      "targetAdditional": 3,
+      "existingReadings": [
+        "あめ"
+      ],
+      "existingIds": [
+        "L01-003",
+        "L01-086",
+        "L02-003"
+      ],
+      "flaggedIds": [],
+      "readingReview": "pending"
+    },
+    {
+      "kanji": "円",
+      "usable": 2,
+      "minimumAdditional": 1,
+      "targetAdditional": 4,
+      "existingReadings": [
+        "えん"
+      ],
+      "existingIds": [
+        "L01-004",
+        "L02-004"
+      ],
+      "flaggedIds": [],
+      "readingReview": "pending"
+    },
+    {
+      "kanji": "王",
+      "usable": 2,
+      "minimumAdditional": 1,
+      "targetAdditional": 4,
+      "existingReadings": [
+        "おう"
+      ],
+      "existingIds": [
+        "L01-005",
+        "L02-005"
+      ],
+      "flaggedIds": [],
+      "readingReview": "pending"
+    },
+    {
+      "kanji": "音",
+      "usable": 3,
+      "minimumAdditional": 0,
+      "targetAdditional": 3,
+      "existingReadings": [
+        "おと"
+      ],
+      "existingIds": [
+        "L01-006",
+        "L01-099",
+        "L02-006"
+      ],
+      "flaggedIds": [],
+      "readingReview": "pending"
+    },
+    {
+      "kanji": "下",
+      "usable": 2,
+      "minimumAdditional": 1,
+      "targetAdditional": 4,
+      "existingReadings": [
+        "した"
+      ],
+      "existingIds": [
+        "L01-007",
+        "L02-007"
+      ],
+      "flaggedIds": [],
+      "readingReview": "pending"
+    },
+    {
+      "kanji": "火",
+      "usable": 2,
+      "minimumAdditional": 1,
+      "targetAdditional": 4,
+      "existingReadings": [
+        "ひ"
+      ],
+      "existingIds": [
+        "L01-008",
+        "L02-008"
+      ],
+      "flaggedIds": [],
+      "readingReview": "pending"
+    },
+    {
+      "kanji": "花",
+      "usable": 3,
+      "minimumAdditional": 0,
+      "targetAdditional": 3,
+      "existingReadings": [
+        "はな"
+      ],
+      "existingIds": [
+        "L01-009",
+        "L01-082",
+        "L02-009"
+      ],
+      "flaggedIds": [],
+      "readingReview": "pending"
+    },
+    {
+      "kanji": "貝",
+      "usable": 3,
+      "minimumAdditional": 0,
+      "targetAdditional": 3,
+      "existingReadings": [
+        "かい"
+      ],
+      "existingIds": [
+        "L01-010",
+        "L01-098",
+        "L02-010"
+      ],
+      "flaggedIds": [],
+      "readingReview": "pending"
+    },
+    {
+      "kanji": "学",
+      "usable": 2,
+      "minimumAdditional": 1,
+      "targetAdditional": 4,
+      "existingReadings": [
+        "がっこう"
+      ],
+      "existingIds": [
+        "L01-011",
+        "L02-011"
+      ],
+      "flaggedIds": [],
+      "readingReview": "pending"
+    },
+    {
+      "kanji": "校",
+      "usable": 2,
+      "minimumAdditional": 1,
+      "targetAdditional": 4,
+      "existingReadings": [
+        "がっこう"
+      ],
+      "existingIds": [
+        "L01-011",
+        "L02-011"
+      ],
+      "flaggedIds": [],
+      "readingReview": "pending"
+    },
+    {
+      "kanji": "気",
+      "usable": 3,
+      "minimumAdditional": 0,
+      "targetAdditional": 3,
+      "existingReadings": [
+        "き"
+      ],
+      "existingIds": [
+        "L01-012",
+        "L01-080",
+        "L02-012"
+      ],
+      "flaggedIds": [],
+      "readingReview": "pending"
+    },
+    {
+      "kanji": "九",
+      "usable": 2,
+      "minimumAdditional": 1,
+      "targetAdditional": 4,
+      "existingReadings": [
+        "ここの"
+      ],
+      "existingIds": [
+        "L01-013",
+        "L02-013"
+      ],
+      "flaggedIds": [],
+      "readingReview": "pending"
+    },
+    {
+      "kanji": "休",
+      "usable": 2,
+      "minimumAdditional": 1,
+      "targetAdditional": 4,
+      "existingReadings": [
+        "やす"
+      ],
+      "existingIds": [
+        "L01-014",
+        "L02-014"
+      ],
+      "flaggedIds": [],
+      "readingReview": "pending"
+    },
+    {
+      "kanji": "玉",
+      "usable": 3,
+      "minimumAdditional": 0,
+      "targetAdditional": 3,
+      "existingReadings": [
+        "たま"
+      ],
+      "existingIds": [
+        "L01-015",
+        "L01-095",
+        "L02-015"
+      ],
+      "flaggedIds": [],
+      "readingReview": "pending"
+    },
+    {
+      "kanji": "金",
+      "usable": 2,
+      "minimumAdditional": 1,
+      "targetAdditional": 4,
+      "existingReadings": [
+        "きん"
+      ],
+      "existingIds": [
+        "L01-016",
+        "L02-016"
+      ],
+      "flaggedIds": [],
+      "readingReview": "pending"
+    },
+    {
+      "kanji": "空",
+      "usable": 3,
+      "minimumAdditional": 0,
+      "targetAdditional": 3,
+      "existingReadings": [
+        "そら"
+      ],
+      "existingIds": [
+        "L01-017",
+        "L01-085",
+        "L02-017"
+      ],
+      "flaggedIds": [],
+      "readingReview": "pending"
+    },
+    {
+      "kanji": "月",
+      "usable": 2,
+      "minimumAdditional": 1,
+      "targetAdditional": 4,
+      "existingReadings": [
+        "つき"
+      ],
+      "existingIds": [
+        "L01-018",
+        "L02-018"
+      ],
+      "flaggedIds": [],
+      "readingReview": "pending"
+    },
+    {
+      "kanji": "犬",
+      "usable": 3,
+      "minimumAdditional": 0,
+      "targetAdditional": 3,
+      "existingReadings": [
+        "いぬ"
+      ],
+      "existingIds": [
+        "L01-019",
+        "L01-081",
+        "L02-019"
+      ],
+      "flaggedIds": [],
+      "readingReview": "pending"
+    },
+    {
+      "kanji": "見",
+      "usable": 2,
+      "minimumAdditional": 1,
+      "targetAdditional": 4,
+      "existingReadings": [
+        "み"
+      ],
+      "existingIds": [
+        "L01-020",
+        "L02-020"
+      ],
+      "flaggedIds": [],
+      "readingReview": "pending"
+    },
+    {
+      "kanji": "五",
+      "usable": 2,
+      "minimumAdditional": 1,
+      "targetAdditional": 4,
+      "existingReadings": [
+        "いつ"
+      ],
+      "existingIds": [
+        "L01-021",
+        "L02-021"
+      ],
+      "flaggedIds": [],
+      "readingReview": "pending"
+    },
+    {
+      "kanji": "口",
+      "usable": 3,
+      "minimumAdditional": 0,
+      "targetAdditional": 3,
+      "existingReadings": [
+        "くち"
+      ],
+      "existingIds": [
+        "L01-022",
+        "L01-089",
+        "L02-022"
+      ],
+      "flaggedIds": [],
+      "readingReview": "pending"
+    },
+    {
+      "kanji": "左",
+      "usable": 2,
+      "minimumAdditional": 1,
+      "targetAdditional": 4,
+      "existingReadings": [
+        "ひだり"
+      ],
+      "existingIds": [
+        "L01-023",
+        "L02-023"
+      ],
+      "flaggedIds": [],
+      "readingReview": "pending"
+    },
+    {
+      "kanji": "三",
+      "usable": 2,
+      "minimumAdditional": 1,
+      "targetAdditional": 4,
+      "existingReadings": [
+        "みっ"
+      ],
+      "existingIds": [
+        "L01-024",
+        "L02-024"
+      ],
+      "flaggedIds": [],
+      "readingReview": "pending"
+    },
+    {
+      "kanji": "山",
+      "usable": 2,
+      "minimumAdditional": 1,
+      "targetAdditional": 4,
+      "existingReadings": [
+        "やま"
+      ],
+      "existingIds": [
+        "L01-025",
+        "L02-025"
+      ],
+      "flaggedIds": [],
+      "readingReview": "pending"
+    },
+    {
+      "kanji": "子",
+      "usable": 2,
+      "minimumAdditional": 1,
+      "targetAdditional": 4,
+      "existingReadings": [
+        "こ"
+      ],
+      "existingIds": [
+        "L01-026",
+        "L02-026"
+      ],
+      "flaggedIds": [],
+      "readingReview": "pending"
+    },
+    {
+      "kanji": "四",
+      "usable": 2,
+      "minimumAdditional": 1,
+      "targetAdditional": 4,
+      "existingReadings": [
+        "よっ"
+      ],
+      "existingIds": [
+        "L01-027",
+        "L02-027"
+      ],
+      "flaggedIds": [],
+      "readingReview": "pending"
+    },
+    {
+      "kanji": "糸",
+      "usable": 3,
+      "minimumAdditional": 0,
+      "targetAdditional": 3,
+      "existingReadings": [
+        "いと"
+      ],
+      "existingIds": [
+        "L01-028",
+        "L01-094",
+        "L02-028"
+      ],
+      "flaggedIds": [],
+      "readingReview": "pending"
+    },
+    {
+      "kanji": "字",
+      "usable": 2,
+      "minimumAdditional": 1,
+      "targetAdditional": 4,
+      "existingReadings": [
+        "じ"
+      ],
+      "existingIds": [
+        "L01-029",
+        "L02-029"
+      ],
+      "flaggedIds": [],
+      "readingReview": "pending"
+    },
+    {
+      "kanji": "耳",
+      "usable": 3,
+      "minimumAdditional": 0,
+      "targetAdditional": 3,
+      "existingReadings": [
+        "みみ"
+      ],
+      "existingIds": [
+        "L01-030",
+        "L01-088",
+        "L02-030"
+      ],
+      "flaggedIds": [],
+      "readingReview": "pending"
+    },
+    {
+      "kanji": "七",
+      "usable": 2,
+      "minimumAdditional": 1,
+      "targetAdditional": 4,
+      "existingReadings": [
+        "なな"
+      ],
+      "existingIds": [
+        "L01-031",
+        "L02-031"
+      ],
+      "flaggedIds": [],
+      "readingReview": "pending"
+    },
+    {
+      "kanji": "車",
+      "usable": 3,
+      "minimumAdditional": 0,
+      "targetAdditional": 3,
+      "existingReadings": [
+        "くるま"
+      ],
+      "existingIds": [
+        "L01-032",
+        "L01-091",
+        "L02-032"
+      ],
+      "flaggedIds": [],
+      "readingReview": "pending"
+    },
+    {
+      "kanji": "手",
+      "usable": 3,
+      "minimumAdditional": 0,
+      "targetAdditional": 3,
+      "existingReadings": [
+        "て"
+      ],
+      "existingIds": [
+        "L01-033",
+        "L01-087",
+        "L02-033"
+      ],
+      "flaggedIds": [],
+      "readingReview": "pending"
+    },
+    {
+      "kanji": "十",
+      "usable": 1,
+      "minimumAdditional": 2,
+      "targetAdditional": 5,
+      "existingReadings": [
+        "じゅう"
+      ],
+      "existingIds": [
+        "L01-034"
+      ],
+      "flaggedIds": [
+        "L02-034"
+      ],
+      "readingReview": "pending"
+    },
+    {
+      "kanji": "出",
+      "usable": 2,
+      "minimumAdditional": 1,
+      "targetAdditional": 4,
+      "existingReadings": [
+        "で"
+      ],
+      "existingIds": [
+        "L01-035",
+        "L02-035"
+      ],
+      "flaggedIds": [],
+      "readingReview": "pending"
+    },
+    {
+      "kanji": "女",
+      "usable": 2,
+      "minimumAdditional": 1,
+      "targetAdditional": 4,
+      "existingReadings": [
+        "おんな"
+      ],
+      "existingIds": [
+        "L01-036",
+        "L02-036"
+      ],
+      "flaggedIds": [],
+      "readingReview": "pending"
+    },
+    {
+      "kanji": "小",
+      "usable": 2,
+      "minimumAdditional": 1,
+      "targetAdditional": 4,
+      "existingReadings": [
+        "ちい"
+      ],
+      "existingIds": [
+        "L01-037",
+        "L02-037"
+      ],
+      "flaggedIds": [],
+      "readingReview": "pending"
+    },
+    {
+      "kanji": "上",
+      "usable": 1,
+      "minimumAdditional": 2,
+      "targetAdditional": 5,
+      "existingReadings": [
+        "うえ"
+      ],
+      "existingIds": [
+        "L02-038"
+      ],
+      "flaggedIds": [
+        "L01-038"
+      ],
+      "readingReview": "pending"
+    },
+    {
+      "kanji": "森",
+      "usable": 3,
+      "minimumAdditional": 0,
+      "targetAdditional": 3,
+      "existingReadings": [
+        "もり"
+      ],
+      "existingIds": [
+        "L01-039",
+        "L01-100",
+        "L02-039"
+      ],
+      "flaggedIds": [],
+      "readingReview": "pending"
+    },
+    {
+      "kanji": "人",
+      "usable": 2,
+      "minimumAdditional": 1,
+      "targetAdditional": 4,
+      "existingReadings": [
+        "ひと"
+      ],
+      "existingIds": [
+        "L01-040",
+        "L02-040"
+      ],
+      "flaggedIds": [],
+      "readingReview": "pending"
+    },
+    {
+      "kanji": "水",
+      "usable": 3,
+      "minimumAdditional": 0,
+      "targetAdditional": 3,
+      "existingReadings": [
+        "みず"
+      ],
+      "existingIds": [
+        "L01-041",
+        "L01-083",
+        "L02-041"
+      ],
+      "flaggedIds": [],
+      "readingReview": "pending"
+    },
+    {
+      "kanji": "正",
+      "usable": 1,
+      "minimumAdditional": 2,
+      "targetAdditional": 5,
+      "existingReadings": [
+        "ただ"
+      ],
+      "existingIds": [
+        "L01-042"
+      ],
+      "flaggedIds": [
+        "L02-042"
+      ],
+      "readingReview": "pending"
+    },
+    {
+      "kanji": "生",
+      "usable": 4,
+      "minimumAdditional": 0,
+      "targetAdditional": 2,
+      "existingReadings": [
+        "う",
+        "せんせい"
+      ],
+      "existingIds": [
+        "L01-043",
+        "L01-050",
+        "L02-043",
+        "L02-050"
+      ],
+      "flaggedIds": [],
+      "readingReview": "pending"
+    },
+    {
+      "kanji": "青",
+      "usable": 2,
+      "minimumAdditional": 1,
+      "targetAdditional": 4,
+      "existingReadings": [
+        "あお"
+      ],
+      "existingIds": [
+        "L01-044",
+        "L02-044"
+      ],
+      "flaggedIds": [],
+      "readingReview": "pending"
+    },
+    {
+      "kanji": "夕",
+      "usable": 0,
+      "minimumAdditional": 3,
+      "targetAdditional": 6,
+      "existingReadings": [],
+      "existingIds": [],
+      "flaggedIds": [
+        "L01-045",
+        "L02-045"
+      ],
+      "readingReview": "pending"
+    },
+    {
+      "kanji": "石",
+      "usable": 3,
+      "minimumAdditional": 0,
+      "targetAdditional": 3,
+      "existingReadings": [
+        "いし"
+      ],
+      "existingIds": [
+        "L01-046",
+        "L01-093",
+        "L02-046"
+      ],
+      "flaggedIds": [],
+      "readingReview": "pending"
+    },
+    {
+      "kanji": "赤",
+      "usable": 2,
+      "minimumAdditional": 1,
+      "targetAdditional": 4,
+      "existingReadings": [
+        "あか"
+      ],
+      "existingIds": [
+        "L01-047",
+        "L02-047"
+      ],
+      "flaggedIds": [],
+      "readingReview": "pending"
+    },
+    {
+      "kanji": "千",
+      "usable": 2,
+      "minimumAdditional": 1,
+      "targetAdditional": 4,
+      "existingReadings": [
+        "せん"
+      ],
+      "existingIds": [
+        "L01-048",
+        "L02-048"
+      ],
+      "flaggedIds": [],
+      "readingReview": "pending"
+    },
+    {
+      "kanji": "川",
+      "usable": 2,
+      "minimumAdditional": 1,
+      "targetAdditional": 4,
+      "existingReadings": [
+        "かわ"
+      ],
+      "existingIds": [
+        "L01-049",
+        "L02-049"
+      ],
+      "flaggedIds": [],
+      "readingReview": "pending"
+    },
+    {
+      "kanji": "先",
+      "usable": 2,
+      "minimumAdditional": 1,
+      "targetAdditional": 4,
+      "existingReadings": [
+        "せんせい"
+      ],
+      "existingIds": [
+        "L01-050",
+        "L02-050"
+      ],
+      "flaggedIds": [],
+      "readingReview": "pending"
+    },
+    {
+      "kanji": "早",
+      "usable": 1,
+      "minimumAdditional": 2,
+      "targetAdditional": 5,
+      "existingReadings": [
+        "はや"
+      ],
+      "existingIds": [
+        "L01-051"
+      ],
+      "flaggedIds": [],
+      "readingReview": "pending"
+    },
+    {
+      "kanji": "草",
+      "usable": 2,
+      "minimumAdditional": 1,
+      "targetAdditional": 4,
+      "existingReadings": [
+        "くさ"
+      ],
+      "existingIds": [
+        "L01-052",
+        "L01-097"
+      ],
+      "flaggedIds": [],
+      "readingReview": "pending"
+    },
+    {
+      "kanji": "足",
+      "usable": 1,
+      "minimumAdditional": 2,
+      "targetAdditional": 5,
+      "existingReadings": [
+        "あし"
+      ],
+      "existingIds": [
+        "L01-053"
+      ],
+      "flaggedIds": [],
+      "readingReview": "pending"
+    },
+    {
+      "kanji": "村",
+      "usable": 1,
+      "minimumAdditional": 2,
+      "targetAdditional": 5,
+      "existingReadings": [
+        "むら"
+      ],
+      "existingIds": [
+        "L01-054"
+      ],
+      "flaggedIds": [],
+      "readingReview": "pending"
+    },
+    {
+      "kanji": "大",
+      "usable": 1,
+      "minimumAdditional": 2,
+      "targetAdditional": 5,
+      "existingReadings": [
+        "おお"
+      ],
+      "existingIds": [
+        "L01-055"
+      ],
+      "flaggedIds": [],
+      "readingReview": "pending"
+    },
+    {
+      "kanji": "男",
+      "usable": 1,
+      "minimumAdditional": 2,
+      "targetAdditional": 5,
+      "existingReadings": [
+        "おとこ"
+      ],
+      "existingIds": [
+        "L01-056"
+      ],
+      "flaggedIds": [],
+      "readingReview": "pending"
+    },
+    {
+      "kanji": "竹",
+      "usable": 1,
+      "minimumAdditional": 2,
+      "targetAdditional": 5,
+      "existingReadings": [
+        "たけ"
+      ],
+      "existingIds": [
+        "L01-057"
+      ],
+      "flaggedIds": [],
+      "readingReview": "pending"
+    },
+    {
+      "kanji": "中",
+      "usable": 1,
+      "minimumAdditional": 2,
+      "targetAdditional": 5,
+      "existingReadings": [
+        "なか"
+      ],
+      "existingIds": [
+        "L01-058"
+      ],
+      "flaggedIds": [],
+      "readingReview": "pending"
+    },
+    {
+      "kanji": "虫",
+      "usable": 2,
+      "minimumAdditional": 1,
+      "targetAdditional": 4,
+      "existingReadings": [
+        "むし"
+      ],
+      "existingIds": [
+        "L01-059",
+        "L01-092"
+      ],
+      "flaggedIds": [],
+      "readingReview": "pending"
+    },
+    {
+      "kanji": "町",
+      "usable": 1,
+      "minimumAdditional": 2,
+      "targetAdditional": 5,
+      "existingReadings": [
+        "まち"
+      ],
+      "existingIds": [
+        "L01-060"
+      ],
+      "flaggedIds": [],
+      "readingReview": "pending"
+    },
+    {
+      "kanji": "天",
+      "usable": 1,
+      "minimumAdditional": 2,
+      "targetAdditional": 5,
+      "existingReadings": [
+        "てん"
+      ],
+      "existingIds": [
+        "L01-061"
+      ],
+      "flaggedIds": [],
+      "readingReview": "pending"
+    },
+    {
+      "kanji": "田",
+      "usable": 1,
+      "minimumAdditional": 2,
+      "targetAdditional": 5,
+      "existingReadings": [
+        "た"
+      ],
+      "existingIds": [
+        "L01-062"
+      ],
+      "flaggedIds": [],
+      "readingReview": "pending"
+    },
+    {
+      "kanji": "土",
+      "usable": 2,
+      "minimumAdditional": 1,
+      "targetAdditional": 4,
+      "existingReadings": [
+        "つち"
+      ],
+      "existingIds": [
+        "L01-063",
+        "L01-096"
+      ],
+      "flaggedIds": [],
+      "readingReview": "pending"
+    },
+    {
+      "kanji": "二",
+      "usable": 0,
+      "minimumAdditional": 3,
+      "targetAdditional": 6,
+      "existingReadings": [],
+      "existingIds": [],
+      "flaggedIds": [
+        "L01-064"
+      ],
+      "readingReview": "pending"
+    },
+    {
+      "kanji": "日",
+      "usable": 1,
+      "minimumAdditional": 2,
+      "targetAdditional": 5,
+      "existingReadings": [
+        "ひ"
+      ],
+      "existingIds": [
+        "L01-065"
+      ],
+      "flaggedIds": [],
+      "readingReview": "pending"
+    },
+    {
+      "kanji": "入",
+      "usable": 1,
+      "minimumAdditional": 2,
+      "targetAdditional": 5,
+      "existingReadings": [
+        "はい"
+      ],
+      "existingIds": [
+        "L01-066"
+      ],
+      "flaggedIds": [],
+      "readingReview": "pending"
+    },
+    {
+      "kanji": "年",
+      "usable": 1,
+      "minimumAdditional": 2,
+      "targetAdditional": 5,
+      "existingReadings": [
+        "とし"
+      ],
+      "existingIds": [
+        "L01-067"
+      ],
+      "flaggedIds": [],
+      "readingReview": "pending"
+    },
+    {
+      "kanji": "白",
+      "usable": 1,
+      "minimumAdditional": 2,
+      "targetAdditional": 5,
+      "existingReadings": [
+        "しろ"
+      ],
+      "existingIds": [
+        "L01-068"
+      ],
+      "flaggedIds": [],
+      "readingReview": "pending"
+    },
+    {
+      "kanji": "八",
+      "usable": 1,
+      "minimumAdditional": 2,
+      "targetAdditional": 5,
+      "existingReadings": [
+        "やっ"
+      ],
+      "existingIds": [
+        "L01-069"
+      ],
+      "flaggedIds": [],
+      "readingReview": "pending"
+    },
+    {
+      "kanji": "百",
+      "usable": 1,
+      "minimumAdditional": 2,
+      "targetAdditional": 5,
+      "existingReadings": [
+        "ひゃく"
+      ],
+      "existingIds": [
+        "L01-070"
+      ],
+      "flaggedIds": [],
+      "readingReview": "pending"
+    },
+    {
+      "kanji": "文",
+      "usable": 1,
+      "minimumAdditional": 2,
+      "targetAdditional": 5,
+      "existingReadings": [
+        "ぶん"
+      ],
+      "existingIds": [
+        "L01-071"
+      ],
+      "flaggedIds": [],
+      "readingReview": "pending"
+    },
+    {
+      "kanji": "木",
+      "usable": 1,
+      "minimumAdditional": 2,
+      "targetAdditional": 5,
+      "existingReadings": [
+        "き"
+      ],
+      "existingIds": [
+        "L01-072"
+      ],
+      "flaggedIds": [],
+      "readingReview": "pending"
+    },
+    {
+      "kanji": "本",
+      "usable": 2,
+      "minimumAdditional": 1,
+      "targetAdditional": 4,
+      "existingReadings": [
+        "ほん"
+      ],
+      "existingIds": [
+        "L01-073",
+        "L01-084"
+      ],
+      "flaggedIds": [],
+      "readingReview": "pending"
+    },
+    {
+      "kanji": "名",
+      "usable": 1,
+      "minimumAdditional": 2,
+      "targetAdditional": 5,
+      "existingReadings": [
+        "な"
+      ],
+      "existingIds": [
+        "L01-074"
+      ],
+      "flaggedIds": [],
+      "readingReview": "pending"
+    },
+    {
+      "kanji": "目",
+      "usable": 2,
+      "minimumAdditional": 1,
+      "targetAdditional": 4,
+      "existingReadings": [
+        "め"
+      ],
+      "existingIds": [
+        "L01-075",
+        "L01-090"
+      ],
+      "flaggedIds": [],
+      "readingReview": "pending"
+    },
+    {
+      "kanji": "立",
+      "usable": 1,
+      "minimumAdditional": 2,
+      "targetAdditional": 5,
+      "existingReadings": [
+        "た"
+      ],
+      "existingIds": [
+        "L01-076"
+      ],
+      "flaggedIds": [],
+      "readingReview": "pending"
+    },
+    {
+      "kanji": "力",
+      "usable": 1,
+      "minimumAdditional": 2,
+      "targetAdditional": 5,
+      "existingReadings": [
+        "ちから"
+      ],
+      "existingIds": [
+        "L01-077"
+      ],
+      "flaggedIds": [],
+      "readingReview": "pending"
+    },
+    {
+      "kanji": "林",
+      "usable": 1,
+      "minimumAdditional": 2,
+      "targetAdditional": 5,
+      "existingReadings": [
+        "はやし"
+      ],
+      "existingIds": [
+        "L01-078"
+      ],
+      "flaggedIds": [],
+      "readingReview": "pending"
+    },
+    {
+      "kanji": "六",
+      "usable": 1,
+      "minimumAdditional": 2,
+      "targetAdditional": 5,
+      "existingReadings": [
+        "むっ"
+      ],
+      "existingIds": [
+        "L01-079"
+      ],
+      "flaggedIds": [],
+      "readingReview": "pending"
+    }
+  ],
+  "advancedTargets": [
+    {
+      "band": "5-8",
+      "count": 80,
+      "focus": "reading and compounds"
+    },
+    {
+      "band": "9-12",
+      "count": 120,
+      "focus": "multiple conversions and okurigana"
+    },
+    {
+      "band": "13-20",
+      "count": 80,
+      "focus": "context and advanced sentences"
+    }
+  ]
+}
