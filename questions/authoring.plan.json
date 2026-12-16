@@ -674,7 +674,7 @@
     },
     {
       "kanji": "山",
-      "usable": 10,
+      "usable": 12,
       "minimumAdditional": 0,
       "targetAdditional": 0,
       "existingReadings": [
@@ -688,9 +688,11 @@
         "L01-025",
         "L02-025",
         "L02-045",
+        "H-179",
         "H-213",
         "H-279",
         "H-321",
+        "H-385",
         "H-414",
         "H-425",
         "H-464",
@@ -1377,17 +1379,19 @@
     },
     {
       "kanji": "足",
-      "usable": 9,
+      "usable": 10,
       "minimumAdditional": 0,
       "targetAdditional": 0,
       "existingReadings": [
         "あし",
+        "そく",
         "みぎあし",
         "あしおと",
         "ひだりあし"
       ],
       "existingIds": [
         "L01-053",
+        "H-163",
         "H-165",
         "H-166",
         "H-265",
@@ -1554,7 +1558,7 @@
     },
     {
       "kanji": "町",
-      "usable": 6,
+      "usable": 7,
       "minimumAdditional": 0,
       "targetAdditional": 0,
       "existingReadings": [
@@ -1566,7 +1570,8 @@
         "H-178",
         "H-382",
         "H-383",
-        "H-384"
+        "H-384",
+        "H-394"
       ],
       "flaggedIds": [],
       "readingReview": "pending"
