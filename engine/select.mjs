@@ -11,12 +11,12 @@ export function selectDaily(bank,{level=1,course=1,day=1,history={}}={}){
  const all=[...new Set(bank.flatMap(p=>p.attributes.kanji))],goal=course<=20?1:course<=30?2:3,deadline=course<=20?20:course<=30?30:45;
  const stats=k=>history[k]||{},count=k=>matchedCount(stats(k).encounters||[]),deficit=all.reduce((s,k)=>s+Math.max(0,goal-count(k)),0),last={};
  for(const h of Object.values(history))for(const [id,d] of Object.entries(h.materialLast||{}))last[id]=Math.max(last[id]??-100,d);
- const roles=["warmup","ability","coverage","review","challenge"],offsets=[-1,0,0,-2,1];
+ const roles=["warmup","ability","coverage","review","challenge"],offsets=[-1,0,0,-1,1],ranges=[[-3,-1],[-1,0],[-2,0],[-20,-1],[0,1]];
  for(let slot=0;slot<5;slot++){
- const targetLevel=Math.max(1,Math.min(20,level+offsets[slot])),available=pool.filter(q=>q.materialIds.every(id=>!used.has(id))&&q.difficulty.level===targetLevel);
+ const targetLevel=Math.max(1,Math.min(20,level+offsets[slot])),lo=Math.max(1,level+ranges[slot][0]),hi=Math.max(1,Math.min(20,level+ranges[slot][1])),available=pool.filter(q=>q.materialIds.every(id=>!used.has(id))&&q.difficulty.level>=lo&&q.difficulty.level<=hi);
  if(!available.length)return {questions:[],materialIds:[],kanji:[],status:"insufficient_level_materials",missingLevel:targetLevel,missingRole:roles[slot],coverageGuarantee:false,coverageDeficit:deficit,deadline,impossible:audit.impossible};
  const score=q=>q.kanji.reduce((s,k)=>{const h=stats(k),fresh=q.materialIds.some(id=>!(h.materialIds||[]).includes(id)),due=[1,3,7].includes(day-(h.lastWrongDay??-100));return s+(fresh&&count(k)<goal&&!today.has(k)?(slot===2?110:45)+deficit/(deadline-course+1)*3:0)+(due?(slot===3?100:15):0)+(3-(h.stars??0))*(slot===3?12:3)+(fresh?12:-8)-(today.has(k)?100:0);},0);
  const fresh=available.filter(q=>q.materialIds.every(id=>day-(last[id]??-100)>30)),list=fresh.length?fresh:available;
- list.sort((a,b)=>score(b)-score(a)||a.id.localeCompare(b.id));const q=list[0];q.materialIds.forEach(id=>used.add(id));q.kanji.forEach(k=>today.add(k));result.push({...q,role:roles[slot],targetLevel});
+ list.sort((a,b)=>score(b)-score(a)||Math.abs(a.difficulty.level-targetLevel)-Math.abs(b.difficulty.level-targetLevel)||a.id.localeCompare(b.id));const q=list[0];q.materialIds.forEach(id=>used.add(id));q.kanji.forEach(k=>today.add(k));result.push({...q,role:roles[slot],targetLevel,allowedLevels:[lo,hi]});
  }return {questions:result,materialIds:[...used],kanji:[...today],status:"ok",coverageGuarantee:false,coverageDeficit:deficit,deadline,impossible:audit.impossible};
 }
