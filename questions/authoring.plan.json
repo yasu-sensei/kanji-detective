@@ -504,7 +504,7 @@
     },
     {
       "kanji": "見",
-      "usable": 13,
+      "usable": 14,
       "minimumAdditional": 0,
       "targetAdditional": 0,
       "existingReadings": [
@@ -524,11 +524,10 @@
         "H-418",
         "H-428",
         "H-443",
-        "H-475"
-      ],
-      "flaggedIds": [
+        "H-475",
         "H-500"
       ],
+      "flaggedIds": [],
       "readingReview": "pending"
     },
     {
@@ -659,7 +658,7 @@
     },
     {
       "kanji": "子",
-      "usable": 16,
+      "usable": 17,
       "minimumAdditional": 0,
       "targetAdditional": 0,
       "existingReadings": [
@@ -685,11 +684,10 @@
         "H-413",
         "H-423",
         "H-440",
+        "H-465",
         "H-477"
       ],
-      "flaggedIds": [
-        "H-465"
-      ],
+      "flaggedIds": [],
       "readingReview": "pending"
     },
     {
@@ -870,7 +868,7 @@
     },
     {
       "kanji": "出",
-      "usable": 13,
+      "usable": 14,
       "minimumAdditional": 0,
       "targetAdditional": 0,
       "existingReadings": [
@@ -894,11 +892,10 @@
         "H-461",
         "H-476",
         "H-494",
-        "H-498"
-      ],
-      "flaggedIds": [
+        "H-498",
         "H-500"
       ],
+      "flaggedIds": [],
       "readingReview": "pending"
     },
     {
@@ -1416,7 +1413,7 @@
     },
     {
       "kanji": "竹",
-      "usable": 8,
+      "usable": 9,
       "minimumAdditional": 0,
       "targetAdditional": 0,
       "existingReadings": [
@@ -1431,11 +1428,10 @@
         "H-350",
         "H-379",
         "H-432",
-        "H-453"
-      ],
-      "flaggedIds": [
+        "H-453",
         "H-465"
       ],
+      "flaggedIds": [],
       "readingReview": "pending"
     },
     {
@@ -1600,7 +1596,7 @@
     },
     {
       "kanji": "日",
-      "usable": 15,
+      "usable": 16,
       "minimumAdditional": 0,
       "targetAdditional": 0,
       "existingReadings": [
@@ -1625,11 +1621,10 @@
         "H-279",
         "H-422",
         "H-455",
-        "H-498"
-      ],
-      "flaggedIds": [
+        "H-498",
         "H-500"
       ],
+      "flaggedIds": [],
       "readingReview": "pending"
     },
     {
