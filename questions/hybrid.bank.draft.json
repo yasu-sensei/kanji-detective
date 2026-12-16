@@ -5037,11 +5037,11 @@
   },
   {
     "id": "H-155",
-    "source": "きょうは にがつ です。",
+    "source": "にがつに ゆきが ふる。",
     "targets": [
       [
-        5,
-        8,
+        0,
+        3,
         "二月"
       ]
     ],
@@ -5132,11 +5132,11 @@
   },
   {
     "id": "H-158",
-    "source": "きょうは じゅうがつ です。",
+    "source": "じゅうがつに うんどうかいが ある。",
     "targets": [
       [
+        0,
         5,
-        10,
         "十月"
       ]
     ],
@@ -5155,7 +5155,7 @@
       ],
       "spanCount": 1,
       "compound": true,
-      "length": 11,
+      "length": 15,
       "sentenceCount": 1,
       "theme": null,
       "combinable": false,
@@ -5294,31 +5294,42 @@
   },
   {
     "id": "H-163",
-    "source": "けさは はやく おきた。",
+    "source": "えんそくの ために はやく おきた。",
     "targets": [
       [
+        2,
         4,
-        6,
+        "足"
+      ],
+      [
+        10,
+        12,
         "早"
       ]
     ],
     "okurigana": [
-      4
+      10
     ],
     "attributes": {
       "kanji": [
+        "足",
         "早"
       ],
       "readings": [
+        {
+          "text": "そく",
+          "kanji": "足",
+          "type": null
+        },
         {
           "text": "はや",
           "kanji": "早",
           "type": null
         }
       ],
-      "spanCount": 1,
+      "spanCount": 2,
       "compound": false,
-      "length": 9,
+      "length": 14,
       "sentenceCount": 1,
       "theme": null,
       "combinable": false,
@@ -5820,26 +5831,37 @@
   },
   {
     "id": "H-179",
-    "source": "あしたの てんきが きになる。",
+    "source": "やまの てんきが きになる。",
     "targets": [
       [
-        5,
-        8,
+        0,
+        2,
+        "山"
+      ],
+      [
+        4,
+        7,
         "天気"
       ],
       [
+        9,
         10,
-        11,
         "気"
       ]
     ],
     "okurigana": [],
     "attributes": {
       "kanji": [
+        "山",
         "天",
         "気"
       ],
       "readings": [
+        {
+          "text": "やま",
+          "kanji": "山",
+          "type": null
+        },
         {
           "text": "てんき",
           "kanji": "天気",
@@ -5851,9 +5873,9 @@
           "type": null
         }
       ],
-      "spanCount": 2,
+      "spanCount": 3,
       "compound": true,
-      "length": 12,
+      "length": 11,
       "sentenceCount": 1,
       "theme": null,
       "combinable": false,
@@ -5862,11 +5884,11 @@
   },
   {
     "id": "H-180",
-    "source": "きょうは よい てんきだ。",
+    "source": "とても よい てんきだ。",
     "targets": [
       [
-        8,
-        11,
+        7,
+        10,
         "天気"
       ]
     ],
@@ -5885,7 +5907,7 @@
       ],
       "spanCount": 1,
       "compound": true,
-      "length": 10,
+      "length": 9,
       "sentenceCount": 1,
       "theme": null,
       "combinable": false,
@@ -5956,11 +5978,11 @@
   },
   {
     "id": "H-183",
-    "source": "きょうは みっか です。",
+    "source": "みっかに りょこうへ いく。",
     "targets": [
       [
-        5,
-        8,
+        0,
+        3,
         "三日"
       ]
     ],
@@ -5979,7 +6001,7 @@
       ],
       "spanCount": 1,
       "compound": true,
-      "length": 9,
+      "length": 11,
       "sentenceCount": 1,
       "theme": null,
       "combinable": false,
@@ -6085,11 +6107,11 @@
   },
   {
     "id": "H-187",
-    "source": "ことしで しちねんに なる。",
+    "source": "この いえに すんで しちねんに なる。",
     "targets": [
       [
-        5,
-        9,
+        11,
+        15,
         "七年"
       ]
     ],
@@ -6108,7 +6130,7 @@
       ],
       "spanCount": 1,
       "compound": true,
-      "length": 11,
+      "length": 15,
       "sentenceCount": 1,
       "theme": null,
       "combinable": false,
@@ -6244,11 +6266,11 @@
   },
   {
     "id": "H-192",
-    "source": "きょうは はちがつ です。",
+    "source": "はちがつに うみへ いく。",
     "targets": [
       [
-        5,
-        9,
+        0,
+        4,
         "八月"
       ]
     ],
@@ -7866,16 +7888,16 @@
   },
   {
     "id": "H-242",
-    "source": "きょうは にがつ みっか です。",
+    "source": "にがつ みっかに まめまきを する。",
     "targets": [
       [
-        5,
-        8,
+        0,
+        3,
         "二月"
       ],
       [
-        9,
-        12,
+        4,
+        7,
         "三日"
       ]
     ],
@@ -7901,7 +7923,7 @@
       ],
       "spanCount": 2,
       "compound": true,
-      "length": 12,
+      "length": 14,
       "sentenceCount": 1,
       "theme": null,
       "combinable": false,
@@ -8298,11 +8320,11 @@
   },
   {
     "id": "H-254",
-    "source": "きょうは ろくがつ です。",
+    "source": "ろくがつは あじさいが さく。",
     "targets": [
       [
-        5,
-        9,
+        0,
+        4,
         "六月"
       ]
     ],
@@ -8321,7 +8343,7 @@
       ],
       "spanCount": 1,
       "compound": true,
-      "length": 10,
+      "length": 12,
       "sentenceCount": 1,
       "theme": null,
       "combinable": false,
@@ -8438,11 +8460,11 @@
   },
   {
     "id": "H-258",
-    "source": "きょうは しがつ です。",
+    "source": "しがつに さくらが さく。",
     "targets": [
       [
-        5,
-        8,
+        0,
+        3,
         "四月"
       ]
     ],
@@ -8461,7 +8483,7 @@
       ],
       "spanCount": 1,
       "compound": true,
-      "length": 9,
+      "length": 10,
       "sentenceCount": 1,
       "theme": null,
       "combinable": false,
@@ -8533,11 +8555,11 @@
   },
   {
     "id": "H-261",
-    "source": "きょうは くがつ です。",
+    "source": "くがつに すずしく なる。",
     "targets": [
       [
-        5,
-        8,
+        0,
+        3,
         "九月"
       ]
     ],
@@ -8556,7 +8578,7 @@
       ],
       "spanCount": 1,
       "compound": true,
-      "length": 9,
+      "length": 10,
       "sentenceCount": 1,
       "theme": null,
       "combinable": false,
@@ -9196,16 +9218,16 @@
   },
   {
     "id": "H-278",
-    "source": "きょうは あめが ふる。そらが くらい。",
+    "source": "あめが ふる。そらが くらい。",
     "targets": [
       [
-        5,
-        7,
+        0,
+        2,
         "雨"
       ],
       [
-        12,
-        14,
+        7,
+        9,
         "空"
       ]
     ],
@@ -9229,7 +9251,7 @@
       ],
       "spanCount": 2,
       "compound": false,
-      "length": 15,
+      "length": 11,
       "sentenceCount": 2,
       "theme": null,
       "combinable": false,
@@ -9973,21 +9995,21 @@
   },
   {
     "id": "H-297",
-    "source": "きょうは はやく がっこうへ いく。",
+    "source": "はやく がっこうへ いく。",
     "targets": [
       [
-        5,
-        7,
+        0,
+        2,
         "早"
       ],
       [
-        9,
-        13,
+        4,
+        8,
         "学校"
       ]
     ],
     "okurigana": [
-      5
+      0
     ],
     "attributes": {
       "kanji": [
@@ -10009,7 +10031,7 @@
       ],
       "spanCount": 2,
       "compound": true,
-      "length": 14,
+      "length": 10,
       "sentenceCount": 1,
       "theme": null,
       "combinable": false,
@@ -10107,21 +10129,21 @@
   },
   {
     "id": "H-300",
-    "source": "きょうは ほんを よんでから やすむ。",
+    "source": "ほんを よんでから やすむ。",
     "targets": [
       [
-        5,
-        7,
+        0,
+        2,
         "本"
       ],
       [
-        15,
-        17,
+        10,
+        12,
         "休"
       ]
     ],
     "okurigana": [
-      15
+      10
     ],
     "attributes": {
       "kanji": [
@@ -10142,7 +10164,7 @@
       ],
       "spanCount": 2,
       "compound": false,
-      "length": 15,
+      "length": 11,
       "sentenceCount": 1,
       "theme": null,
       "combinable": false,
@@ -10430,11 +10452,11 @@
   },
   {
     "id": "H-310",
-    "source": "きょうも がっこうへ むかう。",
+    "source": "ともだちと がっこうへ むかう。",
     "targets": [
       [
-        5,
-        9,
+        6,
+        10,
         "学校"
       ]
     ],
@@ -10453,7 +10475,7 @@
       ],
       "spanCount": 1,
       "compound": true,
-      "length": 12,
+      "length": 13,
       "sentenceCount": 1,
       "theme": null,
       "combinable": false,
@@ -11550,21 +11572,21 @@
   },
   {
     "id": "H-343",
-    "source": "けさは はやく めが さめた。",
+    "source": "いつもより はやく めが さめた。",
     "targets": [
       [
-        4,
         6,
+        8,
         "早"
       ],
       [
-        8,
-        9,
+        10,
+        11,
         "目"
       ]
     ],
     "okurigana": [
-      4
+      6
     ],
     "attributes": {
       "kanji": [
@@ -11585,7 +11607,7 @@
       ],
       "spanCount": 2,
       "compound": false,
-      "length": 11,
+      "length": 13,
       "sentenceCount": 1,
       "theme": null,
       "combinable": false,
@@ -12986,30 +13008,41 @@
   },
   {
     "id": "H-385",
-    "source": "あしたの てんきが しりたい。",
+    "source": "やまの てんきを しらべる。",
     "targets": [
       [
-        5,
-        8,
+        0,
+        2,
+        "山"
+      ],
+      [
+        4,
+        7,
         "天気"
       ]
     ],
     "okurigana": [],
     "attributes": {
       "kanji": [
+        "山",
         "天",
         "気"
       ],
       "readings": [
+        {
+          "text": "やま",
+          "kanji": "山",
+          "type": null
+        },
         {
           "text": "てんき",
           "kanji": "天気",
           "type": null
         }
       ],
-      "spanCount": 1,
+      "spanCount": 2,
       "compound": true,
-      "length": 12,
+      "length": 11,
       "sentenceCount": 1,
       "theme": null,
       "combinable": false,
@@ -13281,30 +13314,41 @@
   },
   {
     "id": "H-394",
-    "source": "ことしで ろくねんに なる。",
+    "source": "この まちに すんで ろくねんに なる。",
     "targets": [
       [
+        3,
         5,
-        9,
+        "町"
+      ],
+      [
+        11,
+        15,
         "六年"
       ]
     ],
     "okurigana": [],
     "attributes": {
       "kanji": [
+        "町",
         "六",
         "年"
       ],
       "readings": [
+        {
+          "text": "まち",
+          "kanji": "町",
+          "type": null
+        },
         {
           "text": "ろくねん",
           "kanji": "六年",
           "type": null
         }
       ],
-      "spanCount": 1,
+      "spanCount": 2,
       "compound": true,
-      "length": 11,
+      "length": 15,
       "sentenceCount": 1,
       "theme": null,
       "combinable": false,
@@ -15194,11 +15238,11 @@
   },
   {
     "id": "H-450",
-    "source": "あしたは じゅうがつ です。",
+    "source": "じゅうがつに どんぐりを ひろう。",
     "targets": [
       [
+        0,
         5,
-        10,
         "十月"
       ]
     ],
@@ -15217,7 +15261,7 @@
       ],
       "spanCount": 1,
       "compound": true,
-      "length": 11,
+      "length": 14,
       "sentenceCount": 1,
       "theme": null,
       "combinable": false,
