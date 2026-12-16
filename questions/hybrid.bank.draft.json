@@ -1129,31 +1129,42 @@
   {
     "id": "L01-036",
     "level": 1,
-    "source": "ダンスが すきな おんな。",
+    "source": "その おんなの ひとは ダンスが すきだ。",
     "targets": [
       [
-        9,
-        12,
+        3,
+        6,
         "女"
+      ],
+      [
+        8,
+        10,
+        "人"
       ]
     ],
     "okurigana": [],
     "attributes": {
       "kanji": [
-        "女"
+        "女",
+        "人"
       ],
       "readings": [
         {
           "text": "おんな",
           "kanji": "女",
-          "type": "訓"
+          "type": null
+        },
+        {
+          "text": "ひと",
+          "kanji": "人",
+          "type": null
         }
       ],
-      "spanCount": 1,
+      "spanCount": 2,
       "compound": false,
-      "length": 10,
+      "length": 16,
       "sentenceCount": 1,
-      "theme": "人物・身体",
+      "theme": null,
       "combinable": false,
       "reviewStatus": "provisional"
     }
@@ -1798,31 +1809,42 @@
   {
     "id": "L01-056",
     "level": 1,
-    "source": "ギターが すきな おとこ。",
+    "source": "その おとこの ひとは ギターを ひく。",
     "targets": [
       [
-        9,
-        12,
+        3,
+        6,
         "男"
+      ],
+      [
+        8,
+        10,
+        "人"
       ]
     ],
     "okurigana": [],
     "attributes": {
       "kanji": [
-        "男"
+        "男",
+        "人"
       ],
       "readings": [
         {
           "text": "おとこ",
           "kanji": "男",
-          "type": "訓"
+          "type": null
+        },
+        {
+          "text": "ひと",
+          "kanji": "人",
+          "type": null
         }
       ],
-      "spanCount": 1,
+      "spanCount": 2,
       "compound": false,
-      "length": 10,
+      "length": 15,
       "sentenceCount": 1,
-      "theme": "人物・身体",
+      "theme": null,
       "combinable": false,
       "reviewStatus": "provisional"
     }
@@ -1958,11 +1980,11 @@
   {
     "id": "L01-061",
     "level": 1,
-    "source": "たましいが てんへ のぼる。",
+    "source": "てんじょうに ランプが ある。",
     "targets": [
       [
-        6,
-        8,
+        0,
+        2,
         "天"
       ]
     ],
@@ -1975,15 +1997,15 @@
         {
           "text": "てん",
           "kanji": "天",
-          "type": "音"
+          "type": null
         }
       ],
       "spanCount": 1,
       "compound": false,
-      "length": 11,
+      "length": 12,
       "sentenceCount": 1,
-      "theme": "自然",
-      "combinable": true,
+      "theme": null,
+      "combinable": false,
       "reviewStatus": "provisional"
     }
   },
@@ -3250,26 +3272,39 @@
         5,
         7,
         "一"
+      ],
+      [
+        9,
+        10,
+        "足"
       ]
     ],
-    "okurigana": [],
+    "okurigana": [
+      9
+    ],
     "attributes": {
       "kanji": [
-        "一"
+        "一",
+        "足"
       ],
       "readings": [
         {
           "text": "ひと",
           "kanji": "一",
-          "type": "訓"
+          "type": null
+        },
+        {
+          "text": "た",
+          "kanji": "足",
+          "type": null
         }
       ],
-      "spanCount": 1,
+      "spanCount": 2,
       "compound": false,
       "length": 11,
       "sentenceCount": 1,
-      "theme": "数量",
-      "combinable": true,
+      "theme": null,
+      "combinable": false,
       "reviewStatus": "provisional"
     }
   },
@@ -4371,31 +4406,42 @@
   {
     "id": "L02-036",
     "level": 2,
-    "source": "ピアノが すきな おんな。",
+    "source": "おんなの ひとが ピアノを ひく。",
     "targets": [
       [
-        9,
-        12,
+        0,
+        3,
         "女"
+      ],
+      [
+        5,
+        7,
+        "人"
       ]
     ],
     "okurigana": [],
     "attributes": {
       "kanji": [
-        "女"
+        "女",
+        "人"
       ],
       "readings": [
         {
           "text": "おんな",
           "kanji": "女",
-          "type": "訓"
+          "type": null
+        },
+        {
+          "text": "ひと",
+          "kanji": "人",
+          "type": null
         }
       ],
-      "spanCount": 1,
+      "spanCount": 2,
       "compound": false,
-      "length": 10,
+      "length": 13,
       "sentenceCount": 1,
-      "theme": "人物・身体",
+      "theme": null,
       "combinable": false,
       "reviewStatus": "provisional"
     }
@@ -5006,28 +5052,29 @@
   },
   {
     "id": "H-154",
-    "source": "おさらに りんごが ふたつ ある。",
+    "source": "ふつかに おばあちゃんが くる。",
     "targets": [
       [
-        10,
-        12,
-        "二"
+        0,
+        3,
+        "二日"
       ]
     ],
     "okurigana": [],
     "attributes": {
       "kanji": [
-        "二"
+        "二",
+        "日"
       ],
       "readings": [
         {
-          "text": "ふた",
-          "kanji": "二",
+          "text": "ふつか",
+          "kanji": "二日",
           "type": null
         }
       ],
       "spanCount": 1,
-      "compound": false,
+      "compound": true,
       "length": 13,
       "sentenceCount": 1,
       "theme": null,
@@ -5164,7 +5211,7 @@
   },
   {
     "id": "H-159",
-    "source": "たなに はこを あげる。",
+    "source": "エレベーターが あがる。",
     "targets": [
       [
         8,
@@ -5188,7 +5235,7 @@
       ],
       "spanCount": 1,
       "compound": false,
-      "length": 9,
+      "length": 10,
       "sentenceCount": 1,
       "theme": null,
       "combinable": false,
@@ -5228,16 +5275,16 @@
   },
   {
     "id": "H-161",
-    "source": "こたえは ただしい。",
+    "source": "ただしく えんぴつを もつ。",
     "targets": [
       [
-        5,
-        7,
+        0,
+        2,
         "正"
       ]
     ],
     "okurigana": [
-      5
+      0
     ],
     "attributes": {
       "kanji": [
@@ -5252,7 +5299,7 @@
       ],
       "spanCount": 1,
       "compound": false,
-      "length": 8,
+      "length": 11,
       "sentenceCount": 1,
       "theme": null,
       "combinable": false,
@@ -5338,31 +5385,43 @@
   },
   {
     "id": "H-164",
-    "source": "いつもより はやく ねる。",
+    "source": "はやく ねて からだを やすめる。",
     "targets": [
       [
-        6,
-        8,
+        0,
+        2,
         "早"
+      ],
+      [
+        12,
+        14,
+        "休"
       ]
     ],
     "okurigana": [
-      6
+      0,
+      12
     ],
     "attributes": {
       "kanji": [
-        "早"
+        "早",
+        "休"
       ],
       "readings": [
         {
           "text": "はや",
           "kanji": "早",
           "type": null
+        },
+        {
+          "text": "やす",
+          "kanji": "休",
+          "type": null
         }
       ],
-      "spanCount": 1,
+      "spanCount": 2,
       "compound": false,
-      "length": 10,
+      "length": 13,
       "sentenceCount": 1,
       "theme": null,
       "combinable": false,
@@ -5371,29 +5430,31 @@
   },
   {
     "id": "H-165",
-    "source": "くつを あしに はく。",
+    "source": "たしざんの れんしゅうを する。",
     "targets": [
       [
-        4,
-        6,
+        0,
+        1,
         "足"
       ]
     ],
-    "okurigana": [],
+    "okurigana": [
+      0
+    ],
     "attributes": {
       "kanji": [
         "足"
       ],
       "readings": [
         {
-          "text": "あし",
+          "text": "た",
           "kanji": "足",
           "type": null
         }
       ],
       "spanCount": 1,
       "compound": false,
-      "length": 8,
+      "length": 13,
       "sentenceCount": 1,
       "theme": null,
       "combinable": false,
@@ -5402,11 +5463,11 @@
   },
   {
     "id": "H-166",
-    "source": "いすの あしが おれた。",
+    "source": "テーブルの あしが おれた。",
     "targets": [
       [
-        4,
         6,
+        8,
         "足"
       ]
     ],
@@ -5424,7 +5485,7 @@
       ],
       "spanCount": 1,
       "compound": false,
-      "length": 9,
+      "length": 11,
       "sentenceCount": 1,
       "theme": null,
       "combinable": false,
@@ -5433,11 +5494,11 @@
   },
   {
     "id": "H-167",
-    "source": "おじいさんは むらに すんでいる。",
+    "source": "むらの おまつりで おどる。",
     "targets": [
       [
-        7,
-        9,
+        0,
+        2,
         "村"
       ]
     ],
@@ -5455,7 +5516,7 @@
       ],
       "spanCount": 1,
       "compound": false,
-      "length": 14,
+      "length": 11,
       "sentenceCount": 1,
       "theme": null,
       "combinable": false,
@@ -5528,31 +5589,29 @@
   },
   {
     "id": "H-170",
-    "source": "ふくろが おおきすぎる。",
+    "source": "たいせつな ぬいぐるみを だく。",
     "targets": [
       [
-        5,
-        7,
+        0,
+        2,
         "大"
       ]
     ],
-    "okurigana": [
-      5
-    ],
+    "okurigana": [],
     "attributes": {
       "kanji": [
         "大"
       ],
       "readings": [
         {
-          "text": "おお",
+          "text": "たい",
           "kanji": "大",
           "type": null
         }
       ],
       "spanCount": 1,
       "compound": false,
-      "length": 10,
+      "length": 13,
       "sentenceCount": 1,
       "theme": null,
       "combinable": false,
@@ -5707,11 +5766,11 @@
   },
   {
     "id": "H-175",
-    "source": "はこの なかに おもちゃが ある。",
+    "source": "プレゼントの なかみを たしかめる。",
     "targets": [
       [
-        4,
-        6,
+        7,
+        9,
         "中"
       ]
     ],
@@ -5729,7 +5788,7 @@
       ],
       "spanCount": 1,
       "compound": false,
-      "length": 13,
+      "length": 15,
       "sentenceCount": 1,
       "theme": null,
       "combinable": false,
@@ -6074,25 +6133,25 @@
   },
   {
     "id": "H-186",
-    "source": "へやに ねこが はいる。",
+    "source": "せきが あくのを まつ。",
     "targets": [
       [
-        8,
-        10,
-        "入"
+        4,
+        5,
+        "空"
       ]
     ],
     "okurigana": [
-      8
+      4
     ],
     "attributes": {
       "kanji": [
-        "入"
+        "空"
       ],
       "readings": [
         {
-          "text": "はい",
-          "kanji": "入",
+          "text": "あ",
+          "kanji": "空",
           "type": null
         }
       ],
@@ -6139,30 +6198,30 @@
   },
   {
     "id": "H-188",
-    "source": "いちねんが もうすぐ おわる。",
+    "source": "ついたちに カレンダーを めくる。",
     "targets": [
       [
         0,
         4,
-        "一年"
+        "一日"
       ]
     ],
     "okurigana": [],
     "attributes": {
       "kanji": [
         "一",
-        "年"
+        "日"
       ],
       "readings": [
         {
-          "text": "いちねん",
-          "kanji": "一年",
+          "text": "ついたち",
+          "kanji": "一日",
           "type": null
         }
       ],
       "spanCount": 1,
       "compound": true,
-      "length": 12,
+      "length": 14,
       "sentenceCount": 1,
       "theme": null,
       "combinable": false,
@@ -6204,11 +6263,11 @@
   },
   {
     "id": "H-190",
-    "source": "タオルは しろだ。",
+    "source": "はくせんの まえで とまる。",
     "targets": [
       [
-        5,
-        7,
+        0,
+        2,
         "白"
       ]
     ],
@@ -6219,14 +6278,14 @@
       ],
       "readings": [
         {
-          "text": "しろ",
+          "text": "はく",
           "kanji": "白",
           "type": null
         }
       ],
       "spanCount": 1,
       "compound": false,
-      "length": 7,
+      "length": 11,
       "sentenceCount": 1,
       "theme": null,
       "combinable": false,
@@ -6454,11 +6513,11 @@
   },
   {
     "id": "H-198",
-    "source": "あそこに きが ある。",
+    "source": "この はで しおりを つくる。",
     "targets": [
       [
-        5,
-        6,
+        0,
+        1,
         "木"
       ]
     ],
@@ -6469,14 +6528,14 @@
       ],
       "readings": [
         {
-          "text": "き",
+          "text": "こ",
           "kanji": "木",
           "type": null
         }
       ],
       "spanCount": 1,
       "compound": false,
-      "length": 8,
+      "length": 11,
       "sentenceCount": 1,
       "theme": null,
       "combinable": false,
@@ -6589,7 +6648,7 @@
   },
   {
     "id": "H-202",
-    "source": "おうさまが イスに すわる。",
+    "source": "おうさまが おしろで パーティーを ひらく。",
     "targets": [
       [
         0,
@@ -6611,7 +6670,7 @@
       ],
       "spanCount": 1,
       "compound": false,
-      "length": 11,
+      "length": 18,
       "sentenceCount": 1,
       "theme": null,
       "combinable": false,
@@ -6651,11 +6710,11 @@
   },
   {
     "id": "H-204",
-    "source": "ろうそくに ひを つける。",
+    "source": "かじを ふせぐ ポスターを かく。",
     "targets": [
       [
-        6,
-        7,
+        0,
+        1,
         "火"
       ]
     ],
@@ -6666,14 +6725,14 @@
       ],
       "readings": [
         {
-          "text": "ひ",
+          "text": "か",
           "kanji": "火",
           "type": null
         }
       ],
       "spanCount": 1,
       "compound": false,
-      "length": 10,
+      "length": 13,
       "sentenceCount": 1,
       "theme": null,
       "combinable": false,
@@ -6981,29 +7040,30 @@
   },
   {
     "id": "H-214",
-    "source": "おさらに パンが よっつ ある。",
+    "source": "よっかに バレエを ならう。",
     "targets": [
       [
-        9,
-        11,
-        "四"
+        0,
+        3,
+        "四日"
       ]
     ],
     "okurigana": [],
     "attributes": {
       "kanji": [
-        "四"
+        "四",
+        "日"
       ],
       "readings": [
         {
-          "text": "よっ",
-          "kanji": "四",
+          "text": "よっか",
+          "kanji": "四日",
           "type": null
         }
       ],
       "spanCount": 1,
-      "compound": false,
-      "length": 12,
+      "compound": true,
+      "length": 11,
       "sentenceCount": 1,
       "theme": null,
       "combinable": false,
@@ -7258,30 +7318,29 @@
   },
   {
     "id": "H-222",
-    "source": "きれいな ゆうひを ながめる。",
+    "source": "ゆうがたに さんぽする。",
     "targets": [
       [
-        5,
-        8,
-        "夕日"
+        0,
+        2,
+        "夕"
       ]
     ],
     "okurigana": [],
     "attributes": {
       "kanji": [
-        "夕",
-        "日"
+        "夕"
       ],
       "readings": [
         {
-          "text": "ゆうひ",
-          "kanji": "夕日",
+          "text": "ゆう",
+          "kanji": "夕",
           "type": null
         }
       ],
       "spanCount": 1,
-      "compound": true,
-      "length": 12,
+      "compound": false,
+      "length": 10,
       "sentenceCount": 1,
       "theme": null,
       "combinable": false,
@@ -7480,27 +7539,38 @@
   },
   {
     "id": "H-229",
-    "source": "シャベルで つちを ほる。",
+    "source": "どようびに つりに いく。",
     "targets": [
       [
-        6,
-        8,
+        0,
+        1,
         "土"
+      ],
+      [
+        3,
+        4,
+        "日"
       ]
     ],
     "okurigana": [],
     "attributes": {
       "kanji": [
-        "土"
+        "土",
+        "日"
       ],
       "readings": [
         {
-          "text": "つち",
+          "text": "ど",
           "kanji": "土",
+          "type": null
+        },
+        {
+          "text": "び",
+          "kanji": "日",
           "type": null
         }
       ],
-      "spanCount": 1,
+      "spanCount": 2,
       "compound": false,
       "length": 10,
       "sentenceCount": 1,
@@ -7542,11 +7612,11 @@
   },
   {
     "id": "H-231",
-    "source": "この ねこの なは タマだ。",
+    "source": "なまえを よばれて へんじを する。",
     "targets": [
       [
-        7,
-        8,
+        0,
+        1,
         "名"
       ]
     ],
@@ -7564,7 +7634,7 @@
       ],
       "spanCount": 1,
       "compound": false,
-      "length": 10,
+      "length": 14,
       "sentenceCount": 1,
       "theme": null,
       "combinable": false,
@@ -7573,29 +7643,31 @@
   },
   {
     "id": "H-232",
-    "source": "ねこが めを とじる。",
+    "source": "なくした ペンが みつかる。",
     "targets": [
       [
-        4,
-        5,
-        "目"
+        9,
+        10,
+        "見"
       ]
     ],
-    "okurigana": [],
+    "okurigana": [
+      9
+    ],
     "attributes": {
       "kanji": [
-        "目"
+        "見"
       ],
       "readings": [
         {
-          "text": "め",
-          "kanji": "目",
+          "text": "み",
+          "kanji": "見",
           "type": null
         }
       ],
       "spanCount": 1,
       "compound": false,
-      "length": 8,
+      "length": 11,
       "sentenceCount": 1,
       "theme": null,
       "combinable": false,
@@ -7604,16 +7676,16 @@
   },
   {
     "id": "H-233",
-    "source": "ベンチから たつ。",
+    "source": "はたを たてる。",
     "targets": [
       [
-        6,
-        7,
+        4,
+        5,
         "立"
       ]
     ],
     "okurigana": [
-      6
+      4
     ],
     "attributes": {
       "kanji": [
@@ -7628,7 +7700,7 @@
       ],
       "spanCount": 1,
       "compound": false,
-      "length": 7,
+      "length": 6,
       "sentenceCount": 1,
       "theme": null,
       "combinable": false,
@@ -7964,11 +8036,11 @@
   },
   {
     "id": "H-244",
-    "source": "テーブルの うえに ケーキが ある。",
+    "source": "うわぎを ぬいで ハンガーに かける。",
     "targets": [
       [
-        6,
-        8,
+        0,
+        2,
         "上"
       ]
     ],
@@ -7979,14 +8051,14 @@
       ],
       "readings": [
         {
-          "text": "うえ",
+          "text": "うわ",
           "kanji": "上",
           "type": null
         }
       ],
       "spanCount": 1,
       "compound": false,
-      "length": 14,
+      "length": 15,
       "sentenceCount": 1,
       "theme": null,
       "combinable": false,
@@ -8061,31 +8133,29 @@
   },
   {
     "id": "H-247",
-    "source": "この こたえは ただしい。",
+    "source": "しょうめんを むいて すわる。",
     "targets": [
       [
-        8,
-        10,
+        0,
+        3,
         "正"
       ]
     ],
-    "okurigana": [
-      8
-    ],
+    "okurigana": [],
     "attributes": {
       "kanji": [
         "正"
       ],
       "readings": [
         {
-          "text": "ただ",
+          "text": "しょう",
           "kanji": "正",
           "type": null
         }
       ],
       "spanCount": 1,
       "compound": false,
-      "length": 10,
+      "length": 12,
       "sentenceCount": 1,
       "theme": null,
       "combinable": false,
@@ -8429,29 +8499,30 @@
   },
   {
     "id": "H-257",
-    "source": "おさらを みっつ ならべる。",
+    "source": "さんにんで なわとびを する。",
     "targets": [
       [
-        5,
-        7,
-        "三"
+        0,
+        4,
+        "三人"
       ]
     ],
     "okurigana": [],
     "attributes": {
       "kanji": [
-        "三"
+        "三",
+        "人"
       ],
       "readings": [
         {
-          "text": "みっ",
-          "kanji": "三",
+          "text": "さんにん",
+          "kanji": "三人",
           "type": null
         }
       ],
       "spanCount": 1,
-      "compound": false,
-      "length": 11,
+      "compound": true,
+      "length": 12,
       "sentenceCount": 1,
       "theme": null,
       "combinable": false,
@@ -8762,24 +8833,36 @@
     "source": "かいだんを おりると したに ねこが いた。",
     "targets": [
       [
+        6,
+        7,
+        "下"
+      ],
+      [
         11,
         13,
         "下"
       ]
     ],
-    "okurigana": [],
+    "okurigana": [
+      6
+    ],
     "attributes": {
       "kanji": [
         "下"
       ],
       "readings": [
         {
+          "text": "お",
+          "kanji": "下",
+          "type": null
+        },
+        {
           "text": "した",
           "kanji": "下",
           "type": null
         }
       ],
-      "spanCount": 1,
+      "spanCount": 2,
       "compound": false,
       "length": 17,
       "sentenceCount": 1,
@@ -8823,16 +8906,16 @@
   },
   {
     "id": "H-269",
-    "source": "かいだんを くだる。",
+    "source": "エレベーターが さがる。",
     "targets": [
       [
-        6,
         8,
+        9,
         "下"
       ]
     ],
     "okurigana": [
-      6
+      8
     ],
     "attributes": {
       "kanji": [
@@ -8840,14 +8923,14 @@
       ],
       "readings": [
         {
-          "text": "くだ",
+          "text": "さ",
           "kanji": "下",
           "type": null
         }
       ],
       "spanCount": 1,
       "compound": false,
-      "length": 8,
+      "length": 10,
       "sentenceCount": 1,
       "theme": null,
       "combinable": false,
@@ -9783,29 +9866,52 @@
   },
   {
     "id": "H-291",
-    "source": "ウサギの みみは ながい。",
+    "source": "じびかで みみを みてもらう。",
     "targets": [
+      [
+        0,
+        1,
+        "耳"
+      ],
       [
         5,
         7,
         "耳"
+      ],
+      [
+        9,
+        10,
+        "見"
       ]
     ],
-    "okurigana": [],
+    "okurigana": [
+      9
+    ],
     "attributes": {
       "kanji": [
-        "耳"
+        "耳",
+        "見"
       ],
       "readings": [
+        {
+          "text": "じ",
+          "kanji": "耳",
+          "type": null
+        },
         {
           "text": "みみ",
           "kanji": "耳",
           "type": null
+        },
+        {
+          "text": "み",
+          "kanji": "見",
+          "type": null
         }
       ],
-      "spanCount": 1,
+      "spanCount": 3,
       "compound": false,
-      "length": 10,
+      "length": 12,
       "sentenceCount": 1,
       "theme": null,
       "combinable": false,
@@ -10421,7 +10527,7 @@
   },
   {
     "id": "H-309",
-    "source": "すなはまに かいが ある。",
+    "source": "すなはまで かいがらを ひろう。",
     "targets": [
       [
         6,
@@ -10443,7 +10549,7 @@
       ],
       "spanCount": 1,
       "compound": false,
-      "length": 10,
+      "length": 13,
       "sentenceCount": 1,
       "theme": null,
       "combinable": false,
@@ -10578,31 +10684,30 @@
   },
   {
     "id": "H-314",
-    "source": "ベンチで すこし やすむ。",
+    "source": "なわとびが へたでも れんしゅうする。",
     "targets": [
       [
-        9,
-        11,
-        "休"
+        6,
+        8,
+        "下手"
       ]
     ],
-    "okurigana": [
-      9
-    ],
+    "okurigana": [],
     "attributes": {
       "kanji": [
-        "休"
+        "下",
+        "手"
       ],
       "readings": [
         {
-          "text": "やす",
-          "kanji": "休",
+          "text": "へた",
+          "kanji": "下手",
           "type": null
         }
       ],
       "spanCount": 1,
-      "compound": false,
-      "length": 10,
+      "compound": true,
+      "length": 16,
       "sentenceCount": 1,
       "theme": null,
       "combinable": false,
@@ -11139,31 +11244,29 @@
   },
   {
     "id": "H-330",
-    "source": "へやから そとに でる。",
+    "source": "しゅっせきの かくにんを する。",
     "targets": [
       [
-        9,
-        10,
+        0,
+        3,
         "出"
       ]
     ],
-    "okurigana": [
-      9
-    ],
+    "okurigana": [],
     "attributes": {
       "kanji": [
         "出"
       ],
       "readings": [
         {
-          "text": "で",
+          "text": "しゅっ",
           "kanji": "出",
           "type": null
         }
       ],
       "spanCount": 1,
       "compound": false,
-      "length": 9,
+      "length": 13,
       "sentenceCount": 1,
       "theme": null,
       "combinable": false,
@@ -11289,11 +11392,11 @@
   },
   {
     "id": "H-334",
-    "source": "クマが もりで くらす。",
+    "source": "もりに キノコを さがしに いく。",
     "targets": [
       [
-        4,
-        6,
+        0,
+        2,
         "森"
       ]
     ],
@@ -11311,7 +11414,7 @@
       ],
       "spanCount": 1,
       "compound": false,
-      "length": 9,
+      "length": 13,
       "sentenceCount": 1,
       "theme": null,
       "combinable": false,
@@ -11320,11 +11423,11 @@
   },
   {
     "id": "H-335",
-    "source": "バスから ひとが おりる。",
+    "source": "バスに ひとが のる。",
     "targets": [
       [
-        5,
-        7,
+        4,
+        6,
         "人"
       ]
     ],
@@ -11342,7 +11445,7 @@
       ],
       "spanCount": 1,
       "compound": false,
-      "length": 10,
+      "length": 8,
       "sentenceCount": 1,
       "theme": null,
       "combinable": false,
@@ -11709,11 +11812,11 @@
   },
   {
     "id": "H-347",
-    "source": "おばあさんが むらで くらす。",
+    "source": "むらの ひろばで あそぶ。",
     "targets": [
       [
-        7,
-        9,
+        0,
+        2,
         "村"
       ]
     ],
@@ -11731,7 +11834,7 @@
       ],
       "spanCount": 1,
       "compound": false,
-      "length": 12,
+      "length": 10,
       "sentenceCount": 1,
       "theme": null,
       "combinable": false,
@@ -12946,7 +13049,7 @@
   },
   {
     "id": "H-383",
-    "source": "まちを バスが はしる。",
+    "source": "まちの ちずを ひろげる。",
     "targets": [
       [
         0,
@@ -12968,7 +13071,7 @@
       ],
       "spanCount": 1,
       "compound": false,
-      "length": 9,
+      "length": 10,
       "sentenceCount": 1,
       "theme": null,
       "combinable": false,
@@ -13177,7 +13280,7 @@
   },
   {
     "id": "H-390",
-    "source": "たで カエルが なく。",
+    "source": "たうえを てつだう。",
     "targets": [
       [
         0,
@@ -13357,7 +13460,7 @@
   },
   {
     "id": "H-395",
-    "source": "しろい はとが たつ。",
+    "source": "しろい はとが きに とまる。",
     "targets": [
       [
         0,
@@ -13367,17 +13470,16 @@
       [
         8,
         9,
-        "立"
+        "木"
       ]
     ],
     "okurigana": [
-      0,
-      8
+      0
     ],
     "attributes": {
       "kanji": [
         "白",
-        "立"
+        "木"
       ],
       "readings": [
         {
@@ -13386,14 +13488,14 @@
           "type": null
         },
         {
-          "text": "た",
-          "kanji": "立",
+          "text": "き",
+          "kanji": "木",
           "type": null
         }
       ],
       "spanCount": 2,
       "compound": false,
-      "length": 8,
+      "length": 11,
       "sentenceCount": 1,
       "theme": null,
       "combinable": false,
@@ -14258,7 +14360,7 @@
   },
   {
     "id": "H-421",
-    "source": "きんぎょではなく めだかを かう。",
+    "source": "きんぎょが すいそうを およぐ。",
     "targets": [
       [
         0,
@@ -14280,7 +14382,7 @@
       ],
       "spanCount": 1,
       "compound": false,
-      "length": 14,
+      "length": 13,
       "sentenceCount": 1,
       "theme": null,
       "combinable": false,
@@ -14450,7 +14552,7 @@
   },
   {
     "id": "H-427",
-    "source": "ろうかから あしおとが きこえる。",
+    "source": "うしろから あしおとが きこえる。",
     "targets": [
       [
         6,
@@ -16108,11 +16210,11 @@
   },
   {
     "id": "H-476",
-    "source": "おまつりで ひとでが おおい。",
+    "source": "おまつりは すごい ひとでだ。",
     "targets": [
       [
-        6,
-        9,
+        10,
+        13,
         "人出"
       ]
     ],
@@ -16151,14 +16253,22 @@
         5,
         6,
         "子"
+      ],
+      [
+        10,
+        11,
+        "見"
       ]
     ],
-    "okurigana": [],
+    "okurigana": [
+      10
+    ],
     "attributes": {
       "kanji": [
         "大",
         "人",
-        "子"
+        "子",
+        "見"
       ],
       "readings": [
         {
@@ -16170,9 +16280,14 @@
           "text": "こ",
           "kanji": "子",
           "type": null
+        },
+        {
+          "text": "み",
+          "kanji": "見",
+          "type": null
         }
       ],
-      "spanCount": 2,
+      "spanCount": 3,
       "compound": true,
       "length": 12,
       "sentenceCount": 1,
@@ -17137,7 +17252,7 @@
   },
   {
     "id": "H-506",
-    "source": "こうちょうせんせいが はなす。",
+    "source": "こうちょうせんせいの はなしを きく。",
     "targets": [
       [
         0,
@@ -17171,7 +17286,7 @@
       ],
       "spanCount": 2,
       "compound": true,
-      "length": 13,
+      "length": 16,
       "sentenceCount": 1,
       "theme": null,
       "combinable": false,
@@ -18602,7 +18717,7 @@
   },
   {
     "id": "H-549",
-    "source": "げつようびに ピアノを ならう。",
+    "source": "げつようびに スイミングへ いく。",
     "targets": [
       [
         0,
@@ -18635,7 +18750,7 @@
       ],
       "spanCount": 2,
       "compound": false,
-      "length": 13,
+      "length": 14,
       "sentenceCount": 1,
       "theme": null,
       "combinable": false,
@@ -19618,7 +19733,7 @@
   },
   {
     "id": "H-578",
-    "source": "じんこうが おおい まちだ。",
+    "source": "じんこうが おおい まちに すむ。",
     "targets": [
       [
         0,
@@ -19652,7 +19767,7 @@
       ],
       "spanCount": 2,
       "compound": true,
-      "length": 11,
+      "length": 13,
       "sentenceCount": 1,
       "theme": null,
       "combinable": false,
@@ -19977,31 +20092,29 @@
   },
   {
     "id": "H-588",
-    "source": "まるい テーブルを かこむ。",
+    "source": "コンパスで えんを かく。",
     "targets": [
       [
-        0,
-        2,
+        6,
+        8,
         "円"
       ]
     ],
-    "okurigana": [
-      0
-    ],
+    "okurigana": [],
     "attributes": {
       "kanji": [
         "円"
       ],
       "readings": [
         {
-          "text": "まる",
+          "text": "えん",
           "kanji": "円",
           "type": null
         }
       ],
       "spanCount": 1,
       "compound": false,
-      "length": 11,
+      "length": 10,
       "sentenceCount": 1,
       "theme": null,
       "combinable": false,
@@ -20936,7 +21049,7 @@
   },
   {
     "id": "H-616",
-    "source": "たけうまで あるく れんしゅうを する。",
+    "source": "たけで かごを あむ。",
     "targets": [
       [
         0,
@@ -20958,7 +21071,7 @@
       ],
       "spanCount": 1,
       "compound": false,
-      "length": 16,
+      "length": 8,
       "sentenceCount": 1,
       "theme": null,
       "combinable": false,
@@ -21417,16 +21530,16 @@
   },
   {
     "id": "H-630",
-    "source": "いすから たつ。",
+    "source": "ベッドの そばに たつ。",
     "targets": [
       [
-        5,
-        6,
+        9,
+        10,
         "立"
       ]
     ],
     "okurigana": [
-      5
+      9
     ],
     "attributes": {
       "kanji": [
@@ -21441,7 +21554,7 @@
       ],
       "spanCount": 1,
       "compound": false,
-      "length": 6,
+      "length": 9,
       "sentenceCount": 1,
       "theme": null,
       "combinable": false,
@@ -21825,7 +21938,7 @@
   },
   {
     "id": "H-642",
-    "source": "いちがつに おもちを たべる。",
+    "source": "いちがつに ゆきだるまを つくる。",
     "targets": [
       [
         0,
@@ -21848,7 +21961,7 @@
       ],
       "spanCount": 1,
       "compound": true,
-      "length": 12,
+      "length": 14,
       "sentenceCount": 1,
       "theme": null,
       "combinable": false,
