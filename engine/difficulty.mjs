@@ -15,7 +15,7 @@ function rawDifficulty(q,parts=[q]){
  return {score,level:Math.min(20,1+Math.floor(score/5)),factors,provisional:parts.some(p=>p.attributes?.reviewStatus!=="approved"||!Number.isFinite(p.attributes?.contextDifficulty)||(p.attributes?.readings||[]).some(x=>!Number.isFinite(x.difficulty)))};
 }
 
-export const levelBands=[[1,1,8,20],[1,1,8,22],[1,2,8,24],[1,2,8,25],[1,2,10,26],[1,3,10,28],[2,3,12,30],[2,3,12,32],[2,4,14,34],[2,4,14,36],[3,4,16,38],[3,4,18,40],[3,5,20,42],[3,5,20,44],[4,5,22,46],[4,5,24,48],[4,6,26,50],[5,6,28,50],[5,7,30,50],[6,8,32,50]];
+export const levelBands=[[1,1,4,20],[1,1,4,22],[1,2,4,24],[1,3,4,25],[1,2,10,26],[1,3,10,28],[2,3,12,30],[2,3,12,32],[2,4,14,34],[2,4,14,36],[3,4,16,38],[3,4,18,40],[3,5,20,42],[3,5,20,44],[4,5,22,46],[4,5,24,48],[4,6,26,50],[5,6,28,50],[5,7,30,50],[6,8,32,50]];
 
 export function structuralLevels(q){
  const n=q.targets.length,len=q.source.replace(/[\s、。！？]/g,"").length;
@@ -27,4 +27,4 @@ export function rateDifficulty(q,parts=[q]){
  const index=Math.min(levels.length-1,Math.floor(linguistic*levels.length));
  return {...raw,rawLevel:raw.level,level:levels[index]??null,structuralLevels:levels,linguisticScore:linguistic*100,provisional:true};
 }
-export function eligibleLevel(q,l,parts=[q]){return rateDifficulty(q,parts).level===l;}
+export function eligibleLevel(q,l,parts=[q]){return l!==null&&rateDifficulty(q,parts).level===l;}
