@@ -10213,11 +10213,11 @@
   },
   {
     "id": "H-303",
-    "source": "ぽつぽつと あめが ふる。",
+    "source": "かさに あめが あたる。",
     "targets": [
       [
+        4,
         6,
-        8,
         "雨"
       ]
     ],
@@ -10235,12 +10235,11 @@
       ],
       "spanCount": 1,
       "compound": false,
-      "length": 10,
+      "length": 9,
       "sentenceCount": 1,
       "theme": null,
       "combinable": false,
-      "reviewStatus": "flagged",
-      "reviewReason": "duplicate source"
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -10307,7 +10306,7 @@
   },
   {
     "id": "H-306",
-    "source": "ピアノの おとが ひびく。",
+    "source": "ラッパの おとが ひびく。",
     "targets": [
       [
         5,
@@ -10333,8 +10332,7 @@
       "sentenceCount": 1,
       "theme": null,
       "combinable": false,
-      "reviewStatus": "flagged",
-      "reviewReason": "duplicate source"
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -10803,34 +10801,44 @@
   },
   {
     "id": "H-321",
-    "source": "みんなで やまに のぼった。",
+    "source": "やまの うえで おにぎりを たべる。",
     "targets": [
       [
-        5,
-        7,
+        0,
+        2,
         "山"
+      ],
+      [
+        4,
+        6,
+        "上"
       ]
     ],
     "okurigana": [],
     "attributes": {
       "kanji": [
-        "山"
+        "山",
+        "上"
       ],
       "readings": [
         {
           "text": "やま",
           "kanji": "山",
           "type": null
+        },
+        {
+          "text": "うえ",
+          "kanji": "上",
+          "type": null
         }
       ],
-      "spanCount": 1,
+      "spanCount": 2,
       "compound": false,
-      "length": 11,
+      "length": 14,
       "sentenceCount": 1,
       "theme": null,
       "combinable": false,
-      "reviewStatus": "flagged",
-      "reviewReason": "上る conversion omitted"
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -11184,16 +11192,16 @@
   },
   {
     "id": "H-332",
-    "source": "ピアノが じょうずな おんなのこだ。",
+    "source": "その おんなのこは バレエを ならう。",
     "targets": [
       [
-        11,
-        14,
+        3,
+        6,
         "女"
       ],
       [
-        15,
-        16,
+        7,
+        8,
         "子"
       ]
     ],
@@ -11221,8 +11229,7 @@
       "sentenceCount": 1,
       "theme": null,
       "combinable": false,
-      "reviewStatus": "flagged",
-      "reviewReason": "上手 conversion omitted"
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -11449,11 +11456,11 @@
   },
   {
     "id": "H-340",
-    "source": "さらさらと かわが ながれる。",
+    "source": "かわに ボートが うかぶ。",
     "targets": [
       [
-        6,
-        8,
+        0,
+        2,
         "川"
       ]
     ],
@@ -11471,12 +11478,11 @@
       ],
       "spanCount": 1,
       "compound": false,
-      "length": 12,
+      "length": 10,
       "sentenceCount": 1,
       "theme": null,
       "combinable": false,
-      "reviewStatus": "flagged",
-      "reviewReason": "duplicate source"
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -11588,11 +11594,11 @@
   },
   {
     "id": "H-344",
-    "source": "ヤギが くさを たべる。",
+    "source": "ヒツジが くさを たべる。",
     "targets": [
       [
-        4,
-        6,
+        5,
+        7,
         "草"
       ]
     ],
@@ -11610,12 +11616,11 @@
       ],
       "spanCount": 1,
       "compound": false,
-      "length": 9,
+      "length": 10,
       "sentenceCount": 1,
       "theme": null,
       "combinable": false,
-      "reviewStatus": "flagged",
-      "reviewReason": "duplicate source"
+      "reviewStatus": "provisional"
     }
   },
   {
