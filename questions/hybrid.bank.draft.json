@@ -15679,8 +15679,13 @@
     "targets": [
       [
         4,
+        6,
+        "竹"
+      ],
+      [
+        7,
         8,
-        "竹の子"
+        "子"
       ]
     ],
     "okurigana": [],
@@ -15691,19 +15696,26 @@
       ],
       "readings": [
         {
-          "text": "たけのこ",
-          "kanji": "竹の子",
+          "text": "たけ",
+          "kanji": "竹",
+          "type": null
+        },
+        {
+          "text": "こ",
+          "kanji": "子",
           "type": null
         }
       ],
-      "spanCount": 1,
-      "compound": true,
+      "spanCount": 2,
+      "compound": false,
       "length": 11,
       "sentenceCount": 1,
       "theme": null,
       "combinable": false,
-      "reviewStatus": "flagged",
-      "reviewReason": "mixed kana target requires keyboard support"
+      "reviewStatus": "provisional",
+      "lexicalCompounds": [
+        "竹の子"
+      ]
     }
   },
   {
@@ -16871,8 +16883,13 @@
     "targets": [
       [
         2,
+        3,
+        "日"
+      ],
+      [
+        4,
         5,
-        "日の出"
+        "出"
       ],
       [
         7,
@@ -16891,8 +16908,13 @@
       ],
       "readings": [
         {
-          "text": "ひので",
-          "kanji": "日の出",
+          "text": "ひ",
+          "kanji": "日",
+          "type": null
+        },
+        {
+          "text": "で",
+          "kanji": "出",
           "type": null
         },
         {
@@ -16901,14 +16923,16 @@
           "type": null
         }
       ],
-      "spanCount": 2,
-      "compound": true,
+      "spanCount": 3,
+      "compound": false,
       "length": 8,
       "sentenceCount": 1,
       "theme": null,
       "combinable": false,
-      "reviewStatus": "flagged",
-      "reviewReason": "mixed kana target requires keyboard support"
+      "reviewStatus": "provisional",
+      "lexicalCompounds": [
+        "日の出"
+      ]
     }
   }
 ]
