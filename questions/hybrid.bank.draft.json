@@ -1195,7 +1195,7 @@
   {
     "id": "L01-038",
     "level": 1,
-    "source": "つくえの うえに えんぴつが ある。",
+    "source": "つくえの うえに ノートが ある。",
     "targets": [
       [
         5,
@@ -1212,17 +1212,16 @@
         {
           "text": "うえ",
           "kanji": "上",
-          "type": "訓"
+          "type": null
         }
       ],
       "spanCount": 1,
       "compound": false,
-      "length": 14,
+      "length": 13,
       "sentenceCount": 1,
-      "theme": "位置・形",
+      "theme": null,
       "combinable": false,
-      "reviewStatus": "flagged",
-      "reviewNote": "鉛筆の表記確認"
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -1426,34 +1425,47 @@
   {
     "id": "L01-045",
     "level": 1,
-    "source": "ゆっくりと ゆうがたに なる。",
+    "source": "まどから ゆうひが みえる。",
     "targets": [
       [
-        6,
+        5,
         8,
-        "夕"
+        "夕日"
+      ],
+      [
+        10,
+        11,
+        "見"
       ]
     ],
-    "okurigana": [],
+    "okurigana": [
+      10
+    ],
     "attributes": {
       "kanji": [
-        "夕"
+        "夕",
+        "日",
+        "見"
       ],
       "readings": [
         {
-          "text": "ゆう",
-          "kanji": "夕",
-          "type": "訓"
+          "text": "ゆうひ",
+          "kanji": "夕日",
+          "type": null
+        },
+        {
+          "text": "み",
+          "kanji": "見",
+          "type": null
         }
       ],
-      "spanCount": 1,
-      "compound": false,
-      "length": 12,
+      "spanCount": 2,
+      "compound": true,
+      "length": 11,
       "sentenceCount": 1,
-      "theme": "自然",
+      "theme": null,
       "combinable": false,
-      "reviewStatus": "flagged",
-      "reviewNote": "夕方の混在"
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -2042,7 +2054,7 @@
   {
     "id": "L01-064",
     "level": 1,
-    "source": "おさらに いちごが ふたつ ある。",
+    "source": "おさらに みかんが ふたつ ある。",
     "targets": [
       [
         10,
@@ -2059,17 +2071,16 @@
         {
           "text": "ふた",
           "kanji": "二",
-          "type": "訓"
+          "type": null
         }
       ],
       "spanCount": 1,
       "compound": false,
       "length": 13,
       "sentenceCount": 1,
-      "theme": "数量",
+      "theme": null,
       "combinable": false,
-      "reviewStatus": "flagged",
-      "reviewNote": "いちごの表記確認"
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -4294,11 +4305,11 @@
   {
     "id": "L02-034",
     "level": 2,
-    "source": "クッキーが じゅうまい ある。",
+    "source": "おさらに クッキーが じっこ ある。",
     "targets": [
       [
-        6,
-        9,
+        11,
+        13,
         "十"
       ]
     ],
@@ -4309,19 +4320,18 @@
       ],
       "readings": [
         {
-          "text": "じゅう",
+          "text": "じっ",
           "kanji": "十",
-          "type": "音"
+          "type": null
         }
       ],
       "spanCount": 1,
       "compound": false,
-      "length": 12,
+      "length": 14,
       "sentenceCount": 1,
-      "theme": "数量",
+      "theme": null,
       "combinable": false,
-      "reviewStatus": "flagged",
-      "reviewNote": "十枚の読み確認"
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -4555,16 +4565,16 @@
   {
     "id": "L02-042",
     "level": 2,
-    "source": "この やりかたは ただしい。",
+    "source": "テストの こたえは ただしい。",
     "targets": [
       [
-        9,
-        11,
+        10,
+        12,
         "正"
       ]
     ],
     "okurigana": [
-      9
+      10
     ],
     "attributes": {
       "kanji": [
@@ -4574,17 +4584,16 @@
         {
           "text": "ただ",
           "kanji": "正",
-          "type": "訓"
+          "type": null
         }
       ],
       "spanCount": 1,
       "compound": false,
-      "length": 11,
+      "length": 12,
       "sentenceCount": 1,
-      "theme": "動作・状態",
+      "theme": null,
       "combinable": false,
-      "reviewStatus": "flagged",
-      "reviewNote": "やり方の表記確認"
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -4658,34 +4667,45 @@
   {
     "id": "L02-045",
     "level": 2,
-    "source": "もうすぐ ゆうがたに なる。",
+    "source": "やまに ゆうひが しずむ。",
     "targets": [
       [
-        5,
+        0,
+        2,
+        "山"
+      ],
+      [
+        4,
         7,
-        "夕"
+        "夕日"
       ]
     ],
     "okurigana": [],
     "attributes": {
       "kanji": [
-        "夕"
+        "山",
+        "夕",
+        "日"
       ],
       "readings": [
         {
-          "text": "ゆう",
-          "kanji": "夕",
-          "type": "訓"
+          "text": "やま",
+          "kanji": "山",
+          "type": null
+        },
+        {
+          "text": "ゆうひ",
+          "kanji": "夕日",
+          "type": null
         }
       ],
-      "spanCount": 1,
-      "compound": false,
-      "length": 11,
+      "spanCount": 2,
+      "compound": true,
+      "length": 10,
       "sentenceCount": 1,
-      "theme": "自然",
+      "theme": null,
       "combinable": false,
-      "reviewStatus": "flagged",
-      "reviewNote": "夕方の混在"
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -4885,64 +4905,103 @@
   },
   {
     "id": "H-152",
-    "source": "きれいな ゆうやけだ。",
+    "source": "ゆうひで そらが あかく なる。",
     "targets": [
+      [
+        0,
+        3,
+        "夕日"
+      ],
       [
         5,
         7,
-        "夕"
+        "空"
+      ],
+      [
+        9,
+        11,
+        "赤"
       ]
     ],
-    "okurigana": [],
+    "okurigana": [
+      9
+    ],
     "attributes": {
       "kanji": [
-        "夕"
+        "夕",
+        "日",
+        "空",
+        "赤"
       ],
       "readings": [
         {
-          "text": "ゆう",
-          "kanji": "夕",
+          "text": "ゆうひ",
+          "kanji": "夕日",
+          "type": null
+        },
+        {
+          "text": "そら",
+          "kanji": "空",
+          "type": null
+        },
+        {
+          "text": "あか",
+          "kanji": "赤",
           "type": null
         }
       ],
-      "spanCount": 1,
-      "compound": false,
-      "length": 9,
+      "spanCount": 3,
+      "compound": true,
+      "length": 12,
       "sentenceCount": 1,
       "theme": null,
       "combinable": false,
-      "reviewStatus": "flagged"
+      "reviewStatus": "provisional"
     }
   },
   {
     "id": "H-153",
-    "source": "きょうは ゆうがたまで あそぶ。",
+    "source": "ゆうひを みながら かえる。",
     "targets": [
       [
+        0,
+        3,
+        "夕日"
+      ],
+      [
         5,
-        7,
-        "夕"
+        6,
+        "見"
       ]
     ],
-    "okurigana": [],
+    "okurigana": [
+      5
+    ],
     "attributes": {
       "kanji": [
-        "夕"
+        "夕",
+        "日",
+        "見"
       ],
       "readings": [
         {
-          "text": "ゆう",
-          "kanji": "夕",
+          "text": "ゆうひ",
+          "kanji": "夕日",
+          "type": null
+        },
+        {
+          "text": "み",
+          "kanji": "見",
           "type": null
         }
       ],
-      "spanCount": 1,
-      "compound": false,
-      "length": 13,
+      "spanCount": 2,
+      "compound": true,
+      "length": 11,
       "sentenceCount": 1,
       "theme": null,
       "combinable": false,
-      "reviewStatus": "flagged"
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -5897,43 +5956,34 @@
   },
   {
     "id": "H-183",
-    "source": "きょうは にちようびだ。",
+    "source": "きょうは みっか です。",
     "targets": [
       [
         5,
-        7,
-        "日"
-      ],
-      [
-        9,
-        10,
-        "日"
+        8,
+        "三日"
       ]
     ],
     "okurigana": [],
     "attributes": {
       "kanji": [
+        "三",
         "日"
       ],
       "readings": [
         {
-          "text": "にち",
-          "kanji": "日",
-          "type": null
-        },
-        {
-          "text": "び",
-          "kanji": "日",
+          "text": "みっか",
+          "kanji": "三日",
           "type": null
         }
       ],
-      "spanCount": 2,
-      "compound": false,
-      "length": 10,
+      "spanCount": 1,
+      "compound": true,
+      "length": 9,
       "sentenceCount": 1,
       "theme": null,
       "combinable": false,
-      "reviewStatus": "flagged"
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -6035,33 +6085,34 @@
   },
   {
     "id": "H-187",
-    "source": "きょねんは プールで およいだ。",
+    "source": "ことしで しちねんに なる。",
     "targets": [
       [
-        2,
-        4,
-        "年"
+        5,
+        9,
+        "七年"
       ]
     ],
     "okurigana": [],
     "attributes": {
       "kanji": [
+        "七",
         "年"
       ],
       "readings": [
         {
-          "text": "ねん",
-          "kanji": "年",
+          "text": "しちねん",
+          "kanji": "七年",
           "type": null
         }
       ],
       "spanCount": 1,
-      "compound": false,
-      "length": 13,
+      "compound": true,
+      "length": 11,
       "sentenceCount": 1,
       "theme": null,
       "combinable": false,
-      "reviewStatus": "flagged"
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -6454,34 +6505,33 @@
   },
   {
     "id": "H-200",
-    "source": "カードに なまえを かく。",
+    "source": "この うさぎの なは ミミだ。",
     "targets": [
       [
-        5,
         8,
-        "名前"
+        9,
+        "名"
       ]
     ],
     "okurigana": [],
     "attributes": {
       "kanji": [
-        "名",
-        "前"
+        "名"
       ],
       "readings": [
         {
-          "text": "なまえ",
-          "kanji": "名前",
+          "text": "な",
+          "kanji": "名",
           "type": null
         }
       ],
       "spanCount": 1,
-      "compound": true,
-      "length": 10,
+      "compound": false,
+      "length": 11,
       "sentenceCount": 1,
       "theme": null,
       "combinable": false,
-      "reviewStatus": "flagged"
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -6971,16 +7021,16 @@
   },
   {
     "id": "H-216",
-    "source": "ビーだまを ななつ ひろう。",
+    "source": "かごに たまが ななつ ある。",
     "targets": [
       [
-        2,
         4,
+        6,
         "玉"
       ],
       [
-        6,
         8,
+        10,
         "七"
       ]
     ],
@@ -6992,7 +7042,7 @@
       ],
       "readings": [
         {
-          "text": "だま",
+          "text": "たま",
           "kanji": "玉",
           "type": null
         },
@@ -7008,7 +7058,7 @@
       "sentenceCount": 1,
       "theme": null,
       "combinable": false,
-      "reviewStatus": "flagged"
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -7753,11 +7803,11 @@
   },
   {
     "id": "H-240",
-    "source": "えんぴつを ろっぽん かう。",
+    "source": "ペンを ろっぽん かう。",
     "targets": [
       [
-        6,
-        10,
+        4,
+        8,
         "六本"
       ]
     ],
@@ -7776,11 +7826,11 @@
       ],
       "spanCount": 1,
       "compound": true,
-      "length": 11,
+      "length": 9,
       "sentenceCount": 1,
       "theme": null,
       "combinable": false,
-      "reviewStatus": "flagged"
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -8420,11 +8470,11 @@
   },
   {
     "id": "H-259",
-    "source": "バスが ごだい ならんでいる。",
+    "source": "コップが いつつ ならんでいる。",
     "targets": [
       [
-        4,
         5,
+        7,
         "五"
       ]
     ],
@@ -8435,19 +8485,18 @@
       ],
       "readings": [
         {
-          "text": "ご",
+          "text": "いつ",
           "kanji": "五",
           "type": null
         }
       ],
       "spanCount": 1,
       "compound": false,
-      "length": 12,
+      "length": 13,
       "sentenceCount": 1,
       "theme": null,
       "combinable": false,
-      "reviewStatus": "flagged",
-      "reviewReason": "partial counter"
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -8516,7 +8565,7 @@
   },
   {
     "id": "H-262",
-    "source": "シールを とお かぞえる。",
+    "source": "シールを じっこ はる。",
     "targets": [
       [
         5,
@@ -8531,19 +8580,18 @@
       ],
       "readings": [
         {
-          "text": "とお",
+          "text": "じっ",
           "kanji": "十",
           "type": null
         }
       ],
       "spanCount": 1,
       "compound": false,
-      "length": 10,
+      "length": 9,
       "sentenceCount": 1,
       "theme": null,
       "combinable": false,
-      "reviewStatus": "flagged",
-      "reviewReason": "unnatural counter"
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -9201,13 +9249,21 @@
         10,
         11,
         "日"
+      ],
+      [
+        13,
+        15,
+        "上"
       ]
     ],
-    "okurigana": [],
+    "okurigana": [
+      13
+    ],
     "attributes": {
       "kanji": [
         "山",
-        "日"
+        "日",
+        "上"
       ],
       "readings": [
         {
@@ -9219,16 +9275,20 @@
           "text": "ひ",
           "kanji": "日",
           "type": null
+        },
+        {
+          "text": "のぼ",
+          "kanji": "上",
+          "type": null
         }
       ],
-      "spanCount": 2,
+      "spanCount": 3,
       "compound": false,
       "length": 13,
       "sentenceCount": 1,
       "theme": null,
       "combinable": false,
-      "reviewStatus": "flagged",
-      "reviewReason": "上る conversion omitted"
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -9575,16 +9635,16 @@
   },
   {
     "id": "H-288",
-    "source": "かいがらを みっつ ひろう。",
+    "source": "すなはまに かいが みっつ ある。",
     "targets": [
-      [
-        0,
-        2,
-        "貝"
-      ],
       [
         6,
         8,
+        "貝"
+      ],
+      [
+        10,
+        12,
         "三"
       ]
     ],
@@ -9608,12 +9668,11 @@
       ],
       "spanCount": 2,
       "compound": false,
-      "length": 11,
+      "length": 13,
       "sentenceCount": 1,
       "theme": null,
       "combinable": false,
-      "reviewStatus": "flagged",
-      "reviewReason": "partial compound"
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -9764,34 +9823,34 @@
   },
   {
     "id": "H-293",
-    "source": "ボールを りょうてで もつ。",
+    "source": "ボールを みぎてで もつ。",
     "targets": [
       [
+        5,
         8,
-        9,
-        "手"
+        "右手"
       ]
     ],
     "okurigana": [],
     "attributes": {
       "kanji": [
+        "右",
         "手"
       ],
       "readings": [
         {
-          "text": "て",
-          "kanji": "手",
+          "text": "みぎて",
+          "kanji": "右手",
           "type": null
         }
       ],
       "spanCount": 1,
-      "compound": false,
-      "length": 11,
+      "compound": true,
+      "length": 10,
       "sentenceCount": 1,
       "theme": null,
       "combinable": false,
-      "reviewStatus": "flagged",
-      "reviewReason": "partial compound"
+      "reviewStatus": "provisional"
     }
   },
   {
@@ -9861,6 +9920,11 @@
     "source": "あかちゃんが ひとりで たつ。",
     "targets": [
       [
+        0,
+        2,
+        "赤"
+      ],
+      [
         7,
         10,
         "一人"
@@ -9876,11 +9940,17 @@
     ],
     "attributes": {
       "kanji": [
+        "赤",
         "一",
         "人",
         "立"
       ],
       "readings": [
+        {
+          "text": "あか",
+          "kanji": "赤",
+          "type": null
+        },
         {
           "text": "ひとり",
           "kanji": "一人",
@@ -9892,14 +9962,13 @@
           "type": null
         }
       ],
-      "spanCount": 2,
+      "spanCount": 3,
       "compound": true,
       "length": 12,
       "sentenceCount": 1,
       "theme": null,
       "combinable": false,
-      "reviewStatus": "flagged",
-      "reviewReason": "赤 conversion omitted"
+      "reviewStatus": "provisional"
     }
   },
   {
