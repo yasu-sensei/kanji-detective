@@ -142,3 +142,6 @@ v0.1 基本変換と判定。以降ヒント、コース、出題、評価、保
 ## v0.32 分類二次精査
 - 分類ドラフト650問の音訓5箇所、複合語123問、送り仮名1問を修正。送り仮名対象131問。テーマを正解文ベースで再推定。単独難易度 Lv1:319,Lv2:209,Lv3:75,Lv4:23,Lv5:18,Lv6:6。
 - 明示的な結合候補15組を combinationCandidates に記録。漢字重複・50文字制限を検査済み。ただし文脈の最終確認前であり combinable=false を維持。エンジンは候補リスト未対応。読みの辞書照合、複合語の範囲対応、送り仮名・場面の全件人手確認は未完了。元の問題バンクは変更なし。
+
+## v0.33 厳格難易度制御（開発用）
+- 20段階の変換数・文字数・評価点一致を必須化。結合は相互承認IDのみ。各役割の目標レベルを厳守し、不足時はセットを返さず明示的エラー状態。現行評価式の上限・分類との整合は要再設計。検証結果：{"counts":[315,168,73,21,9,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0],"hc":[315,168,75,21,9,8,0,0,2,0,0,0,0,0,0,0,0,0,0,0],"tests":[[1,"ok",null],[2,"ok",null],[3,"ok",null],[4,"ok",null],[5,"ok",null],[6,"insufficient_level_materials",7],[7,"insufficient_level_materials",7],[8,"insufficient_level_materials",7],[9,"insufficient_level_materials",8],[10,"insufficient_level_materials",9],[11,"insufficient_level_materials",10],[12,"insufficient_level_materials",11],[13,"insufficient_level_materials",12],[14,"insufficient_level_materials",13],[15,"insufficient_level_materials",14],[16,"insufficient_level_materials",15],[17,"insufficient_level_materials",16],[18,"insufficient_level_materials",17],[19,"insufficient_level_materials",18],[20,"insufficient_level_materials",19]]}。ゲーム本体・シミュレーター未統合、網羅保証未完了。
