@@ -1,0 +1,1679 @@
+[
+  {
+    "id": "H-301",
+    "source": "おさらから ひとつ えらぶ。",
+    "targets": [
+      [
+        6,
+        8,
+        "一"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "一"
+      ],
+      "readings": [
+        {
+          "text": "ひと",
+          "kanji": "一",
+          "type": null
+        }
+      ],
+      "spanCount": 1,
+      "compound": false,
+      "length": 11,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "provisional"
+    }
+  },
+  {
+    "id": "H-302",
+    "source": "うさぎが みぎを むく。",
+    "targets": [
+      [
+        5,
+        7,
+        "右"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "右"
+      ],
+      "readings": [
+        {
+          "text": "みぎ",
+          "kanji": "右",
+          "type": null
+        }
+      ],
+      "spanCount": 1,
+      "compound": false,
+      "length": 9,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "provisional"
+    }
+  },
+  {
+    "id": "H-303",
+    "source": "ぽつぽつと あめが ふる。",
+    "targets": [
+      [
+        6,
+        8,
+        "雨"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "雨"
+      ],
+      "readings": [
+        {
+          "text": "あめ",
+          "kanji": "雨",
+          "type": null
+        }
+      ],
+      "spanCount": 1,
+      "compound": false,
+      "length": 10,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "flagged",
+      "reviewReason": "duplicate source"
+    }
+  },
+  {
+    "id": "H-304",
+    "source": "かぶとを かぶった おうさまだ。",
+    "targets": [
+      [
+        10,
+        12,
+        "王"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "王"
+      ],
+      "readings": [
+        {
+          "text": "おう",
+          "kanji": "王",
+          "type": null
+        }
+      ],
+      "spanCount": 1,
+      "compound": false,
+      "length": 13,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "provisional"
+    }
+  },
+  {
+    "id": "H-305",
+    "source": "ライオンは どうぶつの おうだ。",
+    "targets": [
+      [
+        12,
+        14,
+        "王"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "王"
+      ],
+      "readings": [
+        {
+          "text": "おう",
+          "kanji": "王",
+          "type": null
+        }
+      ],
+      "spanCount": 1,
+      "compound": false,
+      "length": 13,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "provisional"
+    }
+  },
+  {
+    "id": "H-306",
+    "source": "ピアノの おとが ひびく。",
+    "targets": [
+      [
+        5,
+        7,
+        "音"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "音"
+      ],
+      "readings": [
+        {
+          "text": "おと",
+          "kanji": "音",
+          "type": null
+        }
+      ],
+      "spanCount": 1,
+      "compound": false,
+      "length": 10,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "flagged",
+      "reviewReason": "duplicate source"
+    }
+  },
+  {
+    "id": "H-307",
+    "source": "たいこの おとが きこえる。",
+    "targets": [
+      [
+        5,
+        7,
+        "音"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "音"
+      ],
+      "readings": [
+        {
+          "text": "おと",
+          "kanji": "音",
+          "type": null
+        }
+      ],
+      "spanCount": 1,
+      "compound": false,
+      "length": 11,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "provisional"
+    }
+  },
+  {
+    "id": "H-308",
+    "source": "コンロの ひを けす。",
+    "targets": [
+      [
+        5,
+        6,
+        "火"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "火"
+      ],
+      "readings": [
+        {
+          "text": "ひ",
+          "kanji": "火",
+          "type": null
+        }
+      ],
+      "spanCount": 1,
+      "compound": false,
+      "length": 8,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "provisional"
+    }
+  },
+  {
+    "id": "H-309",
+    "source": "すなはまに かいが ある。",
+    "targets": [
+      [
+        6,
+        8,
+        "貝"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "貝"
+      ],
+      "readings": [
+        {
+          "text": "かい",
+          "kanji": "貝",
+          "type": null
+        }
+      ],
+      "spanCount": 1,
+      "compound": false,
+      "length": 10,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "provisional"
+    }
+  },
+  {
+    "id": "H-310",
+    "source": "きょうも がっこうへ むかう。",
+    "targets": [
+      [
+        5,
+        9,
+        "学校"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "学",
+        "校"
+      ],
+      "readings": [
+        {
+          "text": "がっこう",
+          "kanji": "学校",
+          "type": null
+        }
+      ],
+      "spanCount": 1,
+      "compound": true,
+      "length": 12,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "provisional"
+    }
+  },
+  {
+    "id": "H-311",
+    "source": "ランドセルを もって がっこうへ いく。",
+    "targets": [
+      [
+        11,
+        15,
+        "学校"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "学",
+        "校"
+      ],
+      "readings": [
+        {
+          "text": "がっこう",
+          "kanji": "学校",
+          "type": null
+        }
+      ],
+      "spanCount": 1,
+      "compound": true,
+      "length": 16,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "provisional"
+    }
+  },
+  {
+    "id": "H-312",
+    "source": "その ことばが きになる。",
+    "targets": [
+      [
+        8,
+        9,
+        "気"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "気"
+      ],
+      "readings": [
+        {
+          "text": "き",
+          "kanji": "気",
+          "type": null
+        }
+      ],
+      "spanCount": 1,
+      "compound": false,
+      "length": 10,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "provisional"
+    }
+  },
+  {
+    "id": "H-313",
+    "source": "コップを きゅうこ ならべる。",
+    "targets": [
+      [
+        5,
+        8,
+        "九"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "九"
+      ],
+      "readings": [
+        {
+          "text": "きゅう",
+          "kanji": "九",
+          "type": null
+        }
+      ],
+      "spanCount": 1,
+      "compound": false,
+      "length": 12,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "provisional"
+    }
+  },
+  {
+    "id": "H-314",
+    "source": "ベンチで すこし やすむ。",
+    "targets": [
+      [
+        9,
+        11,
+        "休"
+      ]
+    ],
+    "okurigana": [
+      9
+    ],
+    "attributes": {
+      "kanji": [
+        "休"
+      ],
+      "readings": [
+        {
+          "text": "やす",
+          "kanji": "休",
+          "type": null
+        }
+      ],
+      "spanCount": 1,
+      "compound": false,
+      "length": 10,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "provisional"
+    }
+  },
+  {
+    "id": "H-315",
+    "source": "きれいな たまが ころがる。",
+    "targets": [
+      [
+        5,
+        7,
+        "玉"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "玉"
+      ],
+      "readings": [
+        {
+          "text": "たま",
+          "kanji": "玉",
+          "type": null
+        }
+      ],
+      "spanCount": 1,
+      "compound": false,
+      "length": 11,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "provisional"
+    }
+  },
+  {
+    "id": "H-316",
+    "source": "ピカピカの きんメダルを もらう。",
+    "targets": [
+      [
+        6,
+        8,
+        "金"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "金"
+      ],
+      "readings": [
+        {
+          "text": "きん",
+          "kanji": "金",
+          "type": null
+        }
+      ],
+      "spanCount": 1,
+      "compound": false,
+      "length": 14,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "provisional"
+    }
+  },
+  {
+    "id": "H-317",
+    "source": "おさいふに おかねを いれる。",
+    "targets": [
+      [
+        7,
+        9,
+        "金"
+      ],
+      [
+        11,
+        12,
+        "入"
+      ]
+    ],
+    "okurigana": [
+      11
+    ],
+    "attributes": {
+      "kanji": [
+        "金",
+        "入"
+      ],
+      "readings": [
+        {
+          "text": "かね",
+          "kanji": "金",
+          "type": null
+        },
+        {
+          "text": "い",
+          "kanji": "入",
+          "type": null
+        }
+      ],
+      "spanCount": 2,
+      "compound": false,
+      "length": 12,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "provisional"
+    }
+  },
+  {
+    "id": "H-318",
+    "source": "みかんを ごこ もらった。",
+    "targets": [
+      [
+        5,
+        6,
+        "五"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "五"
+      ],
+      "readings": [
+        {
+          "text": "ご",
+          "kanji": "五",
+          "type": null
+        }
+      ],
+      "spanCount": 1,
+      "compound": false,
+      "length": 10,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "provisional"
+    }
+  },
+  {
+    "id": "H-319",
+    "source": "カバが おおきな くちを あける。",
+    "targets": [
+      [
+        4,
+        6,
+        "大"
+      ],
+      [
+        9,
+        11,
+        "口"
+      ]
+    ],
+    "okurigana": [
+      4
+    ],
+    "attributes": {
+      "kanji": [
+        "大",
+        "口"
+      ],
+      "readings": [
+        {
+          "text": "おお",
+          "kanji": "大",
+          "type": null
+        },
+        {
+          "text": "くち",
+          "kanji": "口",
+          "type": null
+        }
+      ],
+      "spanCount": 2,
+      "compound": false,
+      "length": 13,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "provisional"
+    }
+  },
+  {
+    "id": "H-320",
+    "source": "バスが ひだりへ まがる。",
+    "targets": [
+      [
+        4,
+        7,
+        "左"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "左"
+      ],
+      "readings": [
+        {
+          "text": "ひだり",
+          "kanji": "左",
+          "type": null
+        }
+      ],
+      "spanCount": 1,
+      "compound": false,
+      "length": 10,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "provisional"
+    }
+  },
+  {
+    "id": "H-321",
+    "source": "みんなで やまに のぼった。",
+    "targets": [
+      [
+        5,
+        7,
+        "山"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "山"
+      ],
+      "readings": [
+        {
+          "text": "やま",
+          "kanji": "山",
+          "type": null
+        }
+      ],
+      "spanCount": 1,
+      "compound": false,
+      "length": 11,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "flagged",
+      "reviewReason": "上る conversion omitted"
+    }
+  },
+  {
+    "id": "H-322",
+    "source": "ねこの こが ねている。",
+    "targets": [
+      [
+        4,
+        5,
+        "子"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "子"
+      ],
+      "readings": [
+        {
+          "text": "こ",
+          "kanji": "子",
+          "type": null
+        }
+      ],
+      "spanCount": 1,
+      "compound": false,
+      "length": 9,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "provisional"
+    }
+  },
+  {
+    "id": "H-323",
+    "source": "クッキーを よんこ たべる。",
+    "targets": [
+      [
+        6,
+        8,
+        "四"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "四"
+      ],
+      "readings": [
+        {
+          "text": "よん",
+          "kanji": "四",
+          "type": null
+        }
+      ],
+      "spanCount": 1,
+      "compound": false,
+      "length": 11,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "provisional"
+    }
+  },
+  {
+    "id": "H-324",
+    "source": "ボタンに いとを とおす。",
+    "targets": [
+      [
+        5,
+        7,
+        "糸"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "糸"
+      ],
+      "readings": [
+        {
+          "text": "いと",
+          "kanji": "糸",
+          "type": null
+        }
+      ],
+      "spanCount": 1,
+      "compound": false,
+      "length": 10,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "provisional"
+    }
+  },
+  {
+    "id": "H-325",
+    "source": "たこに いとを つける。",
+    "targets": [
+      [
+        4,
+        6,
+        "糸"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "糸"
+      ],
+      "readings": [
+        {
+          "text": "いと",
+          "kanji": "糸",
+          "type": null
+        }
+      ],
+      "spanCount": 1,
+      "compound": false,
+      "length": 9,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "provisional"
+    }
+  },
+  {
+    "id": "H-326",
+    "source": "チョークで じを かく。",
+    "targets": [
+      [
+        6,
+        7,
+        "字"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "字"
+      ],
+      "readings": [
+        {
+          "text": "じ",
+          "kanji": "字",
+          "type": null
+        }
+      ],
+      "spanCount": 1,
+      "compound": false,
+      "length": 9,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "provisional"
+    }
+  },
+  {
+    "id": "H-327",
+    "source": "ゾウは みみが おおきい。",
+    "targets": [
+      [
+        4,
+        6,
+        "耳"
+      ],
+      [
+        8,
+        10,
+        "大"
+      ]
+    ],
+    "okurigana": [
+      8
+    ],
+    "attributes": {
+      "kanji": [
+        "耳",
+        "大"
+      ],
+      "readings": [
+        {
+          "text": "みみ",
+          "kanji": "耳",
+          "type": null
+        },
+        {
+          "text": "おお",
+          "kanji": "大",
+          "type": null
+        }
+      ],
+      "spanCount": 2,
+      "compound": false,
+      "length": 10,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "provisional"
+    }
+  },
+  {
+    "id": "H-328",
+    "source": "あかい くるまが とまる。",
+    "targets": [
+      [
+        0,
+        2,
+        "赤"
+      ],
+      [
+        4,
+        7,
+        "車"
+      ]
+    ],
+    "okurigana": [
+      0
+    ],
+    "attributes": {
+      "kanji": [
+        "赤",
+        "車"
+      ],
+      "readings": [
+        {
+          "text": "あか",
+          "kanji": "赤",
+          "type": null
+        },
+        {
+          "text": "くるま",
+          "kanji": "車",
+          "type": null
+        }
+      ],
+      "spanCount": 2,
+      "compound": false,
+      "length": 10,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "provisional"
+    }
+  },
+  {
+    "id": "H-329",
+    "source": "バスの うしろを くるまが はしる。",
+    "targets": [
+      [
+        9,
+        12,
+        "車"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "車"
+      ],
+      "readings": [
+        {
+          "text": "くるま",
+          "kanji": "車",
+          "type": null
+        }
+      ],
+      "spanCount": 1,
+      "compound": false,
+      "length": 14,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "provisional"
+    }
+  },
+  {
+    "id": "H-330",
+    "source": "へやから そとに でる。",
+    "targets": [
+      [
+        9,
+        10,
+        "出"
+      ]
+    ],
+    "okurigana": [
+      9
+    ],
+    "attributes": {
+      "kanji": [
+        "出"
+      ],
+      "readings": [
+        {
+          "text": "で",
+          "kanji": "出",
+          "type": null
+        }
+      ],
+      "spanCount": 1,
+      "compound": false,
+      "length": 9,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "provisional"
+    }
+  },
+  {
+    "id": "H-331",
+    "source": "その おんなのこは ダンスが すきだ。",
+    "targets": [
+      [
+        3,
+        6,
+        "女"
+      ],
+      [
+        7,
+        8,
+        "子"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "女",
+        "子"
+      ],
+      "readings": [
+        {
+          "text": "おんな",
+          "kanji": "女",
+          "type": null
+        },
+        {
+          "text": "こ",
+          "kanji": "子",
+          "type": null
+        }
+      ],
+      "spanCount": 2,
+      "compound": false,
+      "length": 15,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "provisional"
+    }
+  },
+  {
+    "id": "H-332",
+    "source": "ピアノが じょうずな おんなのこだ。",
+    "targets": [
+      [
+        11,
+        14,
+        "女"
+      ],
+      [
+        15,
+        16,
+        "子"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "女",
+        "子"
+      ],
+      "readings": [
+        {
+          "text": "おんな",
+          "kanji": "女",
+          "type": null
+        },
+        {
+          "text": "こ",
+          "kanji": "子",
+          "type": null
+        }
+      ],
+      "spanCount": 2,
+      "compound": false,
+      "length": 15,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "flagged",
+      "reviewReason": "上手 conversion omitted"
+    }
+  },
+  {
+    "id": "H-333",
+    "source": "ちいさな ボタンを ひろう。",
+    "targets": [
+      [
+        0,
+        2,
+        "小"
+      ]
+    ],
+    "okurigana": [
+      0
+    ],
+    "attributes": {
+      "kanji": [
+        "小"
+      ],
+      "readings": [
+        {
+          "text": "ちい",
+          "kanji": "小",
+          "type": null
+        }
+      ],
+      "spanCount": 1,
+      "compound": false,
+      "length": 11,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "provisional"
+    }
+  },
+  {
+    "id": "H-334",
+    "source": "クマが もりで くらす。",
+    "targets": [
+      [
+        4,
+        6,
+        "森"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "森"
+      ],
+      "readings": [
+        {
+          "text": "もり",
+          "kanji": "森",
+          "type": null
+        }
+      ],
+      "spanCount": 1,
+      "compound": false,
+      "length": 9,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "provisional"
+    }
+  },
+  {
+    "id": "H-335",
+    "source": "バスから ひとが おりる。",
+    "targets": [
+      [
+        5,
+        7,
+        "人"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "人"
+      ],
+      "readings": [
+        {
+          "text": "ひと",
+          "kanji": "人",
+          "type": null
+        }
+      ],
+      "spanCount": 1,
+      "compound": false,
+      "length": 10,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "provisional"
+    }
+  },
+  {
+    "id": "H-336",
+    "source": "コップの みずを のむ。",
+    "targets": [
+      [
+        5,
+        7,
+        "水"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "水"
+      ],
+      "readings": [
+        {
+          "text": "みず",
+          "kanji": "水",
+          "type": null
+        }
+      ],
+      "spanCount": 1,
+      "compound": false,
+      "length": 9,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "provisional"
+    }
+  },
+  {
+    "id": "H-337",
+    "source": "あおい リボンを つける。",
+    "targets": [
+      [
+        0,
+        2,
+        "青"
+      ]
+    ],
+    "okurigana": [
+      0
+    ],
+    "attributes": {
+      "kanji": [
+        "青"
+      ],
+      "readings": [
+        {
+          "text": "あお",
+          "kanji": "青",
+          "type": null
+        }
+      ],
+      "spanCount": 1,
+      "compound": false,
+      "length": 10,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "provisional"
+    }
+  },
+  {
+    "id": "H-338",
+    "source": "いしを そっと おく。",
+    "targets": [
+      [
+        0,
+        2,
+        "石"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "石"
+      ],
+      "readings": [
+        {
+          "text": "いし",
+          "kanji": "石",
+          "type": null
+        }
+      ],
+      "spanCount": 1,
+      "compound": false,
+      "length": 8,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "provisional"
+    }
+  },
+  {
+    "id": "H-339",
+    "source": "この おもちゃは せんえん です。",
+    "targets": [
+      [
+        9,
+        13,
+        "千円"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "千",
+        "円"
+      ],
+      "readings": [
+        {
+          "text": "せんえん",
+          "kanji": "千円",
+          "type": null
+        }
+      ],
+      "spanCount": 1,
+      "compound": true,
+      "length": 13,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "provisional"
+    }
+  },
+  {
+    "id": "H-340",
+    "source": "さらさらと かわが ながれる。",
+    "targets": [
+      [
+        6,
+        8,
+        "川"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "川"
+      ],
+      "readings": [
+        {
+          "text": "かわ",
+          "kanji": "川",
+          "type": null
+        }
+      ],
+      "spanCount": 1,
+      "compound": false,
+      "length": 12,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "flagged",
+      "reviewReason": "duplicate source"
+    }
+  },
+  {
+    "id": "H-341",
+    "source": "カモが かわで およぐ。",
+    "targets": [
+      [
+        4,
+        6,
+        "川"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "川"
+      ],
+      "readings": [
+        {
+          "text": "かわ",
+          "kanji": "川",
+          "type": null
+        }
+      ],
+      "spanCount": 1,
+      "compound": false,
+      "length": 9,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "provisional"
+    }
+  },
+  {
+    "id": "H-342",
+    "source": "せんせいが ギターを ひく。",
+    "targets": [
+      [
+        0,
+        4,
+        "先生"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "先",
+        "生"
+      ],
+      "readings": [
+        {
+          "text": "せんせい",
+          "kanji": "先生",
+          "type": null
+        }
+      ],
+      "spanCount": 1,
+      "compound": true,
+      "length": 11,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "provisional"
+    }
+  },
+  {
+    "id": "H-343",
+    "source": "けさは はやく めが さめた。",
+    "targets": [
+      [
+        4,
+        6,
+        "早"
+      ],
+      [
+        8,
+        9,
+        "目"
+      ]
+    ],
+    "okurigana": [
+      4
+    ],
+    "attributes": {
+      "kanji": [
+        "早",
+        "目"
+      ],
+      "readings": [
+        {
+          "text": "はや",
+          "kanji": "早",
+          "type": null
+        },
+        {
+          "text": "め",
+          "kanji": "目",
+          "type": null
+        }
+      ],
+      "spanCount": 2,
+      "compound": false,
+      "length": 11,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "provisional"
+    }
+  },
+  {
+    "id": "H-344",
+    "source": "ヤギが くさを たべる。",
+    "targets": [
+      [
+        4,
+        6,
+        "草"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "草"
+      ],
+      "readings": [
+        {
+          "text": "くさ",
+          "kanji": "草",
+          "type": null
+        }
+      ],
+      "spanCount": 1,
+      "compound": false,
+      "length": 9,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "flagged",
+      "reviewReason": "duplicate source"
+    }
+  },
+  {
+    "id": "H-345",
+    "source": "プールで あしを うごかす。",
+    "targets": [
+      [
+        5,
+        7,
+        "足"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "足"
+      ],
+      "readings": [
+        {
+          "text": "あし",
+          "kanji": "足",
+          "type": null
+        }
+      ],
+      "spanCount": 1,
+      "compound": false,
+      "length": 11,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "provisional"
+    }
+  },
+  {
+    "id": "H-346",
+    "source": "その むらには いけが ある。",
+    "targets": [
+      [
+        3,
+        5,
+        "村"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "村"
+      ],
+      "readings": [
+        {
+          "text": "むら",
+          "kanji": "村",
+          "type": null
+        }
+      ],
+      "spanCount": 1,
+      "compound": false,
+      "length": 11,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "provisional"
+    }
+  },
+  {
+    "id": "H-347",
+    "source": "おばあさんが むらで くらす。",
+    "targets": [
+      [
+        7,
+        9,
+        "村"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "村"
+      ],
+      "readings": [
+        {
+          "text": "むら",
+          "kanji": "村",
+          "type": null
+        }
+      ],
+      "spanCount": 1,
+      "compound": false,
+      "length": 12,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "provisional"
+    }
+  },
+  {
+    "id": "H-348",
+    "source": "その おとこのこは サッカーが すきだ。",
+    "targets": [
+      [
+        3,
+        6,
+        "男"
+      ],
+      [
+        7,
+        8,
+        "子"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "男",
+        "子"
+      ],
+      "readings": [
+        {
+          "text": "おとこ",
+          "kanji": "男",
+          "type": null
+        },
+        {
+          "text": "こ",
+          "kanji": "子",
+          "type": null
+        }
+      ],
+      "spanCount": 2,
+      "compound": false,
+      "length": 16,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "provisional"
+    }
+  },
+  {
+    "id": "H-349",
+    "source": "ギターを ひく おとこのこだ。",
+    "targets": [
+      [
+        8,
+        11,
+        "男"
+      ],
+      [
+        12,
+        13,
+        "子"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "男",
+        "子"
+      ],
+      "readings": [
+        {
+          "text": "おとこ",
+          "kanji": "男",
+          "type": null
+        },
+        {
+          "text": "こ",
+          "kanji": "子",
+          "type": null
+        }
+      ],
+      "spanCount": 2,
+      "compound": false,
+      "length": 12,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "provisional"
+    }
+  },
+  {
+    "id": "H-350",
+    "source": "たけで ふえを つくる。",
+    "targets": [
+      [
+        0,
+        2,
+        "竹"
+      ]
+    ],
+    "okurigana": [],
+    "attributes": {
+      "kanji": [
+        "竹"
+      ],
+      "readings": [
+        {
+          "text": "たけ",
+          "kanji": "竹",
+          "type": null
+        }
+      ],
+      "spanCount": 1,
+      "compound": false,
+      "length": 9,
+      "sentenceCount": 1,
+      "theme": null,
+      "combinable": false,
+      "reviewStatus": "provisional"
+    }
+  }
+]
