@@ -3,7 +3,9 @@ import {rateDifficulty,eligibleLevel} from './difficulty.mjs';
 import {auditCoverage,matchedCount} from './coverage.mjs';
 // Ordered, individually reviewed combinations; original bank remains unchanged.
 export const orderedCombinations=[["H-532","H-712"],["H-746","H-345"],["H-737","H-451"],["H-523","H-738"]];
-export function buildQuestionPool(bank){
+export function buildQuestionPool(bank, overrides=[]){
+ const replacements=new Map(overrides.map(q=>[q.id,q]));
+ bank=bank.map(q=>replacements.get(q.id)||q);
  const pool=bank.filter(p=>p.attributes?.reviewStatus!=="flagged"),byId=new Map(pool.map(p=>[p.id,p])),out=[];
  function add(parts){try{const q=combine(parts),difficulty=rateDifficulty(q,parts);if(eligibleLevel(q,difficulty.level,parts))out.push({...q,difficulty});}catch{}}
  for(const p of pool){add([p]);for(const id of p.attributes?.approvedCombinationIds||[]){const other=byId.get(id);if(other&&p.id<id){add([p,other]);for(const third of other.attributes?.approvedCombinationIds||[])if(id<third&&byId.has(third))add([p,other,byId.get(third)]);}}}
@@ -13,8 +15,8 @@ export function buildQuestionPool(bank){
  if(!out.some(q=>q.materialIds.length===ids.length&&ids.every(id=>q.materialIds.includes(id))))add(approved);
  }return out;
 }
-export function selectDaily(bank,{level=1,course=1,day=1,history={}}={}){
- const pool=buildQuestionPool(bank),used=new Set(),today=new Set(),result=[],audit=auditCoverage(bank,history,course);
+export function selectDaily(bank,{level=1,course=1,day=1,history={},overrides=[]}={}){
+ const pool=buildQuestionPool(bank,overrides),used=new Set(),today=new Set(),result=[],audit=auditCoverage(bank,history,course);
  const all=[...new Set(bank.flatMap(p=>p.attributes.kanji))],goal=course<=20?1:course<=30?2:3,deadline=course<=20?20:course<=30?30:45;
  const stats=k=>history[k]||{},count=k=>matchedCount(stats(k).encounters||[]),deficit=all.reduce((s,k)=>s+Math.max(0,goal-count(k)),0),last={};
  for(const h of Object.values(history))for(const [id,d] of Object.entries(h.materialLast||{}))last[id]=Math.max(last[id]??-100,d);
