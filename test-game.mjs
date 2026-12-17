@@ -42,6 +42,18 @@ function solve(){
 }
 await load();
 assert.equal(buttons.keys.querySelectorAll('button').length,80);
+assert.equal(read().questions[0].source,"うさぎの みみが ゆれる。");
+buttons.sentence.children[5].click();
+buttons.answer.click();
+assert.equal(queue.length,0);assert.equal(read().attempts,0);
+buttons.sentence.children[6].click();
+buttons.keys.querySelectorAll('button').find(b=>b.textContent==='耳').click();
+await load();
+submit();
+assert.equal(read().qi,1);
+assert.equal(read().firstResults[0],true);
+assert.equal(read().extraCount,0);
+state=undefined;await load();
 for(let i=0;i<6;i++)submit();
 assert.equal(read().extraCount,1);
 const saved=state;
