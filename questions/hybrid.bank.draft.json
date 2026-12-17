@@ -47542,7 +47542,7 @@
   },
   {
     "id": "H-741",
-    "source": "いちがつ ついたちに はつひのでを みる。",
+    "source": "いちがつ ついたちに かぞくで はつひのでを みに いく。",
     "targets": [
       [
         0,
@@ -47555,23 +47555,23 @@
         "一日"
       ],
       [
-        13,
-        14,
+        18,
+        19,
         "日"
       ],
       [
-        15,
-        16,
+        20,
+        21,
         "出"
       ],
       [
-        18,
-        19,
+        23,
+        24,
         "見"
       ]
     ],
     "okurigana": [
-      18
+      23
     ],
     "attributes": {
       "kanji": [
@@ -47615,7 +47615,7 @@
       ],
       "spanCount": 5,
       "compound": true,
-      "length": 17,
+      "length": 23,
       "sentenceCount": 1,
       "theme": "季節・行事",
       "scene": "季節・行事",
@@ -47628,19 +47628,23 @@
         "一日"
       ],
       "difficulty": {
-        "score": 52.142857142857146,
-        "level": null,
+        "score": 53.57142857142857,
+        "level": 14,
         "factors": {
           "spans": 24,
           "reading": 11,
           "compound": 10,
           "okurigana": 5,
           "context": 0,
-          "length": 2.142857142857143
+          "length": 3.5714285714285716
         },
         "provisional": true,
         "rawLevel": 11,
-        "structuralLevels": [],
+        "structuralLevels": [
+          13,
+          14,
+          15
+        ],
         "linguisticScore": 43.333333333333336
       },
       "approvedCombinationIds": []
