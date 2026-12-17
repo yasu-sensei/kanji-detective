@@ -16078,8 +16078,13 @@
   },
   {
     "id": "H-270",
-    "source": "みんなで たいそうを する。てを あげる。",
+    "source": "みんなで てあしを のばす。てを あげる。",
     "targets": [
+      [
+        5,
+        8,
+        "手足"
+      ],
       [
         14,
         15,
@@ -16097,9 +16102,16 @@
     "attributes": {
       "kanji": [
         "手",
+        "足",
         "上"
       ],
       "readings": [
+        {
+          "text": "てあし",
+          "kanji": "手足",
+          "type": "訓",
+          "difficulty": 1
+        },
         {
           "text": "て",
           "kanji": "手",
@@ -16113,8 +16125,8 @@
           "difficulty": 1
         }
       ],
-      "spanCount": 2,
-      "compound": false,
+      "spanCount": 3,
+      "compound": true,
       "length": 16,
       "sentenceCount": 2,
       "theme": null,
@@ -16122,31 +16134,33 @@
       "reviewStatus": "provisional",
       "contextDifficulty": 0,
       "difficulty": {
-        "score": 14.904761904761905,
-        "level": 3,
+        "score": 26.904761904761905,
+        "level": 6,
         "factors": {
-          "spans": 6,
-          "reading": 2,
-          "compound": 0,
+          "spans": 12,
+          "reading": 3,
+          "compound": 5,
           "okurigana": 5,
           "context": 0,
           "length": 1.9047619047619047
         },
         "provisional": true,
-        "rawLevel": 3,
+        "rawLevel": 6,
         "structuralLevels": [
-          3,
           4,
-          5,
           6,
           7,
           8,
           9,
-          10
+          10,
+          11
         ],
-        "linguisticScore": 11.666666666666666
+        "linguisticScore": 21.666666666666668
       },
-      "approvedCombinationIds": []
+      "approvedCombinationIds": [],
+      "lexicalCompounds": [
+        "手足"
+      ]
     }
   },
   {
@@ -49517,8 +49531,8 @@
     "targets": [
       [
         0,
-        2,
-        "天"
+        4,
+        "天気"
       ],
       [
         8,
@@ -49548,6 +49562,7 @@
     "attributes": {
       "kanji": [
         "天",
+        "気",
         "見",
         "大",
         "雨",
@@ -49556,8 +49571,8 @@
       ],
       "readings": [
         {
-          "text": "てん",
-          "kanji": "天",
+          "text": "てんきよ",
+          "kanji": "天気",
           "type": "音",
           "difficulty": 3
         },
@@ -49597,21 +49612,22 @@
       "classificationStatus": "manual_draft",
       "contextDifficulty": 0,
       "lexicalCompounds": [
+        "天気",
         "大雨"
       ],
       "difficulty": {
-        "score": 54.333333333333336,
+        "score": 59.333333333333336,
         "level": 16,
         "factors": {
           "spans": 24,
           "reading": 7,
-          "compound": 5,
+          "compound": 10,
           "okurigana": 10,
           "context": 0,
           "length": 8.333333333333334
         },
         "provisional": true,
-        "rawLevel": 11,
+        "rawLevel": 12,
         "structuralLevels": [
           14,
           15,
@@ -49620,7 +49636,7 @@
           18,
           19
         ],
-        "linguisticScore": 36.666666666666664
+        "linguisticScore": 45
       },
       "approvedCombinationIds": []
     }
@@ -50555,12 +50571,19 @@
         "八本"
       ],
       [
+        25,
+        26,
+        "入"
+      ],
+      [
         35,
         40,
         "百円"
       ]
     ],
-    "okurigana": [],
+    "okurigana": [
+      25
+    ],
     "attributes": {
       "kanji": [
         "金",
@@ -50568,6 +50591,7 @@
         "文",
         "八",
         "本",
+        "入",
         "百",
         "円"
       ],
@@ -50597,13 +50621,19 @@
           "difficulty": 3
         },
         {
+          "text": "い",
+          "kanji": "入",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
           "text": "ひゃくえん",
           "kanji": "百円",
           "type": "音",
           "difficulty": 3
         }
       ],
-      "spanCount": 5,
+      "spanCount": 6,
       "compound": true,
       "length": 42,
       "sentenceCount": 2,
@@ -50618,28 +50648,25 @@
         "百円"
       ],
       "difficulty": {
-        "score": 55.095238095238095,
-        "level": 15,
+        "score": 67.0952380952381,
+        "level": 18,
         "factors": {
-          "spans": 24,
-          "reading": 13,
+          "spans": 30,
+          "reading": 14,
           "compound": 10,
-          "okurigana": 0,
+          "okurigana": 5,
           "context": 0,
           "length": 8.095238095238095
         },
         "provisional": true,
-        "rawLevel": 12,
+        "rawLevel": 14,
         "structuralLevels": [
-          13,
-          14,
-          15,
-          16,
           17,
           18,
-          19
+          19,
+          20
         ],
-        "linguisticScore": 38.333333333333336
+        "linguisticScore": 48.333333333333336
       },
       "approvedCombinationIds": []
     }
@@ -51450,6 +51477,11 @@
         "七"
       ],
       [
+        5,
+        6,
+        "目"
+      ],
+      [
         11,
         13,
         "音"
@@ -51476,8 +51508,8 @@
     "attributes": {
       "kanji": [
         "七",
-        "音",
         "目",
+        "音",
         "日",
         "早"
       ],
@@ -51487,6 +51519,12 @@
           "kanji": "七",
           "type": "音",
           "difficulty": 3
+        },
+        {
+          "text": "め",
+          "kanji": "目",
+          "type": "訓",
+          "difficulty": 1
         },
         {
           "text": "おと",
@@ -51513,7 +51551,7 @@
           "difficulty": 1
         }
       ],
-      "spanCount": 5,
+      "spanCount": 6,
       "compound": false,
       "length": 40,
       "sentenceCount": 3,
@@ -51525,28 +51563,25 @@
       "contextDifficulty": 0,
       "lexicalCompounds": [],
       "difficulty": {
-        "score": 43.61904761904762,
-        "level": 14,
+        "score": 50.61904761904762,
+        "level": 17,
         "factors": {
-          "spans": 24,
-          "reading": 7,
+          "spans": 30,
+          "reading": 8,
           "compound": 0,
           "okurigana": 5,
           "context": 0,
           "length": 7.619047619047619
         },
         "provisional": true,
-        "rawLevel": 9,
+        "rawLevel": 11,
         "structuralLevels": [
-          13,
-          14,
-          15,
-          16,
           17,
           18,
-          19
+          19,
+          20
         ],
-        "linguisticScore": 20
+        "linguisticScore": 21.666666666666668
       },
       "approvedCombinationIds": []
     }
@@ -52044,11 +52079,17 @@
         48,
         49,
         "手"
+      ],
+      [
+        51,
+        52,
+        "上"
       ]
     ],
     "okurigana": [
       29,
-      35
+      35,
+      51
     ],
     "attributes": {
       "kanji": [
@@ -52057,7 +52098,8 @@
         "生",
         "見",
         "正",
-        "手"
+        "手",
+        "上"
       ],
       "readings": [
         {
@@ -52089,9 +52131,15 @@
           "kanji": "手",
           "type": "訓",
           "difficulty": 1
+        },
+        {
+          "text": "あ",
+          "kanji": "上",
+          "type": "訓",
+          "difficulty": 1
         }
       ],
-      "spanCount": 5,
+      "spanCount": 6,
       "compound": true,
       "length": 48,
       "sentenceCount": 2,
@@ -52105,25 +52153,25 @@
         "先生"
       ],
       "difficulty": {
-        "score": 57.523809523809526,
-        "level": 17,
+        "score": 69.52380952380952,
+        "level": 19,
         "factors": {
-          "spans": 24,
-          "reading": 9,
+          "spans": 30,
+          "reading": 10,
           "compound": 5,
-          "okurigana": 10,
+          "okurigana": 15,
           "context": 0,
           "length": 9.523809523809524
         },
         "provisional": true,
-        "rawLevel": 12,
+        "rawLevel": 14,
         "structuralLevels": [
-          16,
           17,
           18,
-          19
+          19,
+          20
         ],
-        "linguisticScore": 40
+        "linguisticScore": 50
       },
       "approvedCombinationIds": []
     }
@@ -52469,8 +52517,8 @@
     "targets": [
       [
         0,
-        2,
-        "学"
+        4,
+        "学年"
       ],
       [
         15,
@@ -52505,6 +52553,7 @@
     "attributes": {
       "kanji": [
         "学",
+        "年",
         "三",
         "人",
         "出",
@@ -52513,8 +52562,8 @@
       ],
       "readings": [
         {
-          "text": "がく",
-          "kanji": "学",
+          "text": "がくねん",
+          "kanji": "学年",
           "type": "音",
           "difficulty": 3
         },
@@ -52560,35 +52609,36 @@
       "classificationStatus": "manual_draft",
       "contextDifficulty": 0,
       "lexicalCompounds": [
+        "学年",
         "三人"
       ],
       "difficulty": {
-        "score": 64.61904761904762,
-        "level": 18,
+        "score": 69.61904761904762,
+        "level": 19,
         "factors": {
           "spans": 30,
           "reading": 12,
-          "compound": 5,
+          "compound": 10,
           "okurigana": 10,
           "context": 0,
           "length": 7.619047619047619
         },
         "provisional": true,
-        "rawLevel": 13,
+        "rawLevel": 14,
         "structuralLevels": [
           17,
           18,
           19,
           20
         ],
-        "linguisticScore": 45
+        "linguisticScore": 53.333333333333336
       },
       "approvedCombinationIds": []
     }
   },
   {
     "id": "H-786",
-    "source": "しろい たまを ろっこ ふくろに いれる。あかい たまも よんこ いれて、そっと とりだす。",
+    "source": "しろい たまを ろっこ ふくろに いれる。あかい たまも よんこ いれて。",
     "targets": [
       [
         0,
@@ -52698,7 +52748,7 @@
       ],
       "spanCount": 8,
       "compound": false,
-      "length": 35,
+      "length": 28,
       "sentenceCount": 2,
       "theme": "生活・自然",
       "scene": "生活・自然",
@@ -52708,21 +52758,19 @@
       "contextDifficulty": 0,
       "lexicalCompounds": [],
       "difficulty": {
-        "score": 59.42857142857143,
-        "level": 20,
+        "score": 57.76190476190476,
+        "level": null,
         "factors": {
           "spans": 30,
           "reading": 8,
           "compound": 0,
           "okurigana": 15,
           "context": 0,
-          "length": 6.428571428571429
+          "length": 4.761904761904762
         },
         "provisional": true,
         "rawLevel": 12,
-        "structuralLevels": [
-          20
-        ],
+        "structuralLevels": [],
         "linguisticScore": 38.333333333333336
       },
       "approvedCombinationIds": []
