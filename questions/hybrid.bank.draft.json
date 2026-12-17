@@ -1746,18 +1746,26 @@
   {
     "id": "L01-030",
     "level": 1,
-    "source": "うさぎが みみを ぴんと のばす。",
+    "source": "うさぎが みみを ぴんと たてる。",
     "targets": [
       [
         5,
         7,
         "耳"
+      ],
+      [
+        13,
+        14,
+        "立"
       ]
     ],
-    "okurigana": [],
+    "okurigana": [
+      13
+    ],
     "attributes": {
       "kanji": [
-        "耳"
+        "耳",
+        "立"
       ],
       "readings": [
         {
@@ -1765,9 +1773,15 @@
           "kanji": "耳",
           "type": "訓",
           "difficulty": 1
+        },
+        {
+          "text": "た",
+          "kanji": "立",
+          "type": "訓",
+          "difficulty": 1
         }
       ],
-      "spanCount": 1,
+      "spanCount": 2,
       "compound": false,
       "length": 13,
       "sentenceCount": 1,
@@ -1776,32 +1790,33 @@
       "reviewStatus": "provisional",
       "contextDifficulty": 0,
       "difficulty": {
-        "score": 2.1904761904761907,
-        "level": 1,
+        "score": 14.19047619047619,
+        "level": 3,
         "factors": {
-          "spans": 0,
-          "reading": 1,
+          "spans": 6,
+          "reading": 2,
           "compound": 0,
-          "okurigana": 0,
+          "okurigana": 5,
           "context": 0,
           "length": 1.1904761904761905
         },
         "provisional": true,
-        "rawLevel": 1,
+        "rawLevel": 3,
         "structuralLevels": [
-          1,
-          2,
           3,
           4,
           5,
-          6
+          6,
+          7,
+          8
         ],
-        "linguisticScore": 1.6666666666666667
+        "linguisticScore": 11.666666666666666
       },
       "approvedCombinationIds": [
         "L01-041",
         "L01-043"
-      ]
+      ],
+      "lexicalCompounds": []
     }
   },
   {
@@ -6189,7 +6204,7 @@
   {
     "id": "L02-004",
     "level": 2,
-    "source": "ノートに えんを ならべる。",
+    "source": "ノートに えんを いくつも かく。",
     "targets": [
       [
         5,
@@ -6212,14 +6227,14 @@
       ],
       "spanCount": 1,
       "compound": false,
-      "length": 11,
+      "length": 13,
       "sentenceCount": 1,
       "theme": "数量",
       "combinable": true,
       "reviewStatus": "provisional",
       "contextDifficulty": 0,
       "difficulty": {
-        "score": 3.7142857142857144,
+        "score": 4.190476190476191,
         "level": 1,
         "factors": {
           "spans": 0,
@@ -6227,7 +6242,7 @@
           "compound": 0,
           "okurigana": 0,
           "context": 0,
-          "length": 0.7142857142857143
+          "length": 1.1904761904761905
         },
         "provisional": true,
         "rawLevel": 1,
@@ -6243,7 +6258,8 @@
       },
       "approvedCombinationIds": [
         "L02-029"
-      ]
+      ],
+      "lexicalCompounds": []
     }
   },
   {
@@ -11792,7 +11808,7 @@
   },
   {
     "id": "H-198",
-    "source": "この はで しおりを つくる。",
+    "source": "この はを ひろって しおりを つくる。",
     "targets": [
       [
         0,
@@ -11815,14 +11831,14 @@
       ],
       "spanCount": 1,
       "compound": false,
-      "length": 11,
+      "length": 15,
       "sentenceCount": 1,
       "theme": null,
       "combinable": false,
       "reviewStatus": "provisional",
       "contextDifficulty": 0,
       "difficulty": {
-        "score": 1.7142857142857144,
+        "score": 2.666666666666667,
         "level": 1,
         "factors": {
           "spans": 0,
@@ -11830,7 +11846,7 @@
           "compound": 0,
           "okurigana": 0,
           "context": 0,
-          "length": 0.7142857142857143
+          "length": 1.6666666666666667
         },
         "provisional": true,
         "rawLevel": 1,
@@ -11844,7 +11860,8 @@
         ],
         "linguisticScore": 1.6666666666666667
       },
-      "approvedCombinationIds": []
+      "approvedCombinationIds": [],
+      "lexicalCompounds": []
     }
   },
   {
@@ -17582,26 +17599,21 @@
   },
   {
     "id": "H-291",
-    "source": "じびかで みみを みてもらう。",
+    "source": "みみが いたいので、びょういんで みてもらう。",
     "targets": [
       [
         0,
-        1,
+        2,
         "耳"
       ],
       [
-        5,
-        7,
-        "耳"
-      ],
-      [
-        9,
-        10,
+        17,
+        18,
         "見"
       ]
     ],
     "okurigana": [
-      9
+      17
     ],
     "attributes": {
       "kanji": [
@@ -17609,12 +17621,6 @@
         "見"
       ],
       "readings": [
-        {
-          "text": "じ",
-          "kanji": "耳",
-          "type": null,
-          "difficulty": 1
-        },
         {
           "text": "みみ",
           "kanji": "耳",
@@ -17628,36 +17634,41 @@
           "difficulty": 1
         }
       ],
-      "spanCount": 3,
+      "spanCount": 2,
       "compound": false,
-      "length": 12,
+      "length": 19,
       "sentenceCount": 1,
       "theme": null,
       "combinable": false,
       "reviewStatus": "provisional",
       "contextDifficulty": 0,
       "difficulty": {
-        "score": 20.952380952380953,
-        "level": 4,
+        "score": 15.619047619047619,
+        "level": 3,
         "factors": {
-          "spans": 12,
-          "reading": 3,
+          "spans": 6,
+          "reading": 2,
           "compound": 0,
           "okurigana": 5,
           "context": 0,
-          "length": 0.9523809523809523
+          "length": 2.619047619047619
         },
         "provisional": true,
-        "rawLevel": 5,
+        "rawLevel": 4,
         "structuralLevels": [
+          3,
           4,
+          5,
           6,
           7,
-          8
+          8,
+          9,
+          10
         ],
-        "linguisticScore": 13.333333333333334
+        "linguisticScore": 11.666666666666666
       },
-      "approvedCombinationIds": []
+      "approvedCombinationIds": [],
+      "lexicalCompounds": []
     }
   },
   {
@@ -23545,12 +23556,20 @@
         0,
         1,
         "田"
+      ],
+      [
+        5,
+        6,
+        "手"
       ]
     ],
-    "okurigana": [],
+    "okurigana": [
+      5
+    ],
     "attributes": {
       "kanji": [
-        "田"
+        "田",
+        "手"
       ],
       "readings": [
         {
@@ -23558,9 +23577,15 @@
           "kanji": "田",
           "type": null,
           "difficulty": 1
+        },
+        {
+          "text": "て",
+          "kanji": "手",
+          "type": "訓",
+          "difficulty": 1
         }
       ],
-      "spanCount": 1,
+      "spanCount": 2,
       "compound": false,
       "length": 8,
       "sentenceCount": 1,
@@ -23569,27 +23594,26 @@
       "reviewStatus": "provisional",
       "contextDifficulty": 0,
       "difficulty": {
-        "score": 1,
-        "level": 1,
+        "score": 13,
+        "level": 3,
         "factors": {
-          "spans": 0,
-          "reading": 1,
+          "spans": 6,
+          "reading": 2,
           "compound": 0,
-          "okurigana": 0,
+          "okurigana": 5,
           "context": 0,
           "length": 0
         },
         "provisional": true,
-        "rawLevel": 1,
+        "rawLevel": 3,
         "structuralLevels": [
-          1,
-          2,
           3,
           4
         ],
-        "linguisticScore": 1.6666666666666667
+        "linguisticScore": 11.666666666666666
       },
-      "approvedCombinationIds": []
+      "approvedCombinationIds": [],
+      "lexicalCompounds": []
     }
   },
   {
@@ -25947,49 +25971,48 @@
   },
   {
     "id": "H-430",
-    "source": "ねこの めだまが ひかる。",
+    "source": "ねこの めが くらやみで ひかる。",
     "targets": [
       [
         4,
-        7,
-        "目玉"
+        5,
+        "目"
       ]
     ],
     "okurigana": [],
     "attributes": {
       "kanji": [
-        "目",
-        "玉"
+        "目"
       ],
       "readings": [
         {
-          "text": "めだま",
-          "kanji": "目玉",
-          "type": null,
+          "text": "め",
+          "kanji": "目",
+          "type": "訓",
           "difficulty": 1
         }
       ],
       "spanCount": 1,
-      "compound": true,
-      "length": 10,
+      "compound": false,
+      "length": 13,
       "sentenceCount": 1,
       "theme": null,
       "combinable": false,
       "reviewStatus": "provisional",
       "contextDifficulty": 0,
       "difficulty": {
-        "score": 6.476190476190476,
+        "score": 2.1904761904761907,
         "level": 1,
         "factors": {
           "spans": 0,
           "reading": 1,
-          "compound": 5,
+          "compound": 0,
           "okurigana": 0,
           "context": 0,
-          "length": 0.47619047619047616
+          "length": 1.1904761904761905
         },
         "provisional": true,
-        "rawLevel": 2,
+        "rawLevel": 1,
         "structuralLevels": [
           1,
           2,
@@ -25998,9 +26021,10 @@
           5,
           6
         ],
-        "linguisticScore": 10
+        "linguisticScore": 1.6666666666666667
       },
-      "approvedCombinationIds": []
+      "approvedCombinationIds": [],
+      "lexicalCompounds": []
     }
   },
   {
@@ -27763,11 +27787,11 @@
   },
   {
     "id": "H-461",
-    "source": "プリンターに データを しゅつりょくする。",
+    "source": "パソコンの データを かみに しゅつりょくする。",
     "targets": [
       [
-        12,
-        18,
+        15,
+        21,
         "出力"
       ]
     ],
@@ -27787,14 +27811,14 @@
       ],
       "spanCount": 1,
       "compound": true,
-      "length": 18,
+      "length": 20,
       "sentenceCount": 1,
       "theme": null,
       "combinable": false,
       "reviewStatus": "provisional",
       "contextDifficulty": 0,
       "difficulty": {
-        "score": 8.380952380952381,
+        "score": 8.857142857142858,
         "level": 1,
         "factors": {
           "spans": 0,
@@ -27802,7 +27826,7 @@
           "compound": 5,
           "okurigana": 0,
           "context": 0,
-          "length": 2.380952380952381
+          "length": 2.857142857142857
         },
         "provisional": true,
         "rawLevel": 2,
@@ -27816,7 +27840,10 @@
         ],
         "linguisticScore": 10
       },
-      "approvedCombinationIds": []
+      "approvedCombinationIds": [],
+      "lexicalCompounds": [
+        "出力"
+      ]
     }
   },
   {
@@ -28919,11 +28946,11 @@
   },
   {
     "id": "H-480",
-    "source": "ブランコが さゆうに ゆれる。",
+    "source": "ふりこが さゆうに ゆれる。",
     "targets": [
       [
-        6,
-        9,
+        5,
+        8,
         "左右"
       ]
     ],
@@ -28943,14 +28970,14 @@
       ],
       "spanCount": 1,
       "compound": true,
-      "length": 12,
+      "length": 11,
       "sentenceCount": 1,
       "theme": null,
       "combinable": false,
       "reviewStatus": "provisional",
       "contextDifficulty": 0,
       "difficulty": {
-        "score": 6.9523809523809526,
+        "score": 6.714285714285714,
         "level": 1,
         "factors": {
           "spans": 0,
@@ -28958,7 +28985,7 @@
           "compound": 5,
           "okurigana": 0,
           "context": 0,
-          "length": 0.9523809523809523
+          "length": 0.7142857142857143
         },
         "provisional": true,
         "rawLevel": 2,
@@ -28972,7 +28999,10 @@
         ],
         "linguisticScore": 10
       },
-      "approvedCombinationIds": []
+      "approvedCombinationIds": [],
+      "lexicalCompounds": [
+        "左右"
+      ]
     }
   },
   {
@@ -29722,58 +29752,82 @@
   },
   {
     "id": "H-494",
-    "source": "でいりが おおい。",
+    "source": "ひとの でいりが おおい。",
     "targets": [
       [
         0,
         2,
-        "出入"
+        "人"
+      ],
+      [
+        4,
+        5,
+        "出"
+      ],
+      [
+        5,
+        6,
+        "入"
       ]
     ],
-    "okurigana": [],
+    "okurigana": [
+      5
+    ],
     "attributes": {
       "kanji": [
+        "人",
         "出",
         "入"
       ],
       "readings": [
         {
-          "text": "でい",
-          "kanji": "出入",
-          "type": null,
+          "text": "ひと",
+          "kanji": "人",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "で",
+          "kanji": "出",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "い",
+          "kanji": "入",
+          "type": "訓",
           "difficulty": 1
         }
       ],
-      "spanCount": 1,
-      "compound": true,
-      "length": 7,
+      "spanCount": 3,
+      "compound": false,
+      "length": 10,
       "sentenceCount": 1,
       "theme": null,
       "combinable": false,
       "reviewStatus": "provisional",
       "contextDifficulty": 0,
       "difficulty": {
-        "score": 6,
-        "level": 1,
+        "score": 20.476190476190474,
+        "level": 4,
         "factors": {
-          "spans": 0,
-          "reading": 1,
-          "compound": 5,
-          "okurigana": 0,
+          "spans": 12,
+          "reading": 3,
+          "compound": 0,
+          "okurigana": 5,
           "context": 0,
-          "length": 0
+          "length": 0.47619047619047616
         },
         "provisional": true,
-        "rawLevel": 2,
+        "rawLevel": 5,
         "structuralLevels": [
-          1,
-          2,
-          3,
-          4
+          4,
+          6
         ],
-        "linguisticScore": 10
+        "linguisticScore": 13.333333333333334
       },
-      "approvedCombinationIds": []
+      "approvedCombinationIds": [],
+      "lexicalCompounds": []
     }
   },
   {
@@ -34814,7 +34868,7 @@
   },
   {
     "id": "H-578",
-    "source": "じんこうが おおい まちに すむ。",
+    "source": "じんこうが おおい まちに すんでいる。",
     "targets": [
       [
         0,
@@ -34850,14 +34904,14 @@
       ],
       "spanCount": 2,
       "compound": true,
-      "length": 13,
+      "length": 16,
       "sentenceCount": 1,
       "theme": null,
       "combinable": false,
       "reviewStatus": "provisional",
       "contextDifficulty": 0,
       "difficulty": {
-        "score": 14.19047619047619,
+        "score": 14.904761904761905,
         "level": 3,
         "factors": {
           "spans": 6,
@@ -34865,7 +34919,7 @@
           "compound": 5,
           "okurigana": 0,
           "context": 0,
-          "length": 1.1904761904761905
+          "length": 1.9047619047619047
         },
         "provisional": true,
         "rawLevel": 3,
@@ -34875,11 +34929,16 @@
           5,
           6,
           7,
-          8
+          8,
+          9,
+          10
         ],
         "linguisticScore": 11.666666666666666
       },
-      "approvedCombinationIds": []
+      "approvedCombinationIds": [],
+      "lexicalCompounds": [
+        "人口"
+      ]
     }
   },
   {
@@ -34999,11 +35058,11 @@
   },
   {
     "id": "H-581",
-    "source": "うせつする バスに のる。",
+    "source": "バスが こうさてんを うせつする。",
     "targets": [
       [
-        0,
-        1,
+        5,
+        6,
         "右"
       ]
     ],
@@ -35022,14 +35081,14 @@
       ],
       "spanCount": 1,
       "compound": false,
-      "length": 10,
+      "length": 14,
       "sentenceCount": 1,
       "theme": null,
       "combinable": false,
       "reviewStatus": "provisional",
       "contextDifficulty": 0,
       "difficulty": {
-        "score": 1.4761904761904763,
+        "score": 2.428571428571429,
         "level": 1,
         "factors": {
           "spans": 0,
@@ -35037,7 +35096,7 @@
           "compound": 0,
           "okurigana": 0,
           "context": 0,
-          "length": 0.47619047619047616
+          "length": 1.4285714285714286
         },
         "provisional": true,
         "rawLevel": 1,
@@ -35051,7 +35110,8 @@
         ],
         "linguisticScore": 1.6666666666666667
       },
-      "approvedCombinationIds": []
+      "approvedCombinationIds": [],
+      "lexicalCompounds": []
     }
   },
   {
@@ -38795,19 +38855,27 @@
   },
   {
     "id": "H-644",
-    "source": "ごがつに こいのぼりを かざる。",
+    "source": "ごがつに おおきな こいのぼりを かざる。",
     "targets": [
       [
         0,
         3,
         "五月"
+      ],
+      [
+        5,
+        7,
+        "大"
       ]
     ],
-    "okurigana": [],
+    "okurigana": [
+      5
+    ],
     "attributes": {
       "kanji": [
         "五",
-        "月"
+        "月",
+        "大"
       ],
       "readings": [
         {
@@ -38815,40 +38883,51 @@
           "kanji": "五月",
           "type": null,
           "difficulty": 1
+        },
+        {
+          "text": "おお",
+          "kanji": "大",
+          "type": "訓",
+          "difficulty": 1
         }
       ],
-      "spanCount": 1,
+      "spanCount": 2,
       "compound": true,
-      "length": 13,
+      "length": 17,
       "sentenceCount": 1,
       "theme": null,
       "combinable": false,
       "reviewStatus": "provisional",
       "contextDifficulty": 0,
       "difficulty": {
-        "score": 7.190476190476191,
-        "level": 1,
+        "score": 20.142857142857142,
+        "level": 4,
         "factors": {
-          "spans": 0,
-          "reading": 1,
+          "spans": 6,
+          "reading": 2,
           "compound": 5,
-          "okurigana": 0,
+          "okurigana": 5,
           "context": 0,
-          "length": 1.1904761904761905
+          "length": 2.142857142857143
         },
         "provisional": true,
-        "rawLevel": 2,
+        "rawLevel": 5,
         "structuralLevels": [
-          1,
-          2,
           3,
           4,
           5,
-          6
+          6,
+          7,
+          8,
+          9,
+          10
         ],
-        "linguisticScore": 10
+        "linguisticScore": 20
       },
-      "approvedCombinationIds": []
+      "approvedCombinationIds": [],
+      "lexicalCompounds": [
+        "五月"
+      ]
     }
   },
   {
@@ -42084,7 +42163,7 @@
   },
   {
     "id": "H-685",
-    "source": "ふたりで せっけんを つかって てを あらう。",
+    "source": "ふたりで じゅんばんに せっけんで てを あらう。",
     "targets": [
       [
         0,
@@ -42092,13 +42171,13 @@
         "二人"
       ],
       [
-        5,
-        7,
+        12,
+        14,
         "石"
       ],
       [
-        16,
-        17,
+        18,
+        19,
         "手"
       ]
     ],
@@ -42132,7 +42211,7 @@
       ],
       "spanCount": 3,
       "compound": true,
-      "length": 18,
+      "length": 20,
       "sentenceCount": 1,
       "theme": "家庭生活",
       "scene": "家庭生活",
@@ -42141,19 +42220,18 @@
       "classificationStatus": "manual_draft",
       "contextDifficulty": 0,
       "lexicalCompounds": [
-        "二人",
-        "石けん"
+        "二人"
       ],
       "difficulty": {
-        "score": 28.38095238095238,
-        "level": 6,
+        "score": 28.857142857142858,
+        "level": 7,
         "factors": {
           "spans": 12,
           "reading": 9,
           "compound": 5,
           "okurigana": 0,
           "context": 0,
-          "length": 2.380952380952381
+          "length": 2.857142857142857
         },
         "provisional": true,
         "rawLevel": 6,
@@ -42165,7 +42243,9 @@
           9,
           10,
           11,
-          12
+          12,
+          13,
+          14
         ],
         "linguisticScore": 23.333333333333332
       },
@@ -47848,7 +47928,7 @@
   },
   {
     "id": "H-744",
-    "source": "ごがつに こいのぼりを かざる。あおぞらを みあげて うたを うたう。",
+    "source": "ごがつに こいのぼりを かざる。あおぞらを みあげて こいのぼりの うたを うたう。",
     "targets": [
       [
         0,
@@ -47866,9 +47946,7 @@
         "見上"
       ]
     ],
-    "okurigana": [
-      22
-    ],
+    "okurigana": [],
     "attributes": {
       "kanji": [
         "五",
@@ -47900,7 +47978,7 @@
       ],
       "spanCount": 3,
       "compound": true,
-      "length": 28,
+      "length": 34,
       "sentenceCount": 2,
       "theme": "季節・行事",
       "scene": "季節・行事",
@@ -47914,22 +47992,19 @@
         "見上"
       ],
       "difficulty": {
-        "score": 41.76190476190476,
-        "level": 9,
+        "score": 38.19047619047619,
+        "level": 11,
         "factors": {
           "spans": 12,
           "reading": 5,
           "compound": 15,
-          "okurigana": 5,
+          "okurigana": 0,
           "context": 0,
-          "length": 4.761904761904762
+          "length": 6.190476190476191
         },
         "provisional": true,
-        "rawLevel": 9,
+        "rawLevel": 8,
         "structuralLevels": [
-          6,
-          7,
-          8,
           9,
           10,
           11,
@@ -47937,7 +48012,7 @@
           13,
           14
         ],
-        "linguisticScore": 41.66666666666667
+        "linguisticScore": 33.33333333333333
       },
       "approvedCombinationIds": []
     }
@@ -50677,7 +50752,7 @@
   },
   {
     "id": "H-769",
-    "source": "たけの ものさしで はこの ながさを はかる。じゅうセンチの ところに しるしを つけ、あかい いとを きって いれる。",
+    "source": "たけの ものさしで いとの ながさを はかる。じゅうセンチの ところで あかい いとを きる。",
     "targets": [
       [
         0,
@@ -50685,42 +50760,46 @@
         "竹"
       ],
       [
+        10,
+        12,
+        "糸"
+      ],
+      [
         23,
         26,
         "十"
       ],
       [
-        44,
-        46,
+        36,
+        38,
         "赤"
       ],
       [
-        48,
-        50,
+        40,
+        42,
         "糸"
-      ],
-      [
-        56,
-        57,
-        "入"
       ]
     ],
     "okurigana": [
-      44,
-      56
+      36
     ],
     "attributes": {
       "kanji": [
         "竹",
-        "十",
-        "赤",
         "糸",
-        "入"
+        "十",
+        "赤"
       ],
       "readings": [
         {
           "text": "たけ",
           "kanji": "竹",
+          "type": "訓",
+          "difficulty": 1
+        },
+        {
+          "text": "いと",
+          "kanji": "糸",
           "type": "訓",
           "difficulty": 1
         },
@@ -50741,17 +50820,11 @@
           "kanji": "糸",
           "type": "訓",
           "difficulty": 1
-        },
-        {
-          "text": "い",
-          "kanji": "入",
-          "type": "訓",
-          "difficulty": 1
         }
       ],
       "spanCount": 5,
       "compound": false,
-      "length": 47,
+      "length": 37,
       "sentenceCount": 2,
       "theme": "生活・自然",
       "scene": "生活・自然",
@@ -50761,25 +50834,28 @@
       "contextDifficulty": 0,
       "lexicalCompounds": [],
       "difficulty": {
-        "score": 50.285714285714285,
-        "level": 17,
+        "score": 42.904761904761905,
+        "level": 14,
         "factors": {
           "spans": 24,
           "reading": 7,
           "compound": 0,
-          "okurigana": 10,
+          "okurigana": 5,
           "context": 0,
-          "length": 9.285714285714286
+          "length": 6.904761904761905
         },
         "provisional": true,
-        "rawLevel": 11,
+        "rawLevel": 9,
         "structuralLevels": [
+          13,
+          14,
+          15,
           16,
           17,
           18,
           19
         ],
-        "linguisticScore": 28.333333333333332
+        "linguisticScore": 20
       },
       "approvedCombinationIds": []
     }
@@ -52057,7 +52133,7 @@
   },
   {
     "id": "H-781",
-    "source": "ひゃくますの けいさんに とりくむ。せんせいに こたえを みてもらい、ただしく できた ことを てを あげて しらせる。",
+    "source": "ひゃくますの けいさんに とりくむ。ただしく できたら、てを あげて せんせいに こたえを みてもらう。",
     "targets": [
       [
         0,
@@ -52066,44 +52142,44 @@
       ],
       [
         18,
-        22,
-        "先生"
-      ],
-      [
-        29,
-        30,
-        "見"
-      ],
-      [
-        35,
-        37,
+        20,
         "正"
       ],
       [
-        48,
-        49,
+        28,
+        29,
         "手"
       ],
       [
-        51,
-        52,
+        31,
+        32,
         "上"
+      ],
+      [
+        35,
+        39,
+        "先生"
+      ],
+      [
+        46,
+        47,
+        "見"
       ]
     ],
     "okurigana": [
-      29,
-      35,
-      51
+      18,
+      31,
+      46
     ],
     "attributes": {
       "kanji": [
         "百",
-        "先",
-        "生",
-        "見",
         "正",
         "手",
-        "上"
+        "上",
+        "先",
+        "生",
+        "見"
       ],
       "readings": [
         {
@@ -52111,18 +52187,6 @@
           "kanji": "百",
           "type": "音",
           "difficulty": 3
-        },
-        {
-          "text": "せんせい",
-          "kanji": "先生",
-          "type": "音",
-          "difficulty": 3
-        },
-        {
-          "text": "み",
-          "kanji": "見",
-          "type": "訓",
-          "difficulty": 1
         },
         {
           "text": "ただ",
@@ -52141,11 +52205,23 @@
           "kanji": "上",
           "type": "訓",
           "difficulty": 1
+        },
+        {
+          "text": "せんせい",
+          "kanji": "先生",
+          "type": "音",
+          "difficulty": 3
+        },
+        {
+          "text": "み",
+          "kanji": "見",
+          "type": "訓",
+          "difficulty": 1
         }
       ],
       "spanCount": 6,
       "compound": true,
-      "length": 48,
+      "length": 42,
       "sentenceCount": 2,
       "theme": "生活・自然",
       "scene": "生活・自然",
@@ -52157,7 +52233,7 @@
         "先生"
       ],
       "difficulty": {
-        "score": 69.52380952380952,
+        "score": 68.0952380952381,
         "level": 19,
         "factors": {
           "spans": 30,
@@ -52165,7 +52241,7 @@
           "compound": 5,
           "okurigana": 15,
           "context": 0,
-          "length": 9.523809523809524
+          "length": 8.095238095238095
         },
         "provisional": true,
         "rawLevel": 14,
@@ -54427,7 +54503,7 @@
   },
   {
     "id": "H-800",
-    "source": "おとなと こどもが ふたりで まちの おまつりへ いく。ひとでが おおいので、てを つないで あるく。",
+    "source": "おとなと こどもが ふたりで まちの おまつりへ いく。ひとが おおいので、てを つないで あるく。",
     "targets": [
       [
         0,
@@ -54451,12 +54527,12 @@
       ],
       [
         28,
-        31,
-        "人出"
+        30,
+        "人"
       ],
       [
+        38,
         39,
-        40,
         "手"
       ]
     ],
@@ -54468,7 +54544,6 @@
         "子",
         "二",
         "町",
-        "出",
         "手"
       ],
       "readings": [
@@ -54497,8 +54572,8 @@
           "difficulty": 1
         },
         {
-          "text": "ひとで",
-          "kanji": "人出",
+          "text": "ひと",
+          "kanji": "人",
           "type": "訓",
           "difficulty": 1
         },
@@ -54511,7 +54586,7 @@
       ],
       "spanCount": 6,
       "compound": true,
-      "length": 40,
+      "length": 39,
       "sentenceCount": 2,
       "theme": "生活・自然",
       "scene": "生活・自然",
@@ -54521,29 +54596,28 @@
       "contextDifficulty": 0,
       "lexicalCompounds": [
         "大人",
-        "二人",
-        "人出"
+        "二人"
       ],
       "difficulty": {
-        "score": 66.61904761904762,
+        "score": 61.38095238095238,
         "level": 18,
         "factors": {
           "spans": 30,
           "reading": 14,
-          "compound": 15,
+          "compound": 10,
           "okurigana": 0,
           "context": 0,
-          "length": 7.619047619047619
+          "length": 7.380952380952381
         },
         "provisional": true,
-        "rawLevel": 14,
+        "rawLevel": 13,
         "structuralLevels": [
           17,
           18,
           19,
           20
         ],
-        "linguisticScore": 48.333333333333336
+        "linguisticScore": 40
       },
       "approvedCombinationIds": []
     }
