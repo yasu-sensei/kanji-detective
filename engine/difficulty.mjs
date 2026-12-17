@@ -24,7 +24,7 @@ export function structuralLevels(q){
 export function rateDifficulty(q,parts=[q]){
  const raw=rawDifficulty(q,parts),levels=structuralLevels(q);
  const f=raw.factors, linguistic=(f.reading+f.compound+f.okurigana+f.context)/60;
- const index=Math.min(levels.length-1,Math.floor(linguistic*levels.length));
+ const index=Math.min(levels.length-1,Math.floor((0.64*linguistic+0.36*raw.factors.length/10+0.07)*levels.length));
  return {...raw,rawLevel:raw.level,level:levels[index]??null,structuralLevels:levels,linguisticScore:linguistic*100,provisional:true};
 }
 export function eligibleLevel(q,l,parts=[q]){return l!==null&&rateDifficulty(q,parts).level===l;}
