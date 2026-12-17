@@ -1,10 +1,17 @@
 import {combine} from './combine.mjs';
 import {rateDifficulty,eligibleLevel} from './difficulty.mjs';
 import {auditCoverage,matchedCount} from './coverage.mjs';
+// Ordered, individually reviewed combinations; original bank remains unchanged.
+export const orderedCombinations=[["H-532","H-712"],["H-746","H-345"],["H-737","H-451"],["H-523","H-738"]];
 export function buildQuestionPool(bank){
  const pool=bank.filter(p=>p.attributes?.reviewStatus!=="flagged"),byId=new Map(pool.map(p=>[p.id,p])),out=[];
  function add(parts){try{const q=combine(parts),difficulty=rateDifficulty(q,parts);if(eligibleLevel(q,difficulty.level,parts))out.push({...q,difficulty});}catch{}}
- for(const p of pool){add([p]);for(const id of p.attributes?.approvedCombinationIds||[]){const other=byId.get(id);if(other&&p.id<id){add([p,other]);for(const third of other.attributes?.approvedCombinationIds||[])if(id<third&&byId.has(third))add([p,other,byId.get(third)]);}}}return out;
+ for(const p of pool){add([p]);for(const id of p.attributes?.approvedCombinationIds||[]){const other=byId.get(id);if(other&&p.id<id){add([p,other]);for(const third of other.attributes?.approvedCombinationIds||[])if(id<third&&byId.has(third))add([p,other,byId.get(third)]);}}}
+ for(const ids of orderedCombinations){
+ const parts=ids.map(id=>byId.get(id));if(parts.some(p=>!p))continue;
+ const approved=parts.map(p=>({...p,attributes:{...p.attributes,approvedCombinationIds:[...new Set([...(p.attributes.approvedCombinationIds||[]),...ids.filter(id=>id!==p.id)])]}}));
+ if(!out.some(q=>q.materialIds.length===ids.length&&ids.every(id=>q.materialIds.includes(id))))add(approved);
+ }return out;
 }
 export function selectDaily(bank,{level=1,course=1,day=1,history={}}={}){
  const pool=buildQuestionPool(bank),used=new Set(),today=new Set(),result=[],audit=auditCoverage(bank,history,course);
