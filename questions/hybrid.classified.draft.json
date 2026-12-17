@@ -52638,7 +52638,7 @@
   },
   {
     "id": "H-786",
-    "source": "しろい たまを ろっこ ふくろに いれる。あかい たまも よんこ いれる。",
+    "source": "しろい たまを ろっこ ふくろに いれる。あかい たまも いれて、よく まぜてから そっと とりだす。",
     "targets": [
       [
         0,
@@ -52672,20 +52672,21 @@
       ],
       [
         29,
-        31,
-        "四"
+        30,
+        "入"
       ],
       [
-        33,
-        34,
-        "入"
+        48,
+        49,
+        "出"
       ]
     ],
     "okurigana": [
       0,
       17,
       21,
-      33
+      29,
+      48
     ],
     "attributes": {
       "kanji": [
@@ -52694,7 +52695,7 @@
         "六",
         "入",
         "赤",
-        "四"
+        "出"
       ],
       "readings": [
         {
@@ -52734,21 +52735,21 @@
           "difficulty": 1
         },
         {
-          "text": "よん",
-          "kanji": "四",
+          "text": "い",
+          "kanji": "入",
           "type": "訓",
           "difficulty": 1
         },
         {
-          "text": "い",
-          "kanji": "入",
+          "text": "だ",
+          "kanji": "出",
           "type": "訓",
           "difficulty": 1
         }
       ],
       "spanCount": 8,
       "compound": false,
-      "length": 28,
+      "length": 39,
       "sentenceCount": 2,
       "theme": "生活・自然",
       "scene": "生活・自然",
@@ -52758,19 +52759,21 @@
       "contextDifficulty": 0,
       "lexicalCompounds": [],
       "difficulty": {
-        "score": 57.76190476190476,
-        "level": null,
+        "score": 60.38095238095238,
+        "level": 20,
         "factors": {
           "spans": 30,
           "reading": 8,
           "compound": 0,
           "okurigana": 15,
           "context": 0,
-          "length": 4.761904761904762
+          "length": 7.380952380952381
         },
         "provisional": true,
-        "rawLevel": 12,
-        "structuralLevels": [],
+        "rawLevel": 13,
+        "structuralLevels": [
+          20
+        ],
         "linguisticScore": 38.333333333333336
       },
       "approvedCombinationIds": []
