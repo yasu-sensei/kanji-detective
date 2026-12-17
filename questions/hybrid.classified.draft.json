@@ -29888,18 +29888,24 @@
   },
   {
     "id": "H-496",
-    "source": "しょうじきに はなす。",
+    "source": "しょうじきに ほんとうの ことを はなす。",
     "targets": [
       [
         0,
         3,
         "正"
+      ],
+      [
+        7,
+        9,
+        "本"
       ]
     ],
     "okurigana": [],
     "attributes": {
       "kanji": [
-        "正"
+        "正",
+        "本"
       ],
       "readings": [
         {
@@ -29907,38 +29913,49 @@
           "kanji": "正",
           "type": null,
           "difficulty": 1
+        },
+        {
+          "text": "ほん",
+          "kanji": "本",
+          "type": "音",
+          "difficulty": 3
         }
       ],
-      "spanCount": 1,
+      "spanCount": 2,
       "compound": false,
-      "length": 9,
+      "length": 17,
       "sentenceCount": 1,
       "theme": null,
       "combinable": false,
       "reviewStatus": "provisional",
       "contextDifficulty": 0,
       "difficulty": {
-        "score": 1.2380952380952381,
-        "level": 1,
+        "score": 12.142857142857142,
+        "level": 3,
         "factors": {
-          "spans": 0,
-          "reading": 1,
+          "spans": 6,
+          "reading": 4,
           "compound": 0,
           "okurigana": 0,
           "context": 0,
-          "length": 0.23809523809523808
+          "length": 2.142857142857143
         },
         "provisional": true,
-        "rawLevel": 1,
+        "rawLevel": 3,
         "structuralLevels": [
-          1,
-          2,
           3,
-          4
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
         ],
-        "linguisticScore": 1.6666666666666667
+        "linguisticScore": 6.666666666666667
       },
-      "approvedCombinationIds": []
+      "approvedCombinationIds": [],
+      "lexicalCompounds": []
     }
   },
   {
