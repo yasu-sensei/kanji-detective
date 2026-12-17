@@ -1377,7 +1377,8 @@
       "approvedCombinationIds": [
         "L01-002",
         "L01-060",
-        "L01-091"
+        "L01-091",
+        "H-724"
       ]
     }
   },
@@ -1737,7 +1738,8 @@
       },
       "approvedCombinationIds": [
         "L01-071",
-        "L01-050"
+        "L01-050",
+        "H-712"
       ]
     }
   },
@@ -4336,7 +4338,8 @@
       "approvedCombinationIds": [
         "L01-039",
         "L01-078",
-        "L01-100"
+        "L01-100",
+        "H-708"
       ]
     }
   },
@@ -4512,7 +4515,8 @@
       },
       "approvedCombinationIds": [
         "L01-015",
-        "L01-058"
+        "L01-058",
+        "H-735"
       ]
     }
   },
@@ -4692,7 +4696,8 @@
       "approvedCombinationIds": [
         "L01-039",
         "L01-072",
-        "L01-100"
+        "L01-100",
+        "H-749"
       ]
     }
   },
@@ -5225,7 +5230,8 @@
       },
       "approvedCombinationIds": [
         "L01-088",
-        "L02-006"
+        "L02-006",
+        "H-717"
       ]
     }
   },
@@ -8974,7 +8980,8 @@
         "linguisticScore": 10
       },
       "approvedCombinationIds": [
-        "L01-012"
+        "L01-012",
+        "H-746"
       ]
     }
   },
@@ -10748,7 +10755,13 @@
         ],
         "linguisticScore": 13.333333333333334
       },
-      "approvedCombinationIds": []
+      "approvedCombinationIds": [
+        "H-655",
+        "H-703",
+        "H-709",
+        "H-745",
+        "H-701"
+      ]
     }
   },
   {
@@ -17209,7 +17222,9 @@
         ],
         "linguisticScore": 13.333333333333334
       },
-      "approvedCombinationIds": []
+      "approvedCombinationIds": [
+        "H-692"
+      ]
     }
   },
   {
@@ -17487,7 +17502,11 @@
         ],
         "linguisticScore": 5
       },
-      "approvedCombinationIds": []
+      "approvedCombinationIds": [
+        "H-704",
+        "H-710",
+        "H-656"
+      ]
     }
   },
   {
@@ -33404,7 +33423,9 @@
         ],
         "linguisticScore": 13.333333333333334
       },
-      "approvedCombinationIds": []
+      "approvedCombinationIds": [
+        "H-662"
+      ]
     }
   },
   {
@@ -39259,7 +39280,14 @@
         ],
         "linguisticScore": 33.33333333333333
       },
-      "approvedCombinationIds": []
+      "approvedCombinationIds": [
+        "H-653",
+        "H-712",
+        "H-713",
+        "H-715",
+        "H-720",
+        "H-738"
+      ]
     }
   },
   {
@@ -39347,7 +39375,9 @@
         ],
         "linguisticScore": 20
       },
-      "approvedCombinationIds": []
+      "approvedCombinationIds": [
+        "H-654"
+      ]
     }
   },
   {
@@ -39440,7 +39470,11 @@
         ],
         "linguisticScore": 36.666666666666664
       },
-      "approvedCombinationIds": []
+      "approvedCombinationIds": [
+        "H-651",
+        "H-716",
+        "H-717"
+      ]
     }
   },
   {
@@ -39543,7 +39577,11 @@
         ],
         "linguisticScore": 23.333333333333332
       },
-      "approvedCombinationIds": []
+      "approvedCombinationIds": [
+        "H-652",
+        "H-717",
+        "H-738"
+      ]
     }
   },
   {
@@ -39631,7 +39669,9 @@
         ],
         "linguisticScore": 13.333333333333334
       },
-      "approvedCombinationIds": []
+      "approvedCombinationIds": [
+        "H-179"
+      ]
     }
   },
   {
@@ -39723,7 +39763,10 @@
         ],
         "linguisticScore": 33.33333333333333
       },
-      "approvedCombinationIds": []
+      "approvedCombinationIds": [
+        "H-704",
+        "H-289"
+      ]
     }
   },
   {
@@ -40212,7 +40255,9 @@
         ],
         "linguisticScore": 21.666666666666668
       },
-      "approvedCombinationIds": []
+      "approvedCombinationIds": [
+        "H-554"
+      ]
     }
   },
   {
@@ -40875,7 +40920,10 @@
         ],
         "linguisticScore": 16.666666666666664
       },
-      "approvedCombinationIds": []
+      "approvedCombinationIds": [
+        "H-697",
+        "H-698"
+      ]
     }
   },
   {
@@ -41302,7 +41350,10 @@
         ],
         "linguisticScore": 20
       },
-      "approvedCombinationIds": []
+      "approvedCombinationIds": [
+        "H-723",
+        "H-725"
+      ]
     }
   },
   {
@@ -41546,7 +41597,11 @@
         ],
         "linguisticScore": 15
       },
-      "approvedCombinationIds": []
+      "approvedCombinationIds": [
+        "H-716",
+        "H-717",
+        "H-738"
+      ]
     }
   },
   {
@@ -42100,7 +42155,9 @@
         ],
         "linguisticScore": 23.333333333333332
       },
-      "approvedCombinationIds": []
+      "approvedCombinationIds": [
+        "H-746"
+      ]
     }
   },
   {
@@ -42700,7 +42757,9 @@
         ],
         "linguisticScore": 23.333333333333332
       },
-      "approvedCombinationIds": []
+      "approvedCombinationIds": [
+        "H-285"
+      ]
     }
   },
   {
@@ -43027,7 +43086,9 @@
         ],
         "linguisticScore": 28.333333333333332
       },
-      "approvedCombinationIds": []
+      "approvedCombinationIds": [
+        "H-731"
+      ]
     }
   },
   {
@@ -43119,7 +43180,11 @@
         ],
         "linguisticScore": 33.33333333333333
       },
-      "approvedCombinationIds": []
+      "approvedCombinationIds": [
+        "H-670",
+        "H-727",
+        "H-728"
+      ]
     }
   },
   {
@@ -43207,7 +43272,10 @@
         ],
         "linguisticScore": 16.666666666666664
       },
-      "approvedCombinationIds": []
+      "approvedCombinationIds": [
+        "H-670",
+        "H-727"
+      ]
     }
   },
   {
@@ -43457,7 +43525,9 @@
         ],
         "linguisticScore": 30
       },
-      "approvedCombinationIds": []
+      "approvedCombinationIds": [
+        "H-179"
+      ]
     }
   },
   {
@@ -43670,7 +43740,9 @@
         ],
         "linguisticScore": 25
       },
-      "approvedCombinationIds": []
+      "approvedCombinationIds": [
+        "H-179"
+      ]
     }
   },
   {
@@ -43768,7 +43840,10 @@
         ],
         "linguisticScore": 6.666666666666667
       },
-      "approvedCombinationIds": []
+      "approvedCombinationIds": [
+        "H-289",
+        "H-656"
+      ]
     }
   },
   {
@@ -44190,7 +44265,9 @@
         ],
         "linguisticScore": 16.666666666666664
       },
-      "approvedCombinationIds": []
+      "approvedCombinationIds": [
+        "L01-072"
+      ]
     }
   },
   {
@@ -44296,7 +44373,9 @@
         ],
         "linguisticScore": 31.666666666666664
       },
-      "approvedCombinationIds": []
+      "approvedCombinationIds": [
+        "H-179"
+      ]
     }
   },
   {
@@ -44395,7 +44474,9 @@
         ],
         "linguisticScore": 15
       },
-      "approvedCombinationIds": []
+      "approvedCombinationIds": [
+        "H-289"
+      ]
     }
   },
   {
@@ -44489,7 +44570,9 @@
         ],
         "linguisticScore": 36.666666666666664
       },
-      "approvedCombinationIds": []
+      "approvedCombinationIds": [
+        "H-716"
+      ]
     }
   },
   {
@@ -44590,7 +44673,10 @@
         ],
         "linguisticScore": 25
       },
-      "approvedCombinationIds": []
+      "approvedCombinationIds": [
+        "H-651",
+        "L01-029"
+      ]
     }
   },
   {
@@ -44682,7 +44768,9 @@
         ],
         "linguisticScore": 28.333333333333332
       },
-      "approvedCombinationIds": []
+      "approvedCombinationIds": [
+        "H-651"
+      ]
     }
   },
   {
@@ -44867,7 +44955,10 @@
         ],
         "linguisticScore": 25
       },
-      "approvedCombinationIds": []
+      "approvedCombinationIds": [
+        "H-651",
+        "H-716"
+      ]
     }
   },
   {
@@ -44957,7 +45048,14 @@
         ],
         "linguisticScore": 20
       },
-      "approvedCombinationIds": []
+      "approvedCombinationIds": [
+        "H-653",
+        "H-678",
+        "H-711",
+        "H-715",
+        "H-717",
+        "H-738"
+      ]
     }
   },
   {
@@ -45060,7 +45158,13 @@
         ],
         "linguisticScore": 30
       },
-      "approvedCombinationIds": []
+      "approvedCombinationIds": [
+        "H-653",
+        "H-678",
+        "H-716",
+        "H-654",
+        "L01-087"
+      ]
     }
   },
   {
@@ -45369,7 +45473,9 @@
         ],
         "linguisticScore": 18.333333333333332
       },
-      "approvedCombinationIds": []
+      "approvedCombinationIds": [
+        "H-651"
+      ]
     }
   },
   {
@@ -45666,7 +45772,9 @@
         ],
         "linguisticScore": 25
       },
-      "approvedCombinationIds": []
+      "approvedCombinationIds": [
+        "H-675"
+      ]
     }
   },
   {
@@ -45779,7 +45887,9 @@
         ],
         "linguisticScore": 33.33333333333333
       },
-      "approvedCombinationIds": []
+      "approvedCombinationIds": [
+        "L01-023"
+      ]
     }
   },
   {
@@ -45883,7 +45993,9 @@
         ],
         "linguisticScore": 30
       },
-      "approvedCombinationIds": []
+      "approvedCombinationIds": [
+        "H-675"
+      ]
     }
   },
   {
@@ -46075,7 +46187,10 @@
         ],
         "linguisticScore": 16.666666666666664
       },
-      "approvedCombinationIds": []
+      "approvedCombinationIds": [
+        "H-697",
+        "H-698"
+      ]
     }
   },
   {
@@ -46173,7 +46288,9 @@
         ],
         "linguisticScore": 6.666666666666667
       },
-      "approvedCombinationIds": []
+      "approvedCombinationIds": [
+        "H-697"
+      ]
     }
   },
   {
@@ -46467,7 +46584,9 @@
         ],
         "linguisticScore": 23.333333333333332
       },
-      "approvedCombinationIds": []
+      "approvedCombinationIds": [
+        "H-696"
+      ]
     }
   },
   {
@@ -46897,7 +47016,9 @@
         ],
         "linguisticScore": 31.666666666666664
       },
-      "approvedCombinationIds": []
+      "approvedCombinationIds": [
+        "L01-075"
+      ]
     }
   },
   {
@@ -47208,7 +47329,12 @@
         ],
         "linguisticScore": 30
       },
-      "approvedCombinationIds": []
+      "approvedCombinationIds": [
+        "H-651",
+        "H-678",
+        "H-716",
+        "H-654"
+      ]
     }
   },
   {
@@ -47887,7 +48013,9 @@
         ],
         "linguisticScore": 25
       },
-      "approvedCombinationIds": []
+      "approvedCombinationIds": [
+        "H-179"
+      ]
     }
   },
   {
@@ -47997,7 +48125,10 @@
         ],
         "linguisticScore": 28.333333333333332
       },
-      "approvedCombinationIds": []
+      "approvedCombinationIds": [
+        "H-685",
+        "L02-050"
+      ]
     }
   },
   {
@@ -48325,7 +48456,9 @@
         ],
         "linguisticScore": 26.666666666666668
       },
-      "approvedCombinationIds": []
+      "approvedCombinationIds": [
+        "L01-078"
+      ]
     }
   },
   {
