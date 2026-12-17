@@ -21,10 +21,16 @@ export function structuralLevels(q){
  const n=q.targets.length,len=q.source.replace(/[\s、。！？]/g,"").length;
  return levelBands.flatMap(([a,b,c,d],i)=>n>=a&&n<=b&&len>=c&&len<=d?[i+1]:[]);
 }
+const centers=[12,17,22,26,30,34,37,40,43,46,49,52,55,58,61,65,69,73,78,86];
 export function rateDifficulty(q,parts=[q]){
  const raw=rawDifficulty(q,parts),levels=structuralLevels(q);
  const f=raw.factors, linguistic=(f.reading+f.compound+f.okurigana+f.context)/60;
- const index=Math.min(levels.length-1,Math.floor((0.64*linguistic+0.36*raw.factors.length/10+0.07)*levels.length));
- return {...raw,rawLevel:raw.level,level:levels[index]??null,structuralLevels:levels,linguisticScore:linguistic*100,provisional:true};
+ // Keep the original score for independent comparisons across releases.
+ const length=q.source.replace(/[\s、。！？]/g,'').length;
+ const workload=5*q.targets.length+3*q.targets.reduce((n,t)=>n+t[2].length,0)
+  +f.reading+2*q.okurigana.length+0.35*length+f.context;
+ const distance=l=>Math.abs(workload-centers[l-1]);
+ const level=levels.reduce((best,l)=>best===null||distance(l)<distance(best)?l:best,null);
+ return {...raw,workload,rawLevel:raw.level,level,structuralLevels:levels,linguisticScore:linguistic*100,provisional:true};
 }
 export function eligibleLevel(q,l,parts=[q]){return l!==null&&rateDifficulty(q,parts).level===l;}

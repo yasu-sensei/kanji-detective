@@ -13,6 +13,7 @@ assert.equal(bank.length,1000);
 const normalized=q=>q.source.replace(/[\s。、！？]/g,'');
 assert.equal(new Set(pool.map(normalized)).size,pool.length);
 assert.equal(new Set(pool.map(q=>q.id)).size,pool.length);
+const answers=new Set();
 const counts=Array(20).fill(0);
 for(const [i,original] of bank.entries()){
  const q=playable(original);
@@ -25,17 +26,32 @@ for(const q of pool){
  assert.ok(q.targets.length&&normalized(q).length<=50&&q.source.split(/[。！？]/).filter(s=>s.trim()).length<=3,q.id);
  assert.ok(structuralLevels(q).includes(q.difficulty.level));
  counts[q.difficulty.level-1]++;
- assert.doesNotMatch(q.source,/[一-龥]|せきけん|にちようひ/);
+ assert.doesNotMatch(q.source,/[一-龥]|せきけん|にちようひ|おとがく/);
  for(const [a,b,k] of q.targets){
   assert.ok(a>=end&&b>a&&b<=q.source.length&&/^[ぁ-んー]+$/.test(q.source.slice(a,b)),q.id);
   assert.ok(k.length&&[...k].every(c=>grade.includes(c)),q.id);end=b;
  }
  assert.ok(q.okurigana.every(x=>q.targets.some(t=>x===t[0])),q.id);
  const answer=q.targets.reduceRight((s,[a,b,k])=>s.slice(0,a)+k+s.slice(b),q.source);
- assert.doesNotMatch(answer,/こ右さてん|うせつ|はえ[たるて]|つみき|ひとつ|いつつ|みっつ|やすむ|みている|たてる|せんせい|がっこう|おおき|ちいさ|みあげ|みつけ|(?<!おも)しろい|あおい|あかい|ひとやすみ|はいって|さきに/);
+ const key=normalized({source:answer});
+ assert.ok(!answers.has(key),q.id);answers.add(key);
+ for(const pos of q.okurigana){
+  const t=q.targets.find(t=>t[0]===pos);
+  assert.match(q.source[t[1]],/^[ぁ-ん]$/,q.id);
+ }
+ assert.doesNotMatch(answer,/すいそう|あかちゃん|せなか|おかね|おんがく|てんき|こども|ふたり|ひとり|がくしゅう|こ右さてん|うせつ|はえ[たるて]|つみき|ひとつ|いつつ|みっつ|やすむ|みている|たてる|せんせい|がっこう|おおき|ちいさ|みあげ|みつけ|(?<!おも)しろい|あおい|あかい|ひとやすみ|はいって|さきに/);
 }
 console.log(pool.length,counts);
 assert.ok(counts.every((c,i)=>c>=(i<13?50:100)));
+for(const metric of [q=>q.difficulty.score,q=>q.difficulty.workload,q=>q.targets.reduce((n,t)=>n+t[2].length,0)]){
+ let previous=0;
+ for(let l=1;l<=20;l++){
+  const a=pool.filter(q=>q.difficulty.level===l);
+  const average=a.reduce((n,q)=>n+metric(q),0)/a.length;
+  assert.ok(average>previous,'reversal at '+l);
+  previous=average;
+ }
+}
 for(let start=0;start<=22;start++){
  let history={},over=0;
  for(let course=1;course<=45;course++){

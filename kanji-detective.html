@@ -1,4 +1,4 @@
-<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>漢字名探偵 v1.0.1</title><style>
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>漢字名探偵 v1.0.2</title><style>
 *{box-sizing:border-box}body{margin:0;background:#142230;color:white;font-family:system-ui,sans-serif}main{max-width:1200px;margin:auto;padding:12px}h1{font-size:22px;color:#e4c17a;margin:0 0 8px}button{font:inherit;cursor:pointer;border:1px solid #a5b5c4;border-radius:6px;background:#f8fafc;color:#142230;min-height:36px}button:disabled{opacity:.45}#sentence{background:white;color:#111;padding:12px;border-radius:8px;display:flex;flex-wrap:wrap;align-items:center;gap:3px;min-height:66px}#sentence button{border:0;background:transparent;font-size:clamp(20px,3vw,32px);padding:3px;min-width:24px}#sentence .selected{color:#c21d30;background:#ffe0e0}#sentence .converted{color:#175dcc}#sentence .converted.selected{color:#c21d30}#keys{display:grid;grid-template-columns:repeat(16,1fr);gap:4px}#keys button{font-size:clamp(18px,2.8vw,30px);min-height:38px}.actions{display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin:8px 0}.actions button{padding:5px 12px}#input{min-width:70px;background:#fff;color:#142230;padding:5px 10px;border-radius:4px;font-size:24px}#message{min-height:25px;color:#ffe2a0}#answer{background:#e4c17a;font-weight:bold} @media(orientation:portrait){#keys{grid-template-columns:repeat(10,1fr)}}
 .paper{background:white;border-radius:8px;padding:4px 10px}.submit{display:flex;justify-content:flex-end;padding:0 4px 6px}.submit button{padding:6px 22px}.compare{display:flex;align-items:center;gap:12px;flex:1;min-width:250px}.compare>div{flex:1;text-align:center}.compare small{display:block;font-size:13px}.compare strong{display:block;background:white;border-radius:6px;padding:4px;font-size:clamp(24px,4vw,38px);min-height:44px}#before{color:#c21d30}#input{color:#175dcc;font-size:clamp(24px,4vw,38px)}#keys{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}.keygroup{padding:5px;border-radius:6px;background:#dce9f3;color:#142230}.keygroup:nth-child(2n){background:#e5edcf}.keygroup:nth-child(3n){background:#f5e2c9}.keygroup:nth-child(4n){background:#e8dff1}.groupname{font-size:12px;font-weight:bold;margin-bottom:3px}.keygrid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:3px}#keys button{min-width:0;padding:0;font-size:clamp(16px,2.3vw,26px);min-height:32px}@media(orientation:portrait){#keys{grid-template-columns:repeat(2,minmax(0,1fr))}} #successOverlay{position:fixed;inset:0;z-index:100;display:grid;place-items:center;background:rgba(0,0,0,.55);pointer-events:auto}#successOverlay[hidden]{display:none}#successStamp{background:#fff8e8;color:#c51d29;border:6px double #c51d29;border-radius:10px;padding:18px 24px;font-size:clamp(28px,7vw,84px);font-weight:1000;white-space:nowrap;box-shadow:0 8px 30px #0005;transform:rotate(-5deg);animation:stampIn .35s ease-out both}@keyframes stampIn{0%{transform:rotate(-5deg) scale(1.6);opacity:0}70%{transform:rotate(-5deg) scale(.96);opacity:1}100%{transform:rotate(-5deg) scale(1);opacity:1}}@media(prefers-reduced-motion:reduce){#successStamp{animation:none}}#successOverlay.retry #successStamp{background:#edf5ff;color:#245b94;border-color:#397fc1}#hintPanel{background:#fff3ce;color:#302718;border:2px solid #d6a638;border-radius:8px;padding:7px 12px;margin-top:6px;position:relative}.hintHead{font-weight:bold;color:#805400;font-size:14px}#hintText{font-size:clamp(18px,2.5vw,28px);font-weight:bold;padding-right:0}#hintMore{position:absolute;right:8px;bottom:8px;background:#e4c17a;font-weight:bold}#sentence button.hintSpot{background:#ffe477;box-shadow:inset 0 -3px #d6a638}#sentence button.hintSpot.selected{background:#ffd0d0}#keys button.dim{opacity:.28}#keys button.candidate{background:#fff0a0;border:2px solid #b38319} #loading{text-align:center;padding:20vh 12px}
 main>p{margin:5px 0}#progress,#powerHeader{display:inline-block;margin-right:14px}
@@ -11,12 +11,12 @@ main{padding:6px}h1{display:inline-block;margin:0 16px 0 0;font-size:18px}
 .actions{margin:4px 0}.keygroup{padding:3px}.submit{padding:0 0 3px}
 #keys button{min-height:33px}.compare strong{font-size:24px;min-height:33px}
 }
-</style><div id="loading" role="status">もんだいを よみこんでいます…</div><main hidden><h1>漢字名探偵 <small>v1.0.1</small></h1><div id="powerHeader" style="color:#e4c17a;font-weight:bold"></div><div id="progress"></div><p>ひらがなを えらぶ → かん字を おす →「へんしん！」　ぜんぶ できたら「こたえる」</p><section class="paper"><div id="sentence"></div><div class="submit"><strong role="status" id="selectionNote" style="color:#923400;align-self:center;margin-right:12px"></strong><button id="answer">こたえる</button></div></section><section id="hintPanel" hidden><div class="hintHead">💡 そうさ ヒント <span id="hintCount"></span></div><div id="hintText" aria-live="polite"></div><button id="hintMore" hidden>もっと ヒント</button></section><div class="actions"><div class="compare"><div><small>えらんだ ひらがな</small><strong id="before">―</strong></div><b>→</b><div><small>えらんだ かん字</small><strong id="input">―</strong></div></div><button id="del">１字けす</button><button id="convert">へんしん！</button><button id="cancel">えらびなおす</button><button id="reset">ぜんぶ もどす</button></div><div id="keys"></div><div class="actions"><button id="next" hidden>つぎへ</button></div><div id="message" role="status"></div></main><section id="dailyDone" hidden style="text-align:center;padding:40px 12px"><h1>ほんじつの そうさ かんりょう！</h1><p id="doneText"></p><section id="powerResult" style="color:#e4c17a;font-size:24px"></section><div id="rankResult" style="font-size:64px;font-weight:900;color:#e4c17a"></div><p id="rankDetail" style="font-size:24px"></p><section id="masteryPanel" style="max-width:800px;margin:20px auto"></section><section id="abilityPanel" style="max-width:480px;margin:24px auto;text-align:left"></section><button id="practice" hidden>れんしゅうする</button><p id="tomorrow">また あした そうさしよう！</p></section><div id="successOverlay" hidden role="status" aria-live="polite"><div id="successStamp">じけんかいけつ！</div></div><script>
+</style><div id="loading" role="status">もんだいを よみこんでいます…</div><main hidden><h1>漢字名探偵 <small>v1.0.2</small></h1><div id="powerHeader" style="color:#e4c17a;font-weight:bold"></div><div id="progress"></div><p>ひらがなを えらぶ → かん字を おす →「へんしん！」　ぜんぶ できたら「こたえる」</p><section class="paper"><div id="sentence"></div><div class="submit"><strong role="status" id="selectionNote" style="color:#923400;align-self:center;margin-right:12px"></strong><button id="answer">こたえる</button></div></section><section id="hintPanel" hidden><div class="hintHead">💡 そうさ ヒント <span id="hintCount"></span></div><div id="hintText" aria-live="polite"></div><button id="hintMore" hidden>もっと ヒント</button></section><div class="actions"><div class="compare"><div><small>えらんだ ひらがな</small><strong id="before">―</strong></div><b>→</b><div><small>えらんだ かん字</small><strong id="input">―</strong></div></div><button id="del">１字けす</button><button id="convert">へんしん！</button><button id="cancel">えらびなおす</button><button id="reset">ぜんぶ もどす</button></div><div id="keys"></div><div class="actions"><button id="next" hidden>つぎへ</button></div><div id="message" role="status"></div></main><section id="dailyDone" hidden style="text-align:center;padding:40px 12px"><h1>ほんじつの そうさ かんりょう！</h1><p id="doneText"></p><section id="powerResult" style="color:#e4c17a;font-size:24px"></section><div id="rankResult" style="font-size:64px;font-weight:900;color:#e4c17a"></div><p id="rankDetail" style="font-size:24px"></p><section id="masteryPanel" style="max-width:800px;margin:20px auto"></section><section id="abilityPanel" style="max-width:480px;margin:24px auto;text-align:left"></section><button id="practice" hidden>れんしゅうする</button><p id="tomorrow">また あした そうさしよう！</p></section><div id="successOverlay" hidden role="status" aria-live="polite"><div id="successStamp">じけんかいけつ！</div></div><script>
 "use strict";
 const kanji=Array.from("一右雨円王音下火花貝学気九休玉金空月犬見五口校左三山子四糸字耳七車手十出女小上森人水正生青夕石赤千川先早草足村大男竹中虫町天田土二日入年白八百文木本名目立力林六");
 const $=id=>document.getElementById(id);
 const questions=[];
-let engine,bank,pool,practice=false,practiceSets=0,tracking={},busy=false;
+let engine,bank,pool,practice=false,practiceSets=0,tracking={},busy=false,lastPractice=null;
 function startSet(){
  for(const [k,m] of Object.entries(mastery))if(tracking[k])tracking[k].stars=m.stars;
  const result=engine.selectDaily(bank,{pool,level,course:completed+1,day:completed+practiceSets+1,history:tracking,practice});
@@ -26,6 +26,7 @@ function startSet(){
  solved=charged=false;edits=[];clear();firstResults=[];pendingAbility={};pendingMastery={};
 }
 function beginPractice(){
+ if(completed<45||practice||busy||!checkDay())return;
  practice=true;startSet();$("dailyDone").hidden=true;
  document.querySelector("main").hidden=false;$("message").textContent="";render();scrollTo(0,0);
 }
@@ -36,16 +37,16 @@ function logSet(){
 function finishPractice(){
  logSet();practiceSets++;
  const n=firstResults.filter(Boolean).length,pts=[1,2,2,3,4,5][n];
- practicePoints+=pts;
+ practicePoints+=pts;lastPractice={n,pts,day};
  commitMastery();practice=false;bestPower=Math.max(bestPower,power());save();doneScreen();
- $("rankResult").textContent="＋"+pts;
- $("rankDetail").textContent="れんしゅう　"+n+" / 5 もん せいかい！";
+
 }
 
 let qi=0,edits=[],selected=new Set(),input="",solved=false,attempts=0,hintStage=0,extraCount=0,charged=false;
 const KEY="kanjiDetective.daily.v1";const today=()=>{const d=new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")};let day=today(),completed=0,lastDone="",history=[],firstResults=[],storageOK=true,level=1,ability=[[],[],[],[]],pendingAbility={},mastery={},pendingMastery={},bestPower=0,practicePoints=0,restored=false;
-function save(){try{localStorage.setItem(KEY,JSON.stringify({version:1,tracking,practice,practiceSets,day,completed,lastDone,history,level,ability,pendingAbility,mastery,pendingMastery,bestPower,practicePoints,firstResults,questions,qi,edits,selected:[...selected],input,solved,attempts,hintStage,extraCount,charged}))}catch(e){storageOK=false;$("message").textContent="きろくを ほぞんできません。"}}
-function load(){try{const raw=localStorage.getItem(KEY);if(!raw)return;const a=JSON.parse(raw);tracking=a.tracking||{};practiceSets=a.practiceSets||0;completed=a.completed||0;lastDone=a.lastDone||"";history=a.history||[];mastery=a.mastery||{};bestPower=a.bestPower||0;practicePoints=a.practicePoints||0;ability=Array.isArray(a.ability)&&a.ability.length===4?a.ability:[[],[],[],[]];level=Math.max(1,Math.min(20,Number(a.level)||1));if(a.version===1&&a.day===day&&Array.isArray(a.questions)&&a.questions.length>=5&&a.qi>=0&&a.qi<a.questions.length){practice=!!a.practice;restored=true;questions.splice(0,questions.length,...a.questions);qi=a.qi;edits=a.edits||[];selected=new Set(a.selected||[]);input=a.input||"";solved=!!a.solved;attempts=a.attempts||0;hintStage=a.hintStage||0;extraCount=a.extraCount||0;charged=!!a.charged;firstResults=a.firstResults||[];pendingAbility=a.pendingAbility||{};pendingMastery=a.pendingMastery||{}}}catch(e){storageOK=false}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify({version:1,lastPractice,tracking,practice,practiceSets,day,completed,lastDone,history,level,ability,pendingAbility,mastery,pendingMastery,bestPower,practicePoints,firstResults,questions,qi,edits,selected:[...selected],input,solved,attempts,hintStage,extraCount,charged}))}catch(e){storageOK=false;$("message").textContent="きろくを ほぞんできません。"}}
+function load(){try{const raw=localStorage.getItem(KEY);if(!raw)return;const a=JSON.parse(raw);lastPractice=a.lastPractice||null;tracking=a.tracking||{};practiceSets=a.practiceSets||0;completed=a.completed||0;lastDone=a.lastDone||"";history=a.history||[];mastery=a.mastery||{};bestPower=a.bestPower||0;practicePoints=a.practicePoints||0;ability=Array.isArray(a.ability)&&a.ability.length===4?a.ability:[[],[],[],[]];level=Math.max(1,Math.min(20,Number(a.level)||1));if(a.version===1&&a.day===day&&Array.isArray(a.questions)&&a.questions.length>=5&&a.questions.length<=10&&Number.isInteger(a.qi)&&a.qi>=0&&a.qi<a.questions.length&&
+ a.questions.slice(a.qi).every(saved=>pool.some(p=>p.id===saved.id&&p.source===saved.source&&equal(p.targets,saved.targets)))){practice=!!a.practice;restored=true;questions.splice(0,questions.length,...a.questions);qi=a.qi;edits=a.edits||[];selected=new Set(a.selected||[]);input=a.input||"";solved=!!a.solved;attempts=a.attempts||0;hintStage=a.hintStage||0;extraCount=a.extraCount||0;charged=!!a.charged;firstResults=a.firstResults||[];pendingAbility=a.pendingAbility||{};pendingMastery=a.pendingMastery||{}}}catch(e){storageOK=false}}
 function evaluateAbility(question,answer){const out=[[],[],[],[]];for(const t of question.targets){const exact=answer.find(e=>e[0]===t[0]&&e[1]===t[1]);const attempted=answer.some(e=>e[0]<t[1]&&e[1]>t[0]);out[0].push(!!exact);if(exact){out[1].push(exact[2]===t[2]);if(t[2].length>1)out[2].push(exact[2]===t[2])}if(attempted&&(question.okurigana||[]).includes(t[0]))out[3].push(!!exact)}for(const e of answer)if(!question.targets.some(t=>e[0]<t[1]&&e[1]>t[0]))out[0].push(false);return out}
 function showAbility(){const panel=$("abilityPanel");panel.replaceChildren();const h=document.createElement("h2");h.textContent="たんてい のうりょく";panel.append(h);["漢字発見力","漢字変身力","漢字言葉力","送り仮名力"].forEach((name,i)=>{const a=ability[i];const row=document.createElement("div");row.style.margin="12px 0";const label=document.createElement("div");label.textContent=name+"　"+(a.length<20?"そくてい中（"+a.length+"/20）":a.filter(Boolean).length*5+" / 100");row.append(label);const bar=document.createElement("progress");bar.max=100;bar.value=a.length<20?0:a.filter(Boolean).length*5;bar.style.cssText="width:100%;accent-color:#e4c17a";if(a.length>=20)row.append(bar);panel.append(row)})}
 function evaluateMastery(question,answer){const out=[];for(const t of question.targets){const e=answer.find(x=>x[0]===t[0]&&x[1]===t[1]);for(const k of new Set(t[2]))if(kanji.includes(k))out.push({k,ok:!!e&&e[2]===t[2],source:question.source})}return out}
@@ -55,8 +56,12 @@ const titles=["見習い探偵","新人探偵","駆け出し探偵","一人前�
 const detectiveTitle=()=>titles[Math.min(9,Math.floor(completed/5))];
 const provisional=()=>ability.some(a=>a.length<20);
 function power(){return ability.reduce((n,a)=>n+(a.length?Math.round(100*a.filter(Boolean).length/a.length):0),0)+2*Object.values(mastery).reduce((n,m)=>n+m.stars,0)+Math.round((level-1)*119/19)+(completed>=45?1000+practicePoints:0)}
-function showPower(){const p=$("powerResult");p.replaceChildren();const title=document.createElement("h2");title.textContent=detectiveTitle();const score=document.createElement("div");score.style.cssText="font-size:64px;font-weight:900";score.textContent=power().toLocaleString();const label=document.createElement("div");label.textContent="総合探偵力"+(provisional()?"（そくてい中）":"");const best=document.createElement("p");best.textContent="じこベスト "+bestPower.toLocaleString();p.append(title,label,score,best);const result=history[history.length-1];if(result?.date===day&&result.powerGain>0){const g=document.createElement("p");g.textContent="＋"+result.powerGain+" UP！";p.append(g)}if(result?.date===day&&result.course===45){const b=document.createElement("h2");b.textContent="限界突破！！ ＋1,000";p.append(b)}if(result?.date===day&&result.course%5===0){const t=document.createElement("p");t.textContent="新しい 称号を かくとく！";p.append(t)}}
-function doneScreen(){scrollTo(0,0);$("practice").hidden=completed<45;$("tomorrow").hidden=completed>=45;showAbility();showMastery();showPower();const result=history[history.length-1];if(result&&result.date===day&&result.rank){$("rankResult").textContent="ランク "+result.rank;$("rankDetail").textContent="はじめの こたえで "+result.correct+" / 5 もん せいかい！"+(result.extraCount?"　ついか そうさ "+result.extraCount+"もん クリア！":"")}document.querySelector("main").hidden=true;$("dailyDone").hidden=false;$("doneText").textContent="クリアした コース："+completed+" / 45";if(completed>=45)$("doneText").textContent="45コース クリア！　れんしゅうポイント "+practicePoints+""}
+function showPower(){const p=$("powerResult");p.replaceChildren();const title=document.createElement("h2");title.textContent=detectiveTitle();const score=document.createElement("div");score.style.cssText="font-size:64px;font-weight:900";score.textContent=power().toLocaleString();const label=document.createElement("div");label.textContent="総合探偵力"+(provisional()?"（そくてい中）":"");const best=document.createElement("p");best.textContent="じこベスト "+bestPower.toLocaleString();p.append(title,label,score,best);const result=history[history.length-1];if(!lastPractice&&result?.date===day&&result.powerGain>0){const g=document.createElement("p");g.textContent="＋"+result.powerGain+" UP！";p.append(g)}if(!lastPractice&&result?.date===day&&result.course===45){const b=document.createElement("h2");b.textContent="限界突破！！ ＋1,000";p.append(b)}if(!lastPractice&&result?.date===day&&result.course%5===0){const t=document.createElement("p");t.textContent="新しい 称号を かくとく！";p.append(t)}}
+function doneScreen(){scrollTo(0,0);if(!storageOK)$("dailyDone").querySelector("h1").textContent="きろくを ほぞんできません。";$("practice").hidden=completed<45;$("tomorrow").hidden=completed>=45;showAbility();showMastery();showPower();const result=history[history.length-1];if(result&&result.date===day&&result.rank){$("rankResult").textContent="ランク "+result.rank;$("rankDetail").textContent="はじめの こたえで "+result.correct+" / 5 もん せいかい！"+(result.extraCount?"　ついか そうさ "+result.extraCount+"もん クリア！":"")}if(lastPractice?.day===day&&completed>=45){
+ $("rankResult").textContent="＋"+lastPractice.pts;
+ $("rankDetail").textContent="れんしゅう　"+lastPractice.n+" / 5 もん せいかい！";
+}
+document.querySelector("main").hidden=true;$("dailyDone").hidden=false;$("doneText").textContent="クリアした コース："+completed+" / 45";if(completed>=45)$("doneText").textContent="45コース クリア！　れんしゅうポイント "+practicePoints+""}
 function finish(){if(practice){finishPractice();return}if(lastDone!==day){logSet();const beforePower=power();const correct=firstResults.filter(x=>x===true).length;const rank=correct===5?"S":correct===4?"A":correct===3?"B":correct>=1?"C":"D";const prev=history[history.length-1];const paired=(rank==="A"||rank==="C")&&prev?.rank===rank&&!prev.paired;const delta=rank==="S"?1:rank==="D"?-1:paired?(rank==="A"?1:-1):0;const beforeLevel=level;level=Math.max(1,Math.min(20,level+delta));for(let i=0;i<4;i++){for(let j=0;j<5;j++)ability[i].push(...(pendingAbility[j]?.[i]||[]));ability[i]=ability[i].slice(-20)}const gains=commitMastery();completed++;lastDone=day;const currentPower=power();bestPower=Math.max(bestPower,currentPower);history.push({date:day,course:completed,firstResults:[...firstResults],extraCount,correct,rank,paired,beforeLevel,afterLevel:level,sources:questions.slice(0,5).map(q=>q.source),gains,power:currentPower,powerGain:currentPower-beforePower,title:detectiveTitle(),ability:ability.map(a=>a.slice())});save()}doneScreen()}
 function checkDay(){if(today()!==day){location.reload();return false}return true}
 const q=()=>questions[qi];const chars=()=>Array.from(q().source);
@@ -64,18 +69,37 @@ function range(){const a=[...selected].sort((a,b)=>a-b);return a.length&&a.every
 function clear(){selected.clear();input=""}
 const overlap=(a,b)=>a[0]<b[1]&&b[0]<a[1];
 const equal=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
-function errors(){const result=[];for(const t of q().targets){if(edits.some(e=>equal(e,t)))continue;const es=edits.filter(e=>overlap(e,t));result.push({t,type:!es.length?"missing":es.some(e=>e[0]===t[0]&&e[1]===t[1])?(t[2].length>1?"compound":"kanji"):"range"})}for(const e of edits)if(!q().targets.some(t=>overlap(e,t)))result.push({t:e,type:"extra"});return result}
+// Treat a compound entered in separate taps like a single conversion,
+ // even when another word in the sentence is still incorrect.
+function canonical(question,answer){
+ const sorted=[...answer].sort((a,b)=>a[0]-b[0]);
+ const result=[];
+ for(let i=0;i<sorted.length;){
+  const t=question.targets.find(t=>t[0]===sorted[i][0]);
+  if(t){
+   let j=i,end=t[0],value="";
+   while(j<sorted.length&&sorted[j][0]===end&&sorted[j][1]<=t[1]){
+    end=sorted[j][1];value+=sorted[j++][2];
+   }
+   if(end===t[1]&&value===t[2]){result.push(t);i=j;continue}
+  }
+  result.push(sorted[i++]);
+ }
+ return result;
+}
+
+function errors(){const result=[];const normalized=canonical(q(),edits);for(const t of q().targets){if(normalized.some(e=>equal(e,t)))continue;const es=normalized.filter(e=>overlap(e,t));result.push({t,type:!es.length?"missing":es.some(e=>e[0]===t[0]&&e[1]===t[1])?(t[2].length>1?"compound":"kanji"):"range"})}for(const e of normalized)if(!q().targets.some(t=>overlap(e,t)))result.push({t:e,type:"extra"});return result}
 const labels={missing:"まだ かん字に できる ところが あるよ。",kanji:"かん字の えらびかたを たしかめよう。",compound:"かん字の くみあわせを たしかめよう。",range:"ひらがなを えらぶ はんいを たしかめよう。",extra:"ひらがなの ままで よい ところが あるよ。"};
 function hintInfo(){const es=errors();const focus=es[0];let candidates=null;if(hintStage>=4&&focus&&!["extra","range"].includes(focus.type)){const t=focus.t;const n=[8,4,2][Math.min(2,hintStage-4)];const required=[...new Set(t[2])];const pool=kanji.filter(k=>!required.includes(k));const offset=(qi*13+t[0]*7)%pool.length;candidates=new Set([...required,...Array.from({length:Math.max(0,n-required.length)},(_,i)=>pool[(offset+i)%pool.length])]);}return {es,focus,candidates}}
 function addExtra(){if(charged)return;charged=true;if(extraCount>=5)return;const focus=hintInfo().focus;const wanted=focus&&!["extra","range"].includes(focus.type)?focus.t[2]:q().targets.map(t=>t[2]).join("");const used=new Set(questions.flatMap(p=>p.materialIds));const unused=pool.filter(p=>p.materialIds.length===1&&!used.has(p.id)&&p.difficulty.level<=level+1);const chosen=unused.find(p=>p.targets.some(t=>[...t[2]].some(k=>wanted.includes(k))))||unused[0];if(chosen){questions.push(chosen);extraCount++}}
-function render(){if(!checkDay())return;$("selectionNote").textContent="";save();$("powerHeader").textContent=detectiveTitle()+"　総合探偵力 "+power()+(provisional()?"（そくてい中）":"");const h=hintInfo(); $("progress").textContent=(practice?"れんしゅう　":"コース "+(completed+1)+" / 45　")+(qi<5?"そうさ "+(qi+1)+" / 5":"ついか そうさ "+(qi-4)+" / "+extraCount)+(qi<5&&extraCount?"　ついか "+extraCount+"もん":""); $("sentence").replaceChildren();const c=chars();for(let i=0;i<c.length;){const e=edits.find(x=>x[0]===i);if(!e&&/[\s。、！？]/u.test(c[i])){const s=document.createElement("span");s.textContent=c[i];s.style.whiteSpace="pre";$("sentence").append(s);i++;continue}const b=document.createElement("button");const start=i,end=e?e[1]:i+1;b.textContent=e?e[2]:c[i];b.className=(e?"converted ":"")+([...Array(end-start)].every((_,j)=>selected.has(start+j))?"selected":"");if(hintStage>=3&&h.focus&&overlap([start,end],h.focus.t))b.classList.add("hintSpot");b.disabled=solved;b.onclick=()=>{if(e){clear();edits=edits.filter(x=>x!==e);for(let j=start;j<end;j++)selected.add(j);input=e[2]}else{selected.has(start)?selected.delete(start):selected.add(start)}render()};$("sentence").append(b);i=end}
-$("before").textContent=[...selected].sort((a,b)=>a-b).map(i=>chars()[i]).join("")||"―";$("input").textContent=input||"―";$("convert").disabled=solved||!range()||!input;$("answer").disabled=solved;$("next").hidden=true;$("next").textContent=qi===questions.length-1?"はじめから":"つぎへ";$("keys").querySelectorAll("button").forEach(b=>{b.disabled=solved;b.classList.toggle("dim",!!h.candidates&&!h.candidates.has(b.textContent));b.classList.toggle("candidate",!!h.candidates&&h.candidates.has(b.textContent))});$("hintPanel").hidden=solved||!hintStage;$("hintCount").textContent=hintStage>=3?" "+(hintStage-2)+" / 4":"";$("hintMore").hidden=true;$("hintText").textContent=!h.focus?"もういちど こたえてみよう！":hintStage===1?[...new Set(h.es.map(e=>labels[e.type]))].join(" "):hintStage===2?"なおす ところは "+h.es.length+"かしょ あるよ。":hintStage===3?"きいろの ところを よく みよう！":h.focus.type==="extra"?"きいろの ところを ひらがなに もどそう。":h.focus.type==="range"?"きいろの ところの ひらがなを えらびなおそう。":"あかるい かん字の 中から えらぼう！";["del","cancel","reset"].forEach(id=>$(id).disabled=solved);if(!storageOK)$("message").textContent="きろくを ほぞんできません。"}
+function render(){if(!checkDay())return;$("selectionNote").textContent="";save();$("powerHeader").textContent=detectiveTitle()+"　総合探偵力 "+power()+(provisional()?"（そくてい中）":"");const h=hintInfo(); $("progress").textContent=(practice?"れんしゅう　":"コース "+(completed+1)+" / 45　")+(qi<5?"そうさ "+(qi+1)+" / 5":"ついか そうさ "+(qi-4)+" / "+extraCount)+(qi<5&&extraCount?"　ついか "+extraCount+"もん":""); $("sentence").replaceChildren();const c=chars();for(let i=0;i<c.length;){const e=edits.find(x=>x[0]===i);if(!e&&!/^[ぁ-んー]$/u.test(c[i])){const s=document.createElement("span");s.textContent=c[i];s.style.whiteSpace="pre";$("sentence").append(s);i++;continue}const b=document.createElement("button");const start=i,end=e?e[1]:i+1;b.textContent=e?e[2]:c[i];b.className=(e?"converted ":"")+([...Array(end-start)].every((_,j)=>selected.has(start+j))?"selected":"");if(hintStage>=3&&h.focus&&overlap([start,end],h.focus.t))b.classList.add("hintSpot");b.disabled=solved||busy;b.onclick=()=>{if(e){clear();edits=edits.filter(x=>x!==e);for(let j=start;j<end;j++)selected.add(j);input=e[2]}else{selected.has(start)?selected.delete(start):selected.add(start)}render()};$("sentence").append(b);i=end}
+$("before").textContent=[...selected].sort((a,b)=>a-b).map(i=>chars()[i]).join("")||"―";$("input").textContent=input||"―";$("convert").disabled=solved||busy||!range()||!input;$("answer").disabled=solved||busy;$("next").hidden=true;$("next").textContent=qi===questions.length-1?"はじめから":"つぎへ";$("keys").querySelectorAll("button").forEach(b=>{b.disabled=solved||busy;b.classList.toggle("dim",!!h.candidates&&!h.candidates.has(b.textContent));b.classList.toggle("candidate",!!h.candidates&&h.candidates.has(b.textContent))});$("hintPanel").hidden=solved||!hintStage;$("hintCount").textContent=hintStage>=3?" "+(hintStage-2)+" / 4":"";$("hintMore").hidden=true;$("hintText").textContent=!h.focus?"もういちど こたえてみよう！":hintStage===1?[...new Set(h.es.map(e=>labels[e.type]))].join(" "):hintStage===2?"なおす ところは "+h.es.length+"かしょ あるよ。":hintStage===3?"きいろの ところを よく みよう！":h.focus.type==="extra"?"きいろの ところを ひらがなに もどそう。":h.focus.type==="range"?"きいろの ところの ひらがなを えらびなおそう。":"あかるい かん字の 中から えらぼう！";["del","cancel","reset"].forEach(id=>$(id).disabled=solved||busy);if(!storageOK)$("selectionNote").textContent="きろくを ほぞんできません。"}
 const groups=[["かず","一二三四五六七八九十百千"],["しぜん・いろ","日月火水木金土空雨天山川石夕赤青白"],["いきもの","犬虫貝花草竹林森"],["人・からだ","人子男女王先生目耳口手足力"],["むき・大きさ","上下左右中大小"],["がっこう・ことば","学校本文字音名"],["うごき・ようす","入出立見休早正気"],["くらし・そのほか","車町村田円玉糸年"]];for(const [label,letters] of groups){const group=document.createElement("section");group.className="keygroup";const heading=document.createElement("div");heading.className="groupname";heading.textContent=label;group.append(heading);const grid=document.createElement("div");grid.className="keygrid";group.append(grid);$("keys").append(group);for(const k of letters){const b=document.createElement("button");b.textContent=k;b.onclick=()=>{if(input.length<10)input+=k;render()};grid.append(b)}}
 $("del").onclick=()=>{input=input.slice(0,-1);render()};$("cancel").onclick=()=>{clear();render()};$("reset").onclick=()=>{edits=[];clear();render()};
 function applySelection(){
  if(busy||solved)return false;
  const r=range();
- if(!r||!input||chars().slice(...r).some(c=>/[\s。、！？]/u.test(c))||edits.some(e=>overlap(e,r))){
+ if(!r||!input||chars().slice(...r).some(c=>!/[ぁ-んー]/u.test(c))||edits.some(e=>overlap(e,r))){
   $("message").textContent=!input?"かん字を えらぼう。":"つながった ひらがなを えらぼう。";
   $("selectionNote").textContent=$("message").textContent;
   return false;
@@ -87,11 +111,11 @@ $("convert").onclick=applySelection;
 $("answer").onclick=()=>{
  if(!checkDay()||solved||busy)return;
  if((selected.size||input)&&!applySelection())return;
- busy=true;const a=[...edits].sort((a,b)=>a[0]-b[0]);const expected=q().targets;
+ busy=true;const a=canonical(q(),edits);const expected=q().targets;
 const painted=items=>items.reduceRight((s,[i,j,k])=>s.slice(0,i)+k+s.slice(j),q().source);
 solved=painted(a)===painted(expected);
 if(solved){a.splice(0,a.length,...expected);edits=a}if(qi<5&&attempts===0){firstResults[qi]=solved;pendingAbility[qi]=evaluateAbility(q(),a);pendingMastery[qi]=evaluateMastery(q(),a)}if(!solved){attempts++;hintStage=Math.min(6,attempts);if(hintStage>=5)addExtra()}$("message").textContent=solved?"じけん かいけつ！":"もういちど かくにんしよう。";render();$("successStamp").textContent=solved?"じけんかいけつ！":"そうさ けいぞく！";$("successOverlay").classList.toggle("retry",!solved);$("successOverlay").hidden=false;$("answer").disabled=true;setTimeout(()=>{busy=false;if(!checkDay())return;$("successOverlay").hidden=true;if(solved){if(qi===questions.length-1){finish()}else{$("next").click()}}else{render()}},1500)};
-$("next").onclick=()=>{if(!checkDay()||!solved)return;if(qi===questions.length-1){finish();return}else{qi++}attempts=0;hintStage=0;charged=false;edits=[];clear();solved=false;$("message").textContent=qi===5?"ついか そうさ！ じぶんの ちからで かん字を つかおう。":"";render()};
+$("next").onclick=()=>{if(busy||!checkDay()||!solved)return;if(qi===questions.length-1){finish();return}else{qi++}attempts=0;hintStage=0;charged=false;edits=[];clear();solved=false;$("message").textContent=qi===5?"ついか そうさ！ じぶんの ちからで かん字を つかおう。":"";render()};
 $("practice").onclick=beginPractice;
 async function boot(){
  try{
@@ -159,17 +183,24 @@ function structuralLevels(q){
  const n=q.targets.length,len=q.source.replace(/[\s、。！？]/g,"").length;
  return levelBands.flatMap(([a,b,c,d],i)=>n>=a&&n<=b&&len>=c&&len<=d?[i+1]:[]);
 }
+const centers=[12,17,22,26,30,34,37,40,43,46,49,52,55,58,61,65,69,73,78,86];
 function rateDifficulty(q,parts=[q]){
  const raw=rawDifficulty(q,parts),levels=structuralLevels(q);
  const f=raw.factors, linguistic=(f.reading+f.compound+f.okurigana+f.context)/60;
- const index=Math.min(levels.length-1,Math.floor((0.64*linguistic+0.36*raw.factors.length/10+0.07)*levels.length));
- return {...raw,rawLevel:raw.level,level:levels[index]??null,structuralLevels:levels,linguisticScore:linguistic*100,provisional:true};
+ // Keep the original score for independent comparisons across releases.
+ const length=q.source.replace(/[\s、。！？]/g,'').length;
+ const workload=5*q.targets.length+3*q.targets.reduce((n,t)=>n+t[2].length,0)
+  +f.reading+2*q.okurigana.length+0.35*length+f.context;
+ const distance=l=>Math.abs(workload-centers[l-1]);
+ const level=levels.reduce((best,l)=>best===null||distance(l)<distance(best)?l:best,null);
+ return {...raw,workload,rawLevel:raw.level,level,structuralLevels:levels,linguisticScore:linguistic*100,provisional:true};
 }
 function eligibleLevel(q,l,parts=[q]){return l!==null&&rateDifficulty(q,parts).level===l;}
 
 // Retain all approved spans except where the corresponding wording is removed.
 const cuts={898:['ちいさな '],900:['しろい '],945:['あおい たまを みっつ、'],949:['あかい '],998:['がっこうの ことを おしえる。'],999:['あかい たまが みっつと '],1000:['おおきな ']};
 function playable(p){
+ const line=revisions[Number(p.id.slice(2))];if(line)return revised(p,line);
  let {source,targets,okurigana}=p;
  let readings=p.attributes.readings;
  for(const piece of cuts[p.id.slice(2)]||[]){
@@ -199,8 +230,8 @@ function playable(p){
   source=source.replace('せきけん','せっけん');
   readings=readings.map(r=>r.kanji==='石'?{...r,text:'せっ'}:r);
  }
- const additions={'H-174':['はえ','生'],'H-410':['はえ','生'],'H-465':['はえ','生'],'H-879':['さき','先'],'H-978':['さき','先']}[p.id];
- const extra=p.id==='H-973'?[['つみき','木'],['あげ','上']]:p.id==='H-903'?[['つみき','木']]:[];
+ const additions={'H-174':['はえ','生'],'H-410':['はえ','生'],'H-465':['はえ','生'],'H-879':['さき','先']}[p.id];
+ const extra=p.id==='H-903'?[['つみき','木']]:[];
  for(const addition of additions?[additions]:extra){
   const [word,k]=addition,a=source.indexOf(word)+(k==='木'?2:0),text=k==='先'?word:source[a];
   const j=targets.filter(t=>t[0]<a).length;
@@ -214,69 +245,136 @@ function playable(p){
  }
  okurigana=targets.filter(([a,b,k])=>{
   const pair=k+source[b];
-  return ['正し','休み','見上げ'].includes(pair)||(okurigana.includes(a)&&!['赤ち','手つ'].includes(pair));
+  return ['正し','休み','見上げ'].includes(pair)||(okurigana.includes(a)&&!['赤ち','手つ','早お'].includes(pair));
  }).map(t=>t[0]);
+ return {...p,source,targets,okurigana,attributes:{...p.attributes,readings,kanji:[...new Set(targets.flatMap(t=>[...t[2]]))]}};
+}
+
+// Explicit readings avoid homophone and repeated-kana index errors.
+// A trailing * marks an inflected stem. The source bank is never mutated.
+const revisions={
+ 181:'[田:た]んぼで カエルが なく。',
+ 291:'うさぎの [耳:みみ]を よく [見:み*]る。',
+ 353:'おとうさんが マッチで [火:ひ]を つける。',
+ 399:'シールを [百:ひゃく]まい あつめた。',
+ 421:'[金:きん]ぎょが [水:すい]そうの [中:なか]で およぐ。',
+ 442:'[力:ちから]もちの おにいさんが にもつを はこぶ。',
+ 488:'[人力:じんりき]で うごく ふねを [見:み*]る。',
+ 528:'たん[生:じょう][日:び]に プレゼントを もらう。',
+ 580:'なわとびが [上手:じょうず]に なった。',
+ 663:'かぜが ふくと [青空:あおぞら]の [下:した]で かざ[車:ぐるま]が まわる。',
+ 681:'ぜんぶ [正:せい]かいして [百:ひゃく]てんを とる。',
+ 696:'[六百円:ろっぴゃくえん]の [本:ほん]を [二:に]さつ えらぶ。',
+ 762:'[校:こう]ちょう[先生:せんせい]の ほうを [見:み*]る。せすじを のばして [立:た*]ち、[大:おお*]きな こえで あいさつを する。',
+ 763:'[三:さん]かくに おった かみを [二:に]まい よういする。[上:うえ]と [下:した]を [糸:いと]で つないで かざる。',
+ 767:'[九:く]じに えきで まちあわせる。でん[車:しゃ]から おじいさんが おりてきたので、[手:て]を ふる。',
+ 774:'[一年生:いちねんせい]が [入:にゅう]じょうする。[先生:せんせい]たちは [手:て]を たたいて えがおで むかえる。',
+ 783:'[車:くるま]いすを おす [人:ひと]が きた。[入口:いりぐち]の ドアを あけて、とおりおわるまで おさえる。',
+ 799:'[川:かわ]の [水:みず]の [力:ちから]で [水車:すいしゃ]が まわる。[大:おお*]きな わが ゆっくり まわる ようすを [見:み*]る。',
+ 800:'おかあさんと [二人:ふたり]で [町:まち]の おまつりへ いく。[人:ひと]が おおいので、[手:て]を つないで あるく。',
+ 873:'[王:おう]さまが [金:きん]いろの [玉:たま]を [手:て]に のせる。[青:あお*]い ひかりが ひろがる。',
+ 881:'おとうさんと [二人:ふたり]で [町:まち]へ いく。[車:くるま]に [気:き]を つけて あるく。',
+ 882:'[火:ひ]を つかわずに おやつを つくる。バナナを [七:なな]つに きって さらに のせる。',
+ 887:'[貝:かい]がらを [手:て]に とる。[耳:みみ]に あてると なみの ような [音:おと]が する。',
+ 907:'お[正月:しょうがつ]に おじいさんの いえへ いく。おみやげに [百円:ひゃくえん]の おかしを [二:ふた]つ かって いく。',
+ 919:'[女:おんな]の [子:こ]が はさみで [白:しろ*]い ぬのを きる。[赤:あか*]い [糸:いと]で ふちを ぬう。',
+ 929:'[四人:よにん]で [円:えん]に なって すわる。[一人:ひとり]ずつ すきな あそびを しょうかいする。',
+ 957:'[四人:よにん]で おにごっこを する。[一人:ひとり]が おにに なり、のこりの [三人:さんにん]が にげる。',
+ 973:'[八:やっ]つの つみ[木:き]を [二人:ふたり]で わける。[一人:ひとり]ずつ [四:よっ]つの つみ[木:き]を つみ[上:あ*]げる。',
+ 978:'[男:おとこ]の [子:こ]が [木:き]の えだに [糸:いと]を むすぶ。[糸:いと]の [先:さき]に [小:ちい*]さな すずを つける。',
+ 982:'[千:せん]まで かぞえるのは たいへんだ。[百:ひゃく]ずつ くぎると、まとまりが [十:じゅっ]こ できる。'
+};
+function revised(p,line){
+ const targets=[],okurigana=[],readings=[];
+ let source='',offset=0;
+ for(const m of line.matchAll(/\[([一-龥]+):([ぁ-ん]+)(\*?)\]/g)){
+  const [,kanji,text,stem]=m;
+  source+=line.slice(offset,m.index);
+  if(stem)okurigana.push(source.length);
+  targets.push([source.length,source.length+text.length,kanji]);
+  readings.push({text,kanji,difficulty:kanji.length>1?4:1});
+  source+=text;offset=m.index+m[0].length;
+ }
+ source+=line.slice(offset);
+ if(/[\[\]一-龥]/.test(source))throw Error(p.id);
  return {...p,source,targets,okurigana,attributes:{...p.attributes,readings,kanji:[...new Set(targets.flatMap(t=>[...t[2]]))]}};
 }
 
 // Each row is a directional allow-list. Numbers refer to the original bank order.
 // Every ending must work with every opening in its row.
 const scenes = [
-['25 334 425 464 692 842 870 877 980 1000','木の 上で とりが なく。|小川の 水が つめたい。|足もとに 赤い 花が さいている。|白い ちょうが 目の まえを とぶ。|耳を すますと 虫の こえが きこえる。|大きな 木の 下で 水を のむ。|林の 中から 足音が する。|青空に 白い くもが うかぶ。'],
+['4 104 195 215 299 364 402 406 584 605 636 679 864 967','かいた ものを 先生に 見せる。|まちがえた ところを けして もう 一ど かく。|はしに 赤い ほしを かく。'],
+['83 141 281 541','こぼさないように りょう手で もつ。|水の りょうを たしかめる。'],
+['17 452 492','白い くもの そばを とおる。|山の むこうへ とんでいく。|小さく なるまで 目で おう。|男の 子が ゆびを さす。'],
+['3 86 709 826','草の 上に 水の つぶが ひかる。|木の はから しずくが おちる。|小さな 水たまりに 青空が うつる。'],
+['106 226 306 307 342 858 913','耳を すませて きく。|子どもたちが 手を たたく。|小さな 子が リズムに あわせて おどる。'],
+['157 193 206 212 243 251 253 259 260 262 313 398 399 449 604','ゆびで さしながら 一つずつ かぞえる。|二人で かずを たしかめる。|かずを ノートに かいて 先生に 見せる。'],
+['9 248 274 497 662 706 988','花だんの そばで 足を とめる。|つぎの 日も ようすを 見に いく。|小さな ちょうが ひらひら とぶ。'],
+
+['25 334 425 464 692 842 870 877 980 1000','木の 上で とりが なく。|小川の 水が つめたい。|足もとに 赤い 花が さいている。|白い ちょうが 目の まえを とぶ。|耳を すますと 虫の こえが きこえる。|大きな 木の 下で 水を のむ。|林の 中から とりの こえが する。|青空に 白い くもが うかぶ。'],
 ['222 435 852 890 902','足もとに 小さな 花が さいている。|みちの 右がわに 白い 犬が いる。|川の そばで 足を とめる。|村の 入口で 先生に あう。|左の ほうから 車の 音が する。|木の 下を 小さな 虫が はう。'],
-['11 111 205 297 310 311 651 711 865','校ていで 子どもたちが あそんでいる。|大きな 木の 下に 先生が いる。|一年生が 二人で 花に 水を やっている。|きょうしつに 入り、本を 出す。|名まえを よばれて 手を 上げる。|先生に 大きな こえで あいさつを する。'],
-['9 109 248 274 497 662','ちょうが とんできた。|小さな 虫が とまる。|青虫が はっぱを たべている。|夕がたに 水を やる。|二人で えに かいて 先生に 見せる。|白い ちょうが 一ぴき ちかづいてきた。'],
-['93 283 441 801 837 853 917 944','手の ひらに のせる。|小さな はこに 入れる。|白い かみの 上に おく。|一つ えらんで 右手に にぎる。|二人で かぞえて ノートに かずを かく。|青い ふくろに 入れて、口を むすぶ。'],
-['192 98 288','白い 貝がらを ひろう。|小さな カニが 右へ はしる。|大きな 石の 下に カニが いる。|耳を すますと なみの 音が きこえる。|青い 水の 中に さかなが 見える。'],
-['73 84 659 677 712 716 857 869 927','おもしろい 文を さがす。|すきな ところを こえに 出して よむ。|小さな 字を 目で おう。|大きな こえで 一ページ よむ。|すきな ばめんの えを かいて 先生に 見せる。'],
-['161 215 299 403 653 839 880 911 942','ゆっくり 手を うごかす。|一つずつ かたちを たしかめる。|お手本と くらべる。|上手に かけた ところに 赤い まるを つける。|正しく かけたか 二人で 見あう。'],
-['58 81 119 139 322','耳が ぴくりと うごく。|小さな 足が 見える。|白い しっぽが ゆれる。|大きな 音に おどろいて 目を あける。|小さな 子どもが そっと 手を のばす。'],
-['199 250 273 440 656 734 828 867 889 930 954','しっぽが ゆれる。|こちらへ はしってくる。|大きな 口を あけて あくびを する。|赤い ボールを 目で おう。|小さな 耳を ぴくぴく うごかす。|男の 子が そっと 手を のばす。'],
-['18 118 145 152 221 280 455 658 664 702 809 824 863 890 900 943 950 991','ほしが ひかりはじめる。|町に あかりが ともる。|山の かげが くろく 見える。|川の 水が きらきら ひかる。|草の 中から 虫の こえが する。|木の 上で フクロウが なく。'],
-['86 117 249 277 428 443 701 709 810 844','ひこうきが とぶ。|白い とりが とんでいく。|大きな くもが ゆっくり うごく。|小さな とりが 三わ 山へ むかう。|赤い ふうせんが 木の 上を とんでいく。'],
-['59 197 228 289 380 381 466 706 708 823 836 845 855 894 921 975','そっと かんさつする。|目を こらして 見る。|小さな 足が うごいている。|うごきを よく 見て えに かく。|二人で ずかんを ひらいて 名まえを しらべる。'],
-['364 733 832 849 864 958 967 987','上手に できた。|先生に 見せる。|二人で 見せあう。|はしに 小さく 名まえを かく。'],
+['11 111 205 297 310 311 651 711','校ていで 子どもたちが あそんでいる。|大きな 木の 下に 先生が いる。|一年生が 二人で 花に 水を やっている。|きょうしつに 入り、本を 出す。|名まえを よばれて 手を 上げる。|先生に 大きな こえで あいさつを する。'],
+['9 109 248 274 497','ちょうが とんできた。|小さな 虫が とまる。|青虫が はっぱを たべている。|夕がたに 水を やる。|二人で えに かいて 先生に 見せる。|白い ちょうが 一ぴき ちかづいてきた。'],
+['93 283 441 801 837 853 917 944','手の ひらに のせる。|小さな はこに 入れる。|白い かみの 上に おく。|一つ えらんで 右手で にぎる。|二人で かぞえて ノートに かずを かく。|青い ふくろに 入れて、口を むすぶ。'],
+['192 98 288','白い 貝がらを ひろう。|小さな カニが 右へ はしる。|大きな 石の 下に カニが いる。|耳を すますと なみの 音が きこえる。|水の 中に 小さな さかなが 見える。'],
+['73 84 659 677 712 716 857 927','おもしろい 文を さがす。|すきな ところを こえに 出して よむ。|小さな 字を 目で おう。|大きな こえで 一ページ よむ。|すきな ばめんの えを かいて 先生に 見せる。'],
+['215 299 403 653 839 880 911 942','ゆっくり 手を うごかす。|一つずつ かたちを たしかめる。|お手本と くらべる。|上手に かけた ところに 赤い まるを つける。|二人で 字の かたちを くらべる。'],
+['58 81 119 322','耳が ぴくりと うごく。|小さな 足が 見える。|白い しっぽが ゆれる。|大きな 音に おどろいて 目を あける。|小さな 子どもが そっと 手を のばす。'],
+['199 250 273 440 734 828 867 889 930 954','しっぽが ゆれる。|こちらへ はしってくる。|大きな 口を あけて あくびを する。|赤い ボールを 目で おう。|小さな 耳を ぴくぴく うごかす。|男の 子が そっと 手を のばす。'],
+['18 118 145 152 221 280 455 658 664 702 809 824 863 890 900 943 991','ほしが ひかりはじめる。|町に あかりが ともる。|山の かげが くろく 見える。|川の 水が きらきら ひかる。|草の 中から 虫の こえが する。|木の 上で フクロウが なく。'],
+['86 117 249 277 428 443 701 709 810 844','ひこうきが とぶ。|白い とりが とんでいく。|大きな くもが ゆっくり うごく。|小さな とりが 三わ ならんで とぶ。|赤い ふうせんが 木の 上を とんでいく。'],
+['59 197 228 289 380 381 466 706 708 823 855 894 921 975','そっと かんさつする。|目を こらして 見る。|小さな 足が うごいている。|うごきを よく 見て えに かく。|二人で ずかんを ひらいて 名まえを しらべる。'],
+['364 733 832 849 864 958 967','上手に できた。|先生に 見せる。|二人で 見せあう。|はしに 小さく 名まえを かく。'],
 ['167 476 766 821 840 848 932','やたいが ならぶ。|赤い ちょうちんが ゆれる。|子どもが 手を たたく。|大人も 子どもも えがおだ。|よるの 空に 大きな 花火が ひらく。'],
-['226 342 686 718 891 914','みんなで 手を たたく。|大きな こえで うたう。|一年生が 音に あわせて からだを ゆらす。|男の 子が 右手で リズムを とる。'],
+['226 342 686 718 891 914','みんなで 手を たたく。|一年生が 音に あわせて からだを ゆらす。|男の 子が 右手で リズムを とる。'],
 ['293 436 737 854 906','ボールが ころがる。|つぎは 先生の ばんだ。|みんなが 大きな こえで おうえんする。|一年生が 手を たたいて よろこぶ。'],
 ['103 278 351 524','かさを ひらく。|木の はが ぬれる。|足もとに 水たまりが できる。|小さな かえるが 草の 中から 出てくる。'],
 ['49 149 225 340 341 373 431 456 912','水の 音が する。|白い とりが とんでくる。|小さな さかなが はねる。|大きな 石の 上で かめが 休む。|木の えだが 一本 ながれてくる。']
 ];
 // Context first, then a complete bank passage.
 const leads = [
+['215 299 403 584 603 605 636 653 679 715 839 880 911 942 969','えんぴつを けずって せきに つく。|左手で かみを おさえる。|一年生が お手本を 見る。|先生が 字の かきかたを おしえる。'],
+['228 289 376 380 381 466 626 706 708 823 836 845 855 860 894 921 966 975','虫の かんさつに 出かける。|一年生が 虫めがねを もって あつまる。|先生と 足もとを しらべる。|二人で 小さな 生きものを さがす。|男の 子が しゃがんで 足もとを 見る。'],
+['93 283 441 803 830 856 892 917 949','川の そばで あそぶ。|男の 子が 石を あつめる。|学校の にわで 二人が あそぶ。|小さな 石で もようを つくる。'],
+['98 288 309 801 816 887','かぞくで うみへ いく。|白い なみが よせてくる。|青空の 下で なみの 音を きく。|女の 子が うみべで あそぶ。'],
+['17 117 125 213 249 277 395 443 452 492 833 844 985','校ていで 一休みする。|山の 上で 一休みする。|大きな まどから そとを 見る。|二人で 川べりに ねころぶ。'],
+['307 350 531 592 601 686 718 760 891 914','音がくの じかんが はじまる。|学校の ホールに 子どもたちが あつまる。|先生が 大きく 手を ふる。'],
+['257 266 293 436 521 535 539 652 717 737 738 754 854 862 906 957','先生が あそびかたを おしえる。|赤い ぼうしを かぶって ならぶ。|一年生が げん気に あそぶ。|みんなで たいそうを して からだを ほぐす。'],
+['415 665 747 796','よるに なった。|川の そばに 人が あつまる。|かぞくで うちわを もって 出かける。|村の おまつりに いく。'],
+
 ['675 721 933','学校の そばを あるく。|大人と 手を つないで あるく。|車の 音が きこえる。|二人で みちを すすむ。'],
-['456 660 662 705 813 855 860 894 921 938 966 975','先生と いっしょに しぜんを しらべる。|小学生が 二人で かんさつする。|男の 子が しゃしんを とる。|女の 子が じっと 見ている。'],
+['456 660 662 705 813 855 860 894 921 938 966 975','先生と しぜんを しらべる。|小学生が 二人で かんさつする。|男の 子が しゃしんを とる。|女の 子が じっと 見ている。'],
 ['226 342 531 592 601 686 718 760 891 913 914','一年生が 音がくを たのしむ。|先生が 手を たたいて あいずを する。'],
 
-['257 314 436 521 535 580 613 652 738 754 866 906 957','みんなで 校ていに 出る。|一年生が あつまる。|先生が 右手を 上げる。|青空の 下で からだを うごかす。|学校の ひろばに 子どもが あつまる。'],
-['226 342 531 533 592 601 686 760 914','学校の はっぴょうかいだ。|大きな まくが 上がる。|先生の あいずを 見る。|子どもたちが ぶたいに 立つ。|一年生が ぶたいに 出る。'],
-['403 485 532 577 603 605 653 678 679 680 712 713 715 815 880 904 911 927 942','こくごの じかんだ。|先生が お手本を 見せる。|一年生が つくえに むかう。|学校で 二人ずつ くみを つくる。|男の 子が ノートを ひらく。|女の 子が きょうかしょを 出す。'],
-['198 350 563 606 616 622 669 670 697 698 727 728 733 763 769 773 782 822 864 879 916 919 936 958 986','ずこうの じかんに なった。|先生が つくりかたを 見せる。|学校で こうさくを する。|二人で 力を あわせる。|一年生が どうぐを 出す。|女の 子が どうぐを ならべる。|大人に おしえて もらう。'],
-['13 21 24 31 64 69 79 113 124 131 157 216 243 251 259 313 604 697 733 803 837 853 876 910 944 953 977 983','かずを しらべる。|二人で かぞえて みよう。|一年生が かずを かぞえる。|先生と いっしょに かずを たしかめる。'],
-['307 415 476 766 821 848 858 913','村の ひろばに 人が あつまる。|町の おまつりが はじまる。|大人も 子どもも たのしそうだ。'],
+['257 436 521 535 613 652 738 754 866 906 957','みんなで 校ていに 出る。|一年生が あつまる。|先生が 右手を 上げて あいずを する。|青空の 下で からだを うごかす。|学校の ひろばに 子どもが あつまる。'],
+['226 342 531 592 601 686 760 914','学校の はっぴょうかいだ。|大きな まくが 上がる。|先生の あいずを 見る。|子どもたちが ぶたいに 立つ。|一年生が ぶたいに 出る。'],
+['403 485 532 603 605 653 678 679 680 712 713 715 815 880 904 911 927 942','こくごの じかんだ。|先生が お手本を 見せる。|一年生が つくえに むかう。|二人で ならんで すわる。|男の 子が つくえに むかう。|女の 子が せきに つく。'],
+['198 350 563 606 616 622 669 670 727 728 733 763 769 773 782 822 864 916 919 936 958 986','ずこうの じかんに なった。|先生が つくりかたを 見せる。|学校で こうさくを する。|二人で 力を あわせる。|一年生が どうぐを 出す。|女の 子が どうぐを ならべる。|大人に おしえて もらう。'],
+['13 21 24 31 64 69 79 113 124 131 157 216 243 251 259 313 604 697 803 837 853 876 910 944 953 983','かずを しらべる。|二人で かぞえて みよう。|一年生が かぞえる れんしゅうを する。|先生と かずを たしかめる。'],
+['307 476 766 821 848 858 913','村の ひろばに 人が あつまる。|たいこの 音が ひびく。|大人も 子どもも たのしそうだ。'],
 
-['25 347 435 464 654 801 810 838 854 870 897 957 966 980','きょうは 休日だ。|あさから よい 天気だ。|まちに まった 日が きた。'],
-['49 72 78 100 149 182 225 237 284 289 341 380 381 395 410 431 454 456 466 662 704 705 706 708 710 812 813 823 831 836 855 860 894 921 960 975','山みちを すすむ。|森の 中を あるく。|小川の そばで 足を とめる。|二人で しぜんを かんさつする。|先生と 三人で 村を あるく。|大きな 木の 下で 一休みする。|学校の ちかくを さんぽする。|青空の 下を 犬と あるく。'],
-['18 118 145 152 213 249 280 369 443 452 455 492 658 664 702 795 809 824 833 863 912 985 991','まどを あける。|そとに 出る。|山の 上に 立つ。|二人で 川の そばに すわる。|村の 入口で 足を とめる。|大きな 木の 下で 休む。'],
-['29 161 215 299 326 403 653 678 679 712 713 715 720 839 874 880 884 904 911 931 942 953 969','じゅぎょうが はじまる。|きょうしつに 入る。|学校で べんきょうする。|一年生が せきに つく。|先生の はなしを きく。|いすに すわって せ中を のばす。'],
-['93 216 338 441 697 728 733 803 819 827 830 837 853 856 864 868 876 899 910 928 936 944 945 949 958 962 973 983 986','二人で なかよく あそぶ。|つくえを きれいに ふく。|学校で 先生の まねを する。|一年生が 四人 あつまる。|まず 手を あらう。|大きな かみを ひろげる。'],
-['266 293 436 737 854 866 906','うんどうの じかんだ。|二人で じゅんびうんどうを する。|青空の 下に みんなが あつまる。|先生の あいずで 立つ。|足を のばして たいそうを する。'],
+['25 347 435 464 654 801 810 838 854 870 897 957 966 980','きょうは 休日だ。|あさから よい 天気だ。'],
+['49 72 78 100 149 182 225 284 289 341 380 381 395 410 431 456 466 662 705 706 708 710 812 813 823 831 836 855 860 894 921 960 975','しずかな みちを すすむ。|森の そばを あるく。|小川の そばで 足を とめる。|二人で しぜんを かんさつする。|先生と 村を あるく。|木の 下で 一休みする。|学校の ちかくを さんぽする。|青空の 下を 犬と あるく。'],
+['18 118 145 152 213 249 280 369 443 452 455 492 658 664 702 795 809 833 912 985 991','まどを あける。|そとに 出る。|山の 上に 立つ。|二人で 川の そばに すわる。|村の 入口で 足を とめる。|大きな 木の 下で 休む。'],
+['29 161 215 299 403 653 678 679 712 713 715 720 839 874 880 884 904 911 931 942 953 969','じゅぎょうが はじまる。|きょうしつに 入る。|学校で べんきょうする。|一年生が せきに つく。|先生の はなしを きく。|いすに すわって せ中を のばす。'],
+['93 216 441 697 733 803 819 827 830 837 853 856 864 876 899 910 928 936 944 945 949 958 962 983 986','二人で なかよく あそぶ。|つくえの 上を きれいに ふく。|学校で 先生の まねを する。|一年生が 四人 あつまる。|先生の やりかたを よく 見る。|つくえを 二つ くっつける。'],
+['266 293 436 737 854 906','うんどうの じかんだ。|二人で じゅんびうんどうを する。|青空の 下に みんなが あつまる。|先生の あいずで 立つ。|足を のばして たいそうを する。'],
 ['820 841 873 893 926 999','え本を ひらく。|先生が おはなしを はじめる。|一年生が げきを する。|むかしばなしの はじまりだ。|二人で おはなしを つくる。'],
-['695 696 730 731 834 869 920 940 994','おつかいを たのまれた。|お金を かぞえる。|町の おみせに ついた。|かいものの メモを 見る。|日よう日に 二人で 出かける。'],
-['15 35 58 66 75 81 95 119 160 199 203 250 273 290 292 322 430 440 446 734 735 818 828 867 889 954','そっと ドアを あける。|小さな 音が する。|女の 子が そばに すわる。|右手に おやつを もつ。|学校から いえに かえる。'],
-['415 665 766 858','まちに まった おまつりだ。|夕がたに みんなで 出かける。|村に 人が あつまる。']
+['695 696 730 834 869 920 940 994','おつかいを たのまれた。|お金を かぞえる。|町の おみせに ついた。|かいものの メモを 見る。|日よう日に 二人で 出かける。'],
+['15 35 58 66 75 81 95 119 199 203 273 290 292 322 440 446 734 735 828 867 889 954','そっと ドアを あける。|小さな 音が する。|女の 子が そばに すわる。|右手に おもちゃを もつ。|学校から いえに かえる。'],
+['415 766 858','まちに まった おまつりだ。|夕がたに みんなで 出かける。|村に 人が あつまる。']
 ];
-const words = Object.fromEntries(`石いし 木き 上うえ 小学生しょうがくせい 小川おがわ 水みず 足あし 赤あか 花はな 白しろ 目め 耳みみ 虫むし 大おお 下した 林はやし 中なか 足音あしおと 青空あおぞら 小ちい 右みぎ 犬いぬ 川かわ 村むら 入口いりぐち 先生せんせい 左ひだり 車くるま 音おと 校こう 子こ 一年生いちねんせい 二人ふたり 入はい 本ほん 出だ 名な 手て 声こえ 青虫あおむし 夕ゆう 見み 一いち 青あお 口くち 貝かい 文ぶん 字じ 上手じょうず 正ただ 右手みぎて 男おとこ 町まち 山やま 草くさ 三さん 大人おとな 空そら 花火はなび 休やす 一本いっぽん 休日きゅうじつ 天気てんき 日ひ 森もり 一休ひとやす 三人さんにん 学校がっこう 立た 四人よにん 金かね 人ひと 女おんな 力ちから`.split(' ').map(w=>w.match(/^([一-龥]+)(.+)$/).slice(1)));
+const words = Object.fromEntries(`生い 石いし 木き 上うえ 小学生しょうがくせい 小川おがわ 水みず 足あし 赤あか 花はな 白しろ 目め 耳みみ 虫むし 大おお 下した 林はやし 中なか 足音あしおと 青空あおぞら 小ちい 右みぎ 犬いぬ 川かわ 村むら 入口いりぐち 先生せんせい 左ひだり 車くるま 音おと 校こう 子こ 一年生いちねんせい 二人ふたり 入はい 本ほん 出だ 名な 手て 青虫あおむし 夕ゆう 見み 一いち 二ふた 青あお 口くち 貝かい 文ぶん 字じ 上手じょうず 正ただ 右手みぎて 男おとこ 町まち 山やま 草くさ 三さん 大人おとな 空そら 花火はなび 休やす 一本いっぽん 休日きゅうじつ 天気てんき 日ひ 森もり 一休ひとやす 三人さんにん 学校がっこう 立た 四人よにん 金かね 人ひと 女おんな 力ちから 気き`.split(' ').map(w=>w.match(/^([一-龥]+)(.+)$/).slice(1)));
 const tokens=new RegExp(Object.keys(words).sort((a,b)=>b.length-a.length).join('|')+'|[一-龥]','g');
 function phrase(text){
  const targets=[],okurigana=[],readings=[];
  let source='',pos=0;
  for(const m of text.matchAll(tokens)){
   const k=m[0],tail=text.slice(m.index+k.length);
-  const r=k==='日'&&text[m.index-1]==='う'?'び':({'上が':'あ','上げ':'あ','入れ':'い','出る':'で','出か':'で','出て':'で','一つ':'ひと','一ぴ':'いっ','日よ':'にち','日が':'ひ','一ペ':'いち'})[k+tail[0]]||words[k];
+  const r=k==='音'&&tail.startsWith('がく')?'おん':k==='日'&&text[m.index-1]==='う'?'び':({'足す':'た','上が':'あ','上げ':'あ','入れ':'い','出る':'で','出か':'で','出て':'で','一つ':'ひと','一ぴ':'いっ','日よ':'にち','日が':'ひ','一ペ':'いち'})[k+tail[0]]||words[k];
   if(!r)throw Error(text);
   source+=text.slice(pos,m.index);
-  if(/^(大き|小さ|赤い|白い|青い|見.|休む|一休み|正し|出.|入[れり]|立つ|上[げが])/.test(k+tail))okurigana.push(source.length);
+  if(/^(大き|小さ|赤い|白い|青い|見.|足す|生き|休む|一休み|正し|出.|入[れりる]|立つ|上[げが])/.test(k+tail))okurigana.push(source.length);
   targets.push([source.length,source.length+r.length,k]);
   readings.push({text:r,kanji:k,difficulty:k.length>1?4:1});
   source+=r;pos=m.index+k.length;
@@ -291,7 +389,7 @@ function expand(bank,add){
    const f=cache.get(text);
    for(const n of ids.split(' ')){
     const b=bank[n-1];
-    if(b&&f.targets.length)add(rows===leads?[f,b]:[b,f]);
+    if(b&&f.targets.length&&fits(Number(n),text))add(rows===leads?[f,b]:[b,f]);
    }
   }
  }
@@ -300,31 +398,79 @@ function expand(bank,add){
 // Complete bank passages that can also be used together in this order.
 function pairs(bank,add){
  const links=[
- ['222 435','149 182 197 213 238 250 273 275 284 289 395 438 456 662 704 706 708 802 812 823 831 860 894 966 975'],
- ['25 425 464 692 749','72 149 284 395 410 438 454 704 705 708 710 780 812 831 836 855 860 894 921 960 975'],
+ ['222 435','149 182 213 238 250 273 275 284 289 395 438 456 662 704 706 802 812 823 831 860 894 966 975'],
+ ['25 425 464 692 749','72 149 284 395 410 438 454 704 705 710 812 831 836 855 860 894 921 960 975'],
  ['192','10 46 98 110 146 221 283 288 309 433 801 816 917'],
- ['86 443','17 117 118 125 213 249 395 452 492 833 985'],
+ ['86 443','17 117 118 125 213 249 395 452 492 985'],
  ['145 151 152 221 658','18 118 280 369 455 664 809 860'],
- ['215 299 364 403 653 679 713 715 733 864 967','50'],
+ ['215 299 364 403 653 679 713 733 864 967','50'],
  ['73 659 677','805'],
  ['199','250 273 440 734 818 828 867 889 954'],
  ['74','15 35 58 66 75 95 160 203 290 292 430 446 735'],
  ['347','266 293 436 737 738 854 906 957'],
  ['9 109 248 274 497','228 380 466 706'],
  ['351 457','471'],
- ['297 310 311 651','161 215 298 326 403 653 678 686 712 713 718 720 851 880 901 911 931 941 942'],
+ ['297 310 311','161 215 298 326 403 653 678 686 712 713 718 720 851 880 901 911 931 942'],
  ['11 111 205 865','651 851 901 993'],
  ['226 342','531 686 914'],
  ['415','796'],
  ['431 373','49 149 225 340 341 660 871 912'],
  
- ['385','25 321 425 464 692 749'],
+ ['385','464'],
  
- ['420','347 738 957']
+ ['420','738 957']
  ];
  for(const [first,last] of links)for(const a of first.split(' '))for(const b of last.split(' ')){
-  if(bank[a-1]&&bank[b-1])add([bank[a-1],bank[b-1]]);
+  const from=bank[a-1],to=bank[b-1];
+  if(!from||!to)continue;
+  if(['297','310','311'].includes(a)){
+   // Keep the original material ID for review even with a transition.
+   const lead='きょうしつで、';
+   add([from,{...to,source:lead+to.source,
+    targets:to.targets.map(([i,j,k])=>[i+lead.length,j+lead.length,k]),
+    okurigana:to.okurigana.map(i=>i+lead.length)}]);
+  }else add([from,to]);
  }
+}
+
+// Pair-specific exclusions after reviewing both directions. Avoid changes
+// of setting, an impossible order of actions, or a repeated action.
+function fits(n,text){
+ if([636,864].includes(n)&&text.startsWith('まちがえた'))return false;
+ if([708,823,836,855,966,975,921,860].includes(n)&&/^(男の 子が しゃがんで|先生と 足もと|木の 下で 一休み)/.test(text))return false;
+ if([708,823,836,855,966].includes(n)&&/^(小川の そばで|男の 子が しゃしん)/.test(text))return false;
+ if([705,813,831,823].includes(n)&&/^(木の 下で 一休み|小川の そばで)/.test(text))return false;
+ if([98,288,309,801].includes(n)&&text.startsWith('女の 子が うみべ'))return false;
+ if([13,21,24,31,64,69,79,113].includes(n)&&text.startsWith('二人で かぞえて'))return false;
+ if([697,837,853,876,944,953,983].includes(n)&&text.startsWith('一年生が かぞえる'))return false;
+ if(n===708&&text.startsWith('二人で 小さな'))return false;
+ if(n===215&&text.startsWith('左手で かみ'))return false;
+ if(n===823&&text.startsWith('青空の 下を'))return false;
+ if(n===906&&text.startsWith('つぎは'))return false;
+ if([953,876].includes(n)&&text.startsWith('先生と かず'))return false;
+ if([678,679,715].includes(n)&&text.startsWith('左手で かみ'))return false;
+ if(n===844&&text.startsWith('大きな くも'))return false;
+ if(n===911&&text.startsWith('二人で ならんで'))return false;
+ if(n===199&&/^(小さな 音|右手に|女の 子が そば)/.test(text))return false;
+ if([58,81,119,322].includes(n)&&/^(右手に|小さな 音)/.test(text))return false;
+ if([911,653].includes(n)&&/^(左手で|ゆっくり 手|上手に かけた)/.test(text))return false;
+ if([216,697,827,819].includes(n)&&/^(学校で 先生|先生の やりかた|二人で なかよく)/.test(text))return false;
+ if([803,837,853,944,876,697].includes(n)&&text.startsWith("二人で かぞえて"))return false;
+ if([604,697].includes(n)&&/かぞえ|かずを/.test(text))return false;
+ if([708,705,960,812,831,710].includes(n)&&/^(小川の そばで|木の 下で|先生と 足もと|男の 子が しゃがんで)/.test(text))return false;
+ if([410,284,710,812,831,960,836,855,966,708].includes(n)&&/^(先生と 村|森の そば|学校の ちかく)/.test(text))return false;
+ if([975,823,381].includes(n)&&/^(小さな 足|うごきを よく)/.test(text))return false;
+ if([606,669,727].includes(n)&&!text.startsWith("大人に"))return false;
+ if([350,616,622].includes(n)&&text.startsWith("一年生が どうぐ"))return false;
+ if([695,696].includes(n)&&text.startsWith("日よう日"))return false;
+ if([738,754,535].includes(n)&&text.startsWith("先生が 右手"))return false;
+ if(n===902&&text.startsWith("村の"))return false;
+ if(n===954&&text.startsWith("赤い ボール"))return false;
+ if(n===912&&text.startsWith("山の 上"))return false;
+ if(n===415&&text.startsWith("かぞくで"))return false;
+ if(n===854&&text.startsWith("足を"))return false;
+ if([733,864].includes(n)&&text.startsWith("先生が つくりかた"))return false;
+ return true;
 }
 
 
