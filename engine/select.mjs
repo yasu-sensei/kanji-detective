@@ -16,7 +16,14 @@ export function selectDaily(bank,{level=1,course=1,day=1,history={}}={}){
  const targetLevel=Math.max(1,Math.min(20,level+offsets[slot])),lo=Math.max(1,level+ranges[slot][0]),hi=Math.max(1,Math.min(20,level+ranges[slot][1])),available=pool.filter(q=>q.materialIds.every(id=>!used.has(id))&&q.difficulty.level>=lo&&q.difficulty.level<=hi);
  if(!available.length)return {questions:[],materialIds:[],kanji:[],status:"insufficient_level_materials",missingLevel:targetLevel,missingRole:roles[slot],coverageGuarantee:false,coverageDeficit:deficit,deadline,impossible:audit.impossible};
  const score=q=>q.kanji.reduce((s,k)=>{const h=stats(k),fresh=q.materialIds.some(id=>!(h.materialIds||[]).includes(id)),due=[1,3,7].includes(day-(h.lastWrongDay??-100));return s+(fresh&&count(k)<goal&&!today.has(k)?(slot===2?110:45)+deficit/(deadline-course+1)*3:0)+(due?(slot===3?100:15):0)+(3-(h.stars??0))*(slot===3?12:3)+(fresh?12:-8)-(today.has(k)?100:0);},0);
- const fresh=available.filter(q=>q.materialIds.every(id=>day-(last[id]??-100)>30)),list=fresh.length?fresh:available;
- list.sort((a,b)=>score(b)-score(a)||Math.abs(a.difficulty.level-targetLevel)-Math.abs(b.difficulty.level-targetLevel)||a.id.localeCompare(b.id));const q=list[0];q.materialIds.forEach(id=>used.add(id));q.kanji.forEach(k=>today.add(k));result.push({...q,role:roles[slot],targetLevel,allowedLevels:[lo,hi]});
+ const gain=q=>q.kanji.reduce((s,k)=>{const n=count(k);return s+(!today.has(k)&&n<goal&&q.materialIds.some(id=>!(stats(k).materialIds||[]).includes(id))?1:0);},0);
+ const candidates=slot===2&&deficit>0?pool.filter(q=>q.materialIds.every(id=>!used.has(id))):available;
+ const maxGain=Math.max(0,...candidates.map(gain));
+ const priority=slot===2&&maxGain>0?candidates.filter(q=>gain(q)===maxGain):available;
+ const distance=q=>Math.abs(q.difficulty.level-targetLevel);
+ const nearest=Math.min(...priority.map(distance));
+ const close=slot===2?priority.filter(q=>distance(q)<=nearest+1):priority;
+ const fresh=close.filter(q=>q.materialIds.every(id=>day-(last[id]??-100)>30)),list=fresh.length?fresh:close;
+ list.sort((a,b)=>score(b)-score(a)||Math.abs(a.difficulty.level-targetLevel)-Math.abs(b.difficulty.level-targetLevel)||a.id.localeCompare(b.id));const q=list[0];q.materialIds.forEach(id=>used.add(id));q.kanji.forEach(k=>today.add(k));result.push({...q,role:roles[slot],targetLevel,allowedLevels:[lo,hi],coverageOverride:q.difficulty.level<lo||q.difficulty.level>hi});
  }return {questions:result,materialIds:[...used],kanji:[...today],status:"ok",coverageGuarantee:false,coverageDeficit:deficit,deadline,impossible:audit.impossible};
 }
