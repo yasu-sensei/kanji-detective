@@ -820,7 +820,7 @@ return {buildQuestionPool,selectDaily,recordDaily};})(),{ok:true,json:()=>[{"id"
   setInterval(checkDay,15000);
   document.addEventListener("visibilitychange",()=>{if(!document.hidden)checkDay()});
  }catch(error){
-  console.error(error);$("loading").hidden=false;
+  console.error(error);if($("kdHome"))$("kdHome").hidden=true;$("loading").hidden=false;
   $("loading").textContent="もんだいを よみこめませんでした。";
   const retry=document.createElement("button");retry.textContent="もういちど";retry.onclick=()=>location.reload();$("loading").append(retry);
  }
