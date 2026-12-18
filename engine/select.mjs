@@ -58,6 +58,7 @@ export function selectDaily(bank,{level=1,course=1,day=course,history={},pool=bu
    if(out&&(slot!==2||l>Math.max(course<6?level:3,level)||practice))continue;
    if(q.materialIds.some(id=>used.has(id)))continue;
    let score=-Math.abs(l-targetLevel)*6,needed=false;
+   if(!out){const compound=x=>x.targets.some(t=>t[2].length>1),okuri=x=>(x.okurigana||[]).length>0;if(slot>=1&&!questions.some(compound)&&compound(q))score+=slot>=3?180:95;if(slot>=1&&!questions.some(okuri)&&okuri(q))score+=slot>=3?180:95;}
    for(const k of q.kanji){
     const h=stats[k],fresh=!h.ids.has(q.origins[k]);
     if(today.has(k)){score-=120;continue}
