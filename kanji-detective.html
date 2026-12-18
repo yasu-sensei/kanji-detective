@@ -27,7 +27,7 @@ main{padding:6px}h1{display:inline-block;margin:0 16px 0 0;font-size:18px}
 #kdHomeWide{left:92%;top:0%;width:8%;height:11%}
 #kdHomeCases{left:53.0556%;top:65.678%;width:21.3889%;height:29.661%}
 #kdHomeDex{left:75.5556%;top:65.678%;width:21.3889%;height:29.661%}
-#kdHomeBubble{position:absolute;z-index:4;left:17.8%;top:15.3%;width:59%;padding:2.1cqw 2.7cqw;background:#fffaf0;border:1px solid #8b765c;border-radius:1.4cqw;box-shadow:0 .5cqw 0 #40382d22;color:#40382d;font-weight:700;font-size:2.65cqw;line-height:1.55;overflow-wrap:anywhere}
+#kdHomeBubble{position:absolute;z-index:4;left:17.8%;top:15.3%;width:59%;padding:2.1cqw 2.7cqw;background:#fffaf0;border:1px solid #8b765c;border-radius:1.4cqw;box-shadow:0 .5cqw 0 #40382d22;color:#40382d;font-weight:700;font-size:2.65cqw;line-height:1.55;line-break:strict;overflow-wrap:normal}
 #kdHomeBubble:before{content:"";position:absolute;left:-1.1cqw;top:3.2cqw;width:2cqw;height:2cqw;background:#fffaf0;border-left:1px solid #8b765c;border-bottom:1px solid #8b765c;transform:rotate(45deg)}
 #kdHomePanel{position:absolute;inset:0;z-index:5;background:#faf7ed;display:flex;flex-direction:column;padding:3cqw;gap:1.4cqw;color:#40382d}
 #kdHomePanel header{display:flex;align-items:center;justify-content:space-between;gap:2cqw}
@@ -36,11 +36,11 @@ main{padding:6px}h1{display:inline-block;margin:0 16px 0 0;font-size:18px}
 #kdHomePanelDetail{margin:0;min-height:4.5cqw;font-size:2.4cqw}
 #kdHomePanelGrid{display:grid;gap:.9cqw;overflow:auto;min-height:0;flex:1;align-content:start}
 #kdHomePanelGrid.kdCaseGrid{grid-template-columns:repeat(9,minmax(0,1fr))}
-#kdHomePanelGrid.kdDexGrid{grid-template-columns:repeat(10,minmax(0,1fr))}
+#kdHomePanelGrid.kdDexGrid{grid-template-columns:repeat(10,minmax(0,1fr));grid-auto-rows:5.7cqw;gap:.55cqw}
 #kdHomePanelGrid button{min-width:0;border:1px solid #c7bba7;border-radius:.8cqw;background:#eee7d6;color:#40382d;padding:1.1cqw 0;font-size:2.6cqw;font-weight:700}
-#kdHomePanelGrid.kdDexGrid button{font-size:3.5cqw}
+#kdHomePanelGrid.kdDexGrid button{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:0;height:100%;padding:.3cqw 0;font-size:2.7cqw;line-height:1.08}
 #kdHomePanelGrid button small{display:block;font-size:1.7cqw;font-weight:500;color:#927e60}
-#kdHomePanelGrid button.kdDone{background:#e6d4a9;border-color:#967746}
+#kdHomePanelGrid.kdDexGrid button small{font-size:1.5cqw;line-height:1.1;margin-top:.15cqw;white-space:nowrap} #kdHomePanelGrid button.kdDone{background:#e6d4a9;border-color:#967746}
 #kdHomeTurn{display:none;text-align:center;color:#fffaf0;padding:24px;font-size:clamp(20px,5vw,32px);font-weight:700}
 #kdHomeTurn button{background:#884737;color:white;border-radius:12px;padding:12px 22px;margin-top:16px}
 #kdHomeReturn{display:block;margin:24px auto 0;padding:12px 28px;background:#e4c17a;color:#192d3a;font-weight:700}
