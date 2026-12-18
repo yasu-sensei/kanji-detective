@@ -16,7 +16,7 @@ main{padding:6px}h1{display:inline-block;margin:0 16px 0 0;font-size:18px}
 const kanji=Array.from("一右雨円王音下火花貝学気九休玉金空月犬見五口校左三山子四糸字耳七車手十出女小上森人水正生青夕石赤千川先早草足村大男竹中虫町天田土二日入年白八百文木本名目立力林六");
 const $=id=>document.getElementById(id);
 const questions=[];
-let engine,bank,pool,practice=false,practiceSets=0,tracking={},busy=false,lastPractice=null;
+let unlimited=false;try{unlimited=localStorage.getItem('kd.unlimited')==='1'}catch{};let engine,bank,pool,practice=false,practiceSets=0,tracking={},busy=false,lastPractice=null;
 function startSet(){
  for(const [k,m] of Object.entries(mastery))if(tracking[k])tracking[k].stars=m.stars;
  const result=engine.selectDaily(bank,{pool,level,course:completed+1,day:completed+practiceSets+1,history:tracking,practice});
@@ -26,8 +26,8 @@ function startSet(){
  solved=charged=false;edits=[];clear();firstResults=[];pendingAbility={};pendingMastery={};
 }
 function beginPractice(){
- if(completed<45||practice||busy||!checkDay())return;
- practice=true;startSet();$("dailyDone").hidden=true;
+ if((completed<45&&!unlimited)||practice||busy||!checkDay())return;
+ practice=completed>=45;startSet();$("dailyDone").hidden=true;
  document.querySelector("main").hidden=false;$("message").textContent="";render();scrollTo(0,0);
 }
 function logSet(){
@@ -38,7 +38,7 @@ function finishPractice(){
  logSet();practiceSets++;
  const n=firstResults.filter(Boolean).length,pts=[1,2,2,3,4,5][n];
  practicePoints+=pts;lastPractice={n,pts,day};
- commitMastery();practice=false;bestPower=Math.max(bestPower,power());save();doneScreen();
+ if(unlimited){const rank=n===5?'S':n===4?'A':n===3?'B':n>=1?'C':'D';const prev=history[history.length-1];const paired=(rank==='A'||rank==='C')&&prev?.rank===rank&&!prev.paired;level=Math.max(1,Math.min(20,level+(rank==='S'?1:rank==='D'?-1:paired?(rank==='A'?1:-1):0)));for(let i=0;i<4;i++){for(let j=0;j<5;j++)ability[i].push(...(pendingAbility[j]?.[i]||[]));ability[i]=ability[i].slice(-20)}history.push({date:day,course:45,rank,paired,correct:n,practice:true});}commitMastery();practice=false;bestPower=Math.max(bestPower,power());save();doneScreen();
 
 }
 
@@ -50,19 +50,19 @@ function load(){try{const raw=localStorage.getItem(KEY);if(!raw)return;const a=J
 function evaluateAbility(question,answer){const out=[[],[],[],[]];for(const t of question.targets){const exact=answer.find(e=>e[0]===t[0]&&e[1]===t[1]);const attempted=answer.some(e=>e[0]<t[1]&&e[1]>t[0]);out[0].push(!!exact);if(exact){out[1].push(exact[2]===t[2]);if(t[2].length>1)out[2].push(exact[2]===t[2])}if(attempted&&(question.okurigana||[]).includes(t[0]))out[3].push(!!exact)}for(const e of answer)if(!question.targets.some(t=>e[0]<t[1]&&e[1]>t[0]))out[0].push(false);return out}
 function showAbility(){const panel=$("abilityPanel");panel.replaceChildren();const h=document.createElement("h2");h.textContent="たんてい のうりょく";panel.append(h);["漢字発見力","漢字変身力","漢字言葉力","送り仮名力"].forEach((name,i)=>{const a=ability[i];const row=document.createElement("div");row.style.margin="12px 0";const label=document.createElement("div");label.textContent=name+"　"+(a.length<20?"そくてい中（"+a.length+"/20）":a.filter(Boolean).length*5+" / 100");row.append(label);const bar=document.createElement("progress");bar.max=100;bar.value=a.length<20?0:a.filter(Boolean).length*5;bar.style.cssText="width:100%;accent-color:#e4c17a";if(a.length>=20)row.append(bar);panel.append(row)})}
 function evaluateMastery(question,answer){const out=[];for(const t of question.targets){const e=answer.find(x=>x[0]===t[0]&&x[1]===t[1]);for(const k of new Set(t[2]))if(kanji.includes(k))out.push({k,ok:!!e&&e[2]===t[2],source:question.source})}return out}
-function commitMastery(){const gains=[];const all=Object.values(pendingMastery).flat();for(const k of kanji){const a=all.filter(x=>x.k===k);if(!a.length)continue;const m=mastery[k]||{stars:0,total:0,correct:0,days:0,records:[]};const before=m.stars;if(!m.records.some(r=>r.date===day))m.stars=Math.max(0,Math.min(3,before+(a.every(x=>x.ok)?1:a.every(x=>!x.ok)?-1:0)));m.total+=a.length;m.correct+=a.filter(x=>x.ok).length;if(!m.records.some(r=>r.date===day))m.days++;m.records.push(...a.map(x=>({date:day,source:x.source,ok:x.ok})));m.records=m.records.slice(-60);mastery[k]=m;if(m.stars>before)gains.push(k)}return gains}
+function commitMastery(){const gains=[];const all=Object.values(pendingMastery).flat();for(const k of kanji){const a=all.filter(x=>x.k===k);if(!a.length)continue;const m=mastery[k]||{stars:0,total:0,correct:0,days:0,records:[]};const before=m.stars;if(unlimited||!m.records.some(r=>r.date===day))m.stars=Math.max(0,Math.min(3,before+(a.every(x=>x.ok)?1:a.every(x=>!x.ok)?-1:0)));m.total+=a.length;m.correct+=a.filter(x=>x.ok).length;if(!m.records.some(r=>r.date===day))m.days++;m.records.push(...a.map(x=>({date:day,source:x.source,ok:x.ok})));m.records=m.records.slice(-60);mastery[k]=m;if(m.stars>before)gains.push(k)}return gains}
 function showMastery(){const p=$("masteryPanel");p.replaceChildren();const h=document.createElement("h2");h.textContent="漢字捜査ファイル";p.append(h);const total=document.createElement("p");total.textContent="★ "+Object.values(mastery).reduce((n,m)=>n+m.stars,0)+" / 240　マスター "+Object.values(mastery).filter(m=>m.stars===3).length+" / 80";p.append(total);const result=history[history.length-1];if(result?.date===day&&result.gains?.length){const g=document.createElement("p");g.textContent="★ レベルアップ！ "+result.gains.join(" ");p.append(g)}const grid=document.createElement("div");grid.style.cssText="display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:4px";const detail=document.createElement("p");for(const k of kanji){const m=mastery[k];const b=document.createElement("button");b.style.cssText="padding:5px 0;min-width:0;font-size:clamp(14px,2vw,24px)";b.textContent=k;const stars=document.createElement("small");stars.style.cssText="display:block;color:#8b6419;font-size:clamp(9px,1.3vw,14px)";stars.textContent=m?"★".repeat(m.stars)+"☆".repeat(3-m.stars):"―";b.append(stars);b.onclick=()=>{detail.textContent=m?k+"　出題 "+m.total+"回　初回正解率 "+Math.round(100*m.correct/m.total)+"%　"+m.days+"日　"+[...new Set(m.records.slice(-5).map(r=>r.source))].join("　"):k+"　まだ であっていない"};grid.append(b)}p.append(grid,detail)}
 const titles=["見習い探偵","新人探偵","駆け出し探偵","一人前探偵","実力派探偵","ベテラン探偵","エリート探偵","天才探偵","名探偵","伝説の名探偵"];
 const detectiveTitle=()=>titles[Math.min(9,Math.floor(completed/5))];
 const provisional=()=>ability.some(a=>a.length<20);
 function power(){return ability.reduce((n,a)=>n+(a.length?Math.round(100*a.filter(Boolean).length/a.length):0),0)+2*Object.values(mastery).reduce((n,m)=>n+m.stars,0)+Math.round((level-1)*119/19)+(completed>=45?1000+practicePoints:0)}
 function showPower(){const p=$("powerResult");p.replaceChildren();const title=document.createElement("h2");title.textContent=detectiveTitle();const score=document.createElement("div");score.style.cssText="font-size:64px;font-weight:900";score.textContent=power().toLocaleString();const label=document.createElement("div");label.textContent="総合探偵力"+(provisional()?"（そくてい中）":"");const best=document.createElement("p");best.textContent="じこベスト "+bestPower.toLocaleString();p.append(title,label,score,best);const result=history[history.length-1];if(!lastPractice&&result?.date===day&&result.powerGain>0){const g=document.createElement("p");g.textContent="＋"+result.powerGain+" UP！";p.append(g)}if(!lastPractice&&result?.date===day&&result.course===45){const b=document.createElement("h2");b.textContent="限界突破！！ ＋1,000";p.append(b)}if(!lastPractice&&result?.date===day&&result.course%5===0){const t=document.createElement("p");t.textContent="新しい 称号を かくとく！";p.append(t)}}
-function doneScreen(){scrollTo(0,0);if(!storageOK)$("dailyDone").querySelector("h1").textContent="きろくを ほぞんできません。";$("practice").hidden=completed<45;$("tomorrow").hidden=completed>=45;showAbility();showMastery();showPower();const result=history[history.length-1];if(result&&result.date===day&&result.rank){$("rankResult").textContent="ランク "+result.rank;$("rankDetail").textContent="はじめの こたえで "+result.correct+" / 5 もん せいかい！"+(result.extraCount?"　ついか そうさ "+result.extraCount+"もん クリア！":"")}if(lastPractice?.day===day&&completed>=45){
+function doneScreen(){scrollTo(0,0);if(!storageOK)$("dailyDone").querySelector("h1").textContent="きろくを ほぞんできません。";$("practice").hidden=completed<45&&!unlimited;$("tomorrow").hidden=completed>=45||unlimited;showAbility();showMastery();showPower();const result=history[history.length-1];if(result&&result.date===day&&result.rank){$("rankResult").textContent="ランク "+result.rank;$("rankDetail").textContent="はじめの こたえで "+result.correct+" / 5 もん せいかい！"+(result.extraCount?"　ついか そうさ "+result.extraCount+"もん クリア！":"")}if(lastPractice?.day===day&&completed>=45){
  $("rankResult").textContent="＋"+lastPractice.pts;
  $("rankDetail").textContent="れんしゅう　"+lastPractice.n+" / 5 もん せいかい！";
 }
 document.querySelector("main").hidden=true;$("dailyDone").hidden=false;$("doneText").textContent="クリアした コース："+completed+" / 45";if(completed>=45)$("doneText").textContent="45コース クリア！　れんしゅうポイント "+practicePoints+""}
-function finish(){if(practice){finishPractice();return}if(lastDone!==day){logSet();const beforePower=power();const correct=firstResults.filter(x=>x===true).length;const rank=correct===5?"S":correct===4?"A":correct===3?"B":correct>=1?"C":"D";const prev=history[history.length-1];const paired=(rank==="A"||rank==="C")&&prev?.rank===rank&&!prev.paired;const delta=rank==="S"?1:rank==="D"?-1:paired?(rank==="A"?1:-1):0;const beforeLevel=level;level=Math.max(1,Math.min(20,level+delta));for(let i=0;i<4;i++){for(let j=0;j<5;j++)ability[i].push(...(pendingAbility[j]?.[i]||[]));ability[i]=ability[i].slice(-20)}const gains=commitMastery();completed++;lastDone=day;const currentPower=power();bestPower=Math.max(bestPower,currentPower);history.push({date:day,course:completed,firstResults:[...firstResults],extraCount,correct,rank,paired,beforeLevel,afterLevel:level,sources:questions.slice(0,5).map(q=>q.source),gains,power:currentPower,powerGain:currentPower-beforePower,title:detectiveTitle(),ability:ability.map(a=>a.slice())});save()}doneScreen()}
+function finish(){if(practice){finishPractice();return}if(lastDone!==day||unlimited){logSet();const beforePower=power();const correct=firstResults.filter(x=>x===true).length;const rank=correct===5?"S":correct===4?"A":correct===3?"B":correct>=1?"C":"D";const prev=history[history.length-1];const paired=(rank==="A"||rank==="C")&&prev?.rank===rank&&!prev.paired;const delta=rank==="S"?1:rank==="D"?-1:paired?(rank==="A"?1:-1):0;const beforeLevel=level;level=Math.max(1,Math.min(20,level+delta));for(let i=0;i<4;i++){for(let j=0;j<5;j++)ability[i].push(...(pendingAbility[j]?.[i]||[]));ability[i]=ability[i].slice(-20)}const gains=commitMastery();completed++;lastDone=day;const currentPower=power();bestPower=Math.max(bestPower,currentPower);history.push({date:day,course:completed,firstResults:[...firstResults],extraCount,correct,rank,paired,beforeLevel,afterLevel:level,sources:questions.slice(0,5).map(q=>q.source),gains,power:currentPower,powerGain:currentPower-beforePower,title:detectiveTitle(),ability:ability.map(a=>a.slice())});save()}doneScreen()}
 function checkDay(){if(today()!==day){location.reload();return false}return true}
 const q=()=>questions[qi];const chars=()=>Array.from(q().source);
 function range(){const a=[...selected].sort((a,b)=>a-b);return a.length&&a.every((v,i)=>v===a[0]+i)?[a[0],a[a.length-1]+1]:null}
@@ -121,8 +121,8 @@ $("practice").onclick=beginPractice;
 const homeAvailable=()=>typeof window!=="undefined"&&window.KanjiDetectiveHome;
 function showHome(){
  if(!checkDay())return;
- const canPlay=practice||(lastDone!==day&&completed<45);
- const mode=canPlay?"play":completed>=45?"practice":"record";
+ const canPlay=practice||(completed<45&&(lastDone!==day||unlimited)&&qi<questions.length&&questions.length>=5);
+ const mode=canPlay?"play":(completed>=45||unlimited)?"practice":"record";
  const resumed=canPlay&&(qi>0||edits.length>0||selected.size>0||input||attempts>0||solved);
  const solvedCount=canPlay?Math.min(5,qi+(solved?1:0)):mode==="record"?5:0;
  document.querySelector("main").hidden=true;$("dailyDone").hidden=true;
@@ -138,7 +138,7 @@ function showHome(){
   values:ability.map(a=>a.length<20?null:a.filter(Boolean).length*5),finished:completed+practiceSets,
   mode,course:Math.min(45,mode==="record"?completed:completed+1),solvedCount,
   completed,mastered:Object.values(mastery).filter(m=>m.stars===3).length,
-  cases:history.map(({course,date,rank,correct})=>({course,date,rank,correct})),
+  cases:history.filter(x=>!x.practice).map(({course,date,rank,correct})=>({course,date,rank,correct})),
   kanji:Array.from(kanji).map(k=>({k,stars:mastery[k]?.stars||0,total:mastery[k]?.total||0,correct:mastery[k]?.correct||0})),
   progressLabel:canPlay?(qi<5?Math.min(5,qi+1)+" / 5":"ついか "+(qi-4)):mode==="record"?"5 / 5":"0 / 5",
   cta:mode==="record"?"きろくを みる":mode==="practice"?"れんしゅうする":resumed?"つづきから":"なぞを とく！"
@@ -153,7 +153,7 @@ async function boot(){
   engine=api;bank=await res.json();pool=engine.buildQuestionPool(bank);
   if(bank.length!==1000||pool.length<1000)throw Error("bank");
   load();
-  if(!restored&&lastDone!==day&&completed<45)startSet();
+  if(!restored&&(lastDone!==day||unlimited)&&completed<45)startSet();
   bestPower=Math.max(bestPower,power());save();
   $("loading").hidden=true;
   if(homeAvailable())showHome();
@@ -167,5 +167,5 @@ async function boot(){
   const retry=document.createElement("button");retry.textContent="もういちど";retry.onclick=()=>location.reload();$("loading").append(retry);
  }
 }
-boot();
+let titleTaps=0; $("kdHomeArt").addEventListener("click",e=>{if(e.target.textContent!=="かん字名たんてい")return;if(++titleTaps<7)return;titleTaps=0;if(prompt("あんしょうばんごう")==="0822"){unlimited=true;try{localStorage.setItem("kd.unlimited","1")}catch{};if(!practice&&lastDone===day&&completed<45)startSet();alert("むげんモード かいほう！");showHome();}});boot();
 </script></html>
